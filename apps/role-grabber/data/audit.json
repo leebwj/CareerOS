@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T21:03:54.309Z",
+  "generated": "2026-11-29T08:53:26.396Z",
   "sum": {
     "boards": 138,
     "dark": 14,
@@ -7,6 +7,13 @@
     "missing": 23
   },
   "rows": [
+    {
+      "co": "Vercel",
+      "kind": "greenhouse",
+      "total": 85,
+      "early": 0,
+      "missing": 0
+    },
     {
       "co": "Figma",
       "kind": "greenhouse",
@@ -29,24 +36,10 @@
       "missing": 0
     },
     {
-      "co": "Vercel",
+      "co": "Duolingo",
       "kind": "greenhouse",
-      "total": 85,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Roblox",
-      "kind": "greenhouse",
-      "total": 257,
+      "total": 54,
       "early": 2,
-      "missing": 1
-    },
-    {
-      "co": "Anthropic",
-      "kind": "greenhouse",
-      "total": 634,
-      "early": 0,
       "missing": 0
     },
     {
@@ -57,24 +50,10 @@
       "missing": 0
     },
     {
-      "co": "Datadog",
+      "co": "Roblox",
       "kind": "greenhouse",
-      "total": 392,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Databricks",
-      "kind": "greenhouse",
-      "total": 889,
-      "early": 3,
-      "missing": 0
-    },
-    {
-      "co": "Stripe",
-      "kind": "greenhouse",
-      "total": 771,
-      "early": 7,
+      "total": 257,
+      "early": 2,
       "missing": 1
     },
     {
@@ -85,44 +64,9 @@
       "missing": 0
     },
     {
-      "co": "Duolingo",
-      "kind": "greenhouse",
-      "total": 54,
-      "early": 2,
-      "missing": 0
-    },
-    {
       "co": "Take-Two",
       "kind": "greenhouse",
       "total": 33,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Bungie",
-      "kind": "greenhouse",
-      "total": 1,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "2K",
-      "kind": "greenhouse",
-      "total": 83,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "NetEase Games",
-      "kind": "greenhouse",
-      "total": 29,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Bandai Namco",
-      "kind": "greenhouse",
-      "total": 1,
       "early": 0,
       "missing": 0
     },
@@ -141,9 +85,9 @@
       "missing": 0
     },
     {
-      "co": "Sony Pictures Animation",
+      "co": "2K",
       "kind": "greenhouse",
-      "total": 5,
+      "total": 83,
       "early": 0,
       "missing": 0
     },
@@ -155,9 +99,44 @@
       "missing": 0
     },
     {
+      "co": "Anthropic",
+      "kind": "greenhouse",
+      "total": 634,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Stripe",
+      "kind": "greenhouse",
+      "total": 771,
+      "early": 7,
+      "missing": 1
+    },
+    {
+      "co": "Bungie",
+      "kind": "greenhouse",
+      "total": 1,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Sony Pictures Animation",
+      "kind": "greenhouse",
+      "total": 5,
+      "early": 0,
+      "missing": 0
+    },
+    {
       "co": "Krafton",
       "kind": "greenhouse",
       "total": 66,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "NetEase Games",
+      "kind": "greenhouse",
+      "total": 29,
       "early": 0,
       "missing": 0
     },
@@ -173,6 +152,27 @@
       "kind": "greenhouse",
       "total": 30,
       "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Datadog",
+      "kind": "greenhouse",
+      "total": 392,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Twitch",
+      "kind": "greenhouse",
+      "total": 54,
+      "early": 2,
+      "missing": 0
+    },
+    {
+      "co": "Databricks",
+      "kind": "greenhouse",
+      "total": 889,
+      "early": 3,
       "missing": 0
     },
     {
@@ -197,30 +197,9 @@
       "missing": 0
     },
     {
-      "co": "MongoDB",
+      "co": "Bandai Namco",
       "kind": "greenhouse",
-      "total": 424,
-      "early": 2,
-      "missing": 0
-    },
-    {
-      "co": "Pinterest",
-      "kind": "greenhouse",
-      "total": 165,
-      "early": 9,
-      "missing": 0
-    },
-    {
-      "co": "Twitch",
-      "kind": "greenhouse",
-      "total": 54,
-      "early": 2,
-      "missing": 0
-    },
-    {
-      "co": "Robinhood",
-      "kind": "greenhouse",
-      "total": 162,
+      "total": 1,
       "early": 0,
       "missing": 0
     },
@@ -232,9 +211,23 @@
       "missing": 0
     },
     {
-      "co": "Dropbox",
+      "co": "Robinhood",
       "kind": "greenhouse",
-      "total": 51,
+      "total": 162,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Pinterest",
+      "kind": "greenhouse",
+      "total": 164,
+      "early": 9,
+      "missing": 0
+    },
+    {
+      "co": "Scopely",
+      "kind": "greenhouse",
+      "total": 165,
       "early": 0,
       "missing": 0
     },
@@ -243,6 +236,27 @@
       "kind": "greenhouse",
       "total": 7,
       "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Dropbox",
+      "kind": "greenhouse",
+      "total": 51,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "MongoDB",
+      "kind": "greenhouse",
+      "total": 424,
+      "early": 2,
+      "missing": 0
+    },
+    {
+      "co": "Coinbase",
+      "kind": "greenhouse",
+      "total": 257,
+      "early": 7,
       "missing": 0
     },
     {
@@ -260,20 +274,6 @@
       "missing": 0
     },
     {
-      "co": "Scopely",
-      "kind": "greenhouse",
-      "total": 165,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Coinbase",
-      "kind": "greenhouse",
-      "total": 256,
-      "early": 7,
-      "missing": 0
-    },
-    {
       "co": "Airbnb",
       "kind": "greenhouse",
       "total": 200,
@@ -283,70 +283,21 @@
     {
       "co": "Samsara",
       "kind": "greenhouse",
-      "total": 300,
+      "total": 316,
       "early": 3,
       "missing": 0
     },
     {
       "co": "Waymo",
       "kind": "greenhouse",
-      "total": 354,
+      "total": 353,
       "early": 27,
-      "missing": 0
-    },
-    {
-      "co": "Elastic",
-      "kind": "greenhouse",
-      "total": 376,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Instacart",
-      "kind": "greenhouse",
-      "total": 97,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Asana",
-      "kind": "greenhouse",
-      "total": 107,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Affirm",
-      "kind": "greenhouse",
-      "total": 218,
-      "early": 3,
       "missing": 0
     },
     {
       "co": "Brex",
       "kind": "greenhouse",
-      "total": 266,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Lyft",
-      "kind": "greenhouse",
-      "total": 143,
-      "early": 2,
-      "missing": 0
-    },
-    {
-      "co": "Gusto",
-      "kind": "greenhouse",
-      "total": 85,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Fivetran",
-      "kind": "greenhouse",
-      "total": 200,
+      "total": 262,
       "early": 0,
       "missing": 0
     },
@@ -358,17 +309,66 @@
       "missing": 2
     },
     {
+      "co": "Elastic",
+      "kind": "greenhouse",
+      "total": 376,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Affirm",
+      "kind": "greenhouse",
+      "total": 218,
+      "early": 3,
+      "missing": 0
+    },
+    {
+      "co": "Instacart",
+      "kind": "greenhouse",
+      "total": 97,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Gusto",
+      "kind": "greenhouse",
+      "total": 85,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Lyft",
+      "kind": "greenhouse",
+      "total": 143,
+      "early": 2,
+      "missing": 0
+    },
+    {
+      "co": "Asana",
+      "kind": "greenhouse",
+      "total": 107,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Fivetran",
+      "kind": "greenhouse",
+      "total": 200,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Faire",
+      "kind": "greenhouse",
+      "total": 71,
+      "early": 1,
+      "missing": 0
+    },
+    {
       "co": "Sigma Computing",
       "kind": "greenhouse",
       "total": 84,
       "early": 6,
-      "missing": 0
-    },
-    {
-      "co": "Chime",
-      "kind": "greenhouse",
-      "total": 76,
-      "early": 0,
       "missing": 0
     },
     {
@@ -379,10 +379,17 @@
       "missing": 0
     },
     {
-      "co": "Faire",
+      "co": "Carta",
       "kind": "greenhouse",
-      "total": 71,
-      "early": 1,
+      "total": 82,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "PlanetScale",
+      "kind": "greenhouse",
+      "total": 7,
+      "early": 0,
       "missing": 0
     },
     {
@@ -400,30 +407,9 @@
       "missing": 0
     },
     {
-      "co": "Mixpanel",
+      "co": "Chime",
       "kind": "greenhouse",
-      "total": 41,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Carta",
-      "kind": "greenhouse",
-      "total": 82,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "LaunchDarkly",
-      "kind": "greenhouse",
-      "total": 35,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "PlanetScale",
-      "kind": "greenhouse",
-      "total": 7,
+      "total": 76,
       "early": 0,
       "missing": 0
     },
@@ -435,31 +421,10 @@
       "missing": 0
     },
     {
-      "co": "Glean",
+      "co": "Mixpanel",
       "kind": "greenhouse",
-      "total": 121,
+      "total": 41,
       "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Together AI",
-      "kind": "greenhouse",
-      "total": 80,
-      "early": 1,
-      "missing": 1
-    },
-    {
-      "co": "Watershed",
-      "kind": "greenhouse",
-      "total": 8,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "xAI",
-      "kind": "greenhouse",
-      "total": 300,
-      "early": 2,
       "missing": 0
     },
     {
@@ -477,9 +442,23 @@
       "missing": 0
     },
     {
-      "co": "Peloton",
+      "co": "Watershed",
       "kind": "greenhouse",
-      "total": 40,
+      "total": 8,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "LaunchDarkly",
+      "kind": "greenhouse",
+      "total": 35,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Coursera",
+      "kind": "greenhouse",
+      "total": 34,
       "early": 0,
       "missing": 0
     },
@@ -498,6 +477,13 @@
       "missing": 0
     },
     {
+      "co": "Peloton",
+      "kind": "greenhouse",
+      "total": 40,
+      "early": 0,
+      "missing": 0
+    },
+    {
       "co": "Crystal Dynamics",
       "kind": "greenhouse",
       "total": 9,
@@ -505,23 +491,23 @@
       "missing": 0
     },
     {
-      "co": "PlayStation (SIE)",
-      "kind": "greenhouse",
-      "total": 209,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Coursera",
-      "kind": "greenhouse",
-      "total": 34,
-      "early": 0,
-      "missing": 0
-    },
-    {
       "co": "Remedy",
       "kind": "greenhouse",
       "total": 12,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Together AI",
+      "kind": "greenhouse",
+      "total": 80,
+      "early": 1,
+      "missing": 1
+    },
+    {
+      "co": "Glean",
+      "kind": "greenhouse",
+      "total": 121,
       "early": 0,
       "missing": 0
     },
@@ -561,6 +547,20 @@
       "missing": 0
     },
     {
+      "co": "xAI",
+      "kind": "greenhouse",
+      "total": 300,
+      "early": 2,
+      "missing": 0
+    },
+    {
+      "co": "Midjourney",
+      "kind": "ashby",
+      "total": 16,
+      "early": 0,
+      "missing": 0
+    },
+    {
       "co": "Quora",
       "kind": "ashby",
       "total": 8,
@@ -582,9 +582,9 @@
       "missing": 0
     },
     {
-      "co": "Midjourney",
-      "kind": "ashby",
-      "total": 16,
+      "co": "PlayStation (SIE)",
+      "kind": "greenhouse",
+      "total": 209,
       "early": 0,
       "missing": 0
     },
@@ -596,13 +596,6 @@
       "missing": 0
     },
     {
-      "co": "Block (Square)",
-      "kind": "greenhouse",
-      "total": 183,
-      "early": 0,
-      "missing": 0
-    },
-    {
       "co": "Gamma",
       "kind": "ashby",
       "total": 19,
@@ -610,23 +603,16 @@
       "missing": 0
     },
     {
+      "co": "Block (Square)",
+      "kind": "greenhouse",
+      "total": 183,
+      "early": 0,
+      "missing": 0
+    },
+    {
       "co": "Pika",
       "kind": "ashby",
       "total": 17,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Skydance",
-      "kind": "lever",
-      "total": 2,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Easybrain",
-      "kind": "lever",
-      "total": 12,
       "early": 0,
       "missing": 0
     },
@@ -652,16 +638,16 @@
       "missing": 0
     },
     {
-      "co": "Linear",
+      "co": "Tavus",
       "kind": "ashby",
-      "total": 30,
+      "total": 19,
       "early": 0,
       "missing": 0
     },
     {
-      "co": "Tavus",
+      "co": "Linear",
       "kind": "ashby",
-      "total": 19,
+      "total": 30,
       "early": 0,
       "missing": 0
     },
@@ -687,23 +673,9 @@
       "missing": 0
     },
     {
-      "co": "Jam City",
-      "kind": "lever",
-      "total": 15,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Mistplay",
-      "kind": "lever",
-      "total": 10,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Dream Games",
-      "kind": "lever",
-      "total": 17,
+      "co": "Normal Computing",
+      "kind": "ashby",
+      "total": 38,
       "early": 0,
       "missing": 0
     },
@@ -711,13 +683,6 @@
       "co": "Speak",
       "kind": "ashby",
       "total": 32,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Normal Computing",
-      "kind": "ashby",
-      "total": 38,
       "early": 0,
       "missing": 0
     },
@@ -746,13 +711,6 @@
       "co": "Supercell",
       "kind": "ashby",
       "total": 28,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Kabam",
-      "kind": "lever",
-      "total": 34,
       "early": 0,
       "missing": 0
     },
@@ -792,23 +750,16 @@
       "missing": 0
     },
     {
-      "co": "Cursor",
-      "kind": "ashby",
-      "total": 87,
-      "early": 0,
-      "missing": 0
-    },
-    {
-      "co": "Larian",
-      "kind": "lever",
-      "total": 69,
-      "early": 0,
-      "missing": 0
-    },
-    {
       "co": "Lovable",
       "kind": "ashby",
       "total": 78,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Cursor",
+      "kind": "ashby",
+      "total": 87,
       "early": 0,
       "missing": 0
     },
@@ -827,9 +778,16 @@
       "missing": 0
     },
     {
-      "co": "Spotify",
+      "co": "Skydance",
       "kind": "lever",
-      "total": 98,
+      "total": 2,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Easybrain",
+      "kind": "lever",
+      "total": 12,
       "early": 0,
       "missing": 0
     },
@@ -855,16 +813,16 @@
       "missing": 0
     },
     {
-      "co": "ElevenLabs",
+      "co": "Baseten",
       "kind": "ashby",
-      "total": 109,
+      "total": 112,
       "early": 0,
       "missing": 0
     },
     {
-      "co": "Baseten",
+      "co": "ElevenLabs",
       "kind": "ashby",
-      "total": 112,
+      "total": 109,
       "early": 0,
       "missing": 0
     },
@@ -890,6 +848,13 @@
       "missing": 0
     },
     {
+      "co": "Cohere",
+      "kind": "ashby",
+      "total": 121,
+      "early": 0,
+      "missing": 0
+    },
+    {
       "co": "Cerebras",
       "kind": "ashby",
       "total": 134,
@@ -897,9 +862,23 @@
       "missing": 0
     },
     {
-      "co": "Cohere",
-      "kind": "ashby",
-      "total": 121,
+      "co": "Jam City",
+      "kind": "lever",
+      "total": 15,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Larian",
+      "kind": "lever",
+      "total": 69,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Spotify",
+      "kind": "lever",
+      "total": 98,
       "early": 0,
       "missing": 0
     },
@@ -918,6 +897,13 @@
       "missing": 1
     },
     {
+      "co": "Dream Games",
+      "kind": "lever",
+      "total": 17,
+      "early": 0,
+      "missing": 0
+    },
+    {
       "co": "Ramp",
       "kind": "ashby",
       "total": 183,
@@ -929,6 +915,13 @@
       "kind": "ashby",
       "total": 174,
       "early": 8,
+      "missing": 0
+    },
+    {
+      "co": "Kabam",
+      "kind": "lever",
+      "total": 34,
+      "early": 0,
       "missing": 0
     },
     {
@@ -970,6 +963,13 @@
       "co": "OpenAI",
       "kind": "ashby",
       "total": 876,
+      "early": 0,
+      "missing": 0
+    },
+    {
+      "co": "Mistplay",
+      "kind": "lever",
+      "total": 10,
       "early": 0,
       "missing": 0
     }
