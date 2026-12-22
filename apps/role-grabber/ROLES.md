@@ -1,155 +1,154 @@
 # 📋 Open Roles — auto-updated twice daily
 
-_Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since last run) · sources: Simplify + jobright + 181 company boards direct · ⭐ strong fit ◐ good fit · dashboard: [leebrian.dev/tracker](https://leebrian.dev/tracker) · full data: [`data/roles.csv`](data/roles.csv)_
+_Last updated: 2026-12-22 01:38 UTC · 13494 active US roles (🆕 220 since last run) · sources: Simplify + jobright + 181 company boards direct · ⭐ strong fit ◐ good fit · dashboard: [leebrian.dev/tracker](https://leebrian.dev/tracker) · full data: [`data/roles.csv`](data/roles.csv)_
 
 | Category | Active total |
 |---|---|
-| Graphics / Game / 3D | 66 |
-| Art / Animation / VFX | 54 |
-| Design / UX | 299 |
-| Software Engineering | 4406 |
-| Data / AI / ML | 3061 |
-| Product | 441 |
-| Quant | 185 |
-| Hardware | 1882 |
-| Other | 3237 |
+| Graphics / Game / 3D | 61 |
+| Art / Animation / VFX | 52 |
+| Design / UX | 290 |
+| Software Engineering | 4378 |
+| Data / AI / ML | 3003 |
+| Product | 443 |
+| Quant | 184 |
+| Hardware | 1854 |
+| Other | 3229 |
 
 ## 🔥 Fresh — posted in the last 48h (120)
 
 | Posted | Company | Role | Location | Level · Term | Apply |
 |---|---|---|---|---|---|
-| 🔥⭐ 2026-12-20 | Pinterest | UX Quantitative Research Intern (USA) | United States | intern | [link](https://jobright.ai/jobs/info/6aee6935bd2f33eea72dbe6b?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | TikTok | AI Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | TikTok | Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284decb96192a3684e64b?utm_campaign=1049&utm_source=git) |
-| ⭐ 2026-12-19 | Stripe | Product Design Intern | San Francisco, California, United States | intern | [link](https://jobright.ai/jobs/info/6aed1809465e3d23713846f7?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 🆕 2026-12-21 | Oscar Health | Product Design Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b29410ab389ac6326acb7b7?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | Skydio | UX Product Design Intern | San Mateo, CA, United States | intern | [link](https://jobright.ai/jobs/info/6aee14e8caf8e660b87da671?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | Clearwater Analytics | UX/UI/Technical Content Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6a975486f5337b2cf732191d?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | Dorman Products | IT User Experience and Technology Communications Intern | Colmar, Pennsylvania, United States | intern | [link](https://jobright.ai/jobs/info/6af85fdd34e2d29dcb7549a2?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | Dorman Products | IT User Experience and Technology Communications Intern Job Details / Dorman Products | Colmar, Pennsylvania, United States | intern | [link](https://jobright.ai/jobs/info/6b0f362bf9455b0083abff34?utm_campaign=1049&utm_source=git) |
-| ◐ 🆕 2026-12-21 | Microsoft | Research Intern - Algorithms for Inference Acceleration | United States, California, Mountain View | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200072032) |
-| ◐ 2026-12-19 | Stellantis | 2027 Product Design Office (PDO) – Auto Design Internship | Auburn Hills, MI, United States | intern | [link](https://jobright.ai/jobs/info/6a96ea0bf5337b2cf731ea88?utm_campaign=1049&utm_source=git) |
-| ◐ 2026-12-19 | SharkNinja | Spring 2027: Product Design Engineering Co-op, Shark (January to June) | Needham, MA, United States | intern | [link](https://jobright.ai/jobs/info/6acfdc7478d51ae69ce08773?utm_campaign=1049&utm_source=git) |
-| ◐ 2026-12-19 | Generac | Industrial Design Intern | Waukesha, WI, United States | intern | [link](https://jobright.ai/jobs/info/6b254bd9b389ac6326abfa16?utm_campaign=1049&utm_source=git) |
+| ⭐ 2026-12-20 | Pinterest | UX Quantitative Research Intern (USA) | United States | intern | [link](https://jobright.ai/jobs/info/6aee6935bd2f33eea72dbe6b?utm_campaign=1049&utm_source=git) |
+| ⭐ 2026-12-20 | TikTok | AI Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git) |
+| ⭐ 2026-12-20 | TikTok | Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284decb96192a3684e64b?utm_campaign=1049&utm_source=git) |
+| 🔥⭐ 🆕 2026-12-21 | DrewFeig | Video Editing and Motion Graphics Intern | Georgia, United States | intern | [link](https://jobright.ai/jobs/info/6b29908614df4cb6e63d2309?utm_campaign=1049&utm_source=git) |
+| 🔥⭐ 🆕 2026-12-21 | State of Wisconsin Investment Board | UI/UX Intern | Madison, Wisconsin, United States | intern | [link](https://jobright.ai/jobs/info/6ab597bad85922de20ce27ae?utm_campaign=1049&utm_source=git) |
+| 🔥⭐ 🆕 2026-12-21 | Realityworks, Inc | Industrial Design Intern | Eau Claire, WI, United States | intern | [link](https://jobright.ai/jobs/info/6b299289095adb9185292ae6?utm_campaign=1049&utm_source=git) |
+| 🔥⭐ 2026-12-21 | Oscar Health | Product Design Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b29410ab389ac6326acb7b7?utm_campaign=1049&utm_source=git) |
+| 🔥⭐ 🆕 2026-12-21 | PURIS | Software Engineer Intern | Minneapolis, MN | intern | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
+| 🔥⭐ 🆕 2026-12-21 | State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA | intern | [link](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
+| 🔥⭐ 🆕 2026-12-21 | Centerfield | Software Engineer Intern | LA | intern | [link](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true) |
+| 🔥⭐ 🆕 2026-12-21 | Santander | Digital Product Management Intern | Boston, MA | intern | [link](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
+| 🔥⭐ 🆕 2026-12-21 | Tesla | Embedded Software Engineer Intern | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/293546) |
+| 🔥⭐ 🆕 2026-12-21 | Booz Allen | Software Engineer Intern | McLean, VA | intern | [link](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712) |
+| 🔥⭐ 🆕 2026-12-21 | T-Mobile | Product Manager Intern - AI Consumer Services | Bellevue, WA | intern | [link](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
+| 🔥⭐ 🆕 2026-12-21 | ASML | Software Engineer Intern | Wilton, CT | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
+| 🔥⭐ 🆕 2026-12-21 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | intern | [link](https://myjobs.adp.com/bessemer/job/5001244571500) |
+| 🔥⭐ 🆕 2026-12-21 | Twenty-Six Defense | Embedded Software Engineer Intern | Roanoke, VA | intern | [link](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
+| ◐ 🆕 2026-12-20 | Fellowes Brands | Industrial Design Intern | Schaumburg, IL, United States | intern | [link](https://jobright.ai/jobs/info/6b295db88adab3bec5615114?utm_campaign=1049&utm_source=git) |
+| ◐ 2026-12-20 | Skydio | UX Product Design Intern | San Mateo, CA, United States | intern | [link](https://jobright.ai/jobs/info/6aee14e8caf8e660b87da671?utm_campaign=1049&utm_source=git) |
+| ◐ 2026-12-20 | Clearwater Analytics | UX/UI/Technical Content Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6a975486f5337b2cf732191d?utm_campaign=1049&utm_source=git) |
+| ◐ 🆕 2026-12-21 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | intern | [link](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
+| ◐ 🆕 2026-12-21 | Microsoft | Research Intern - Algorithms for Inference Acceleration | United States | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557141678) |
+| 🔥◐ 🆕 2026-12-21 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
+| ◐ 🆕 2026-12-21 | ManTech | C/C++ Developer Intern | Lexington Park, MD | intern | [link](https://mantech.avature.net/en_US/careers/JobDetail/67703) |
+| ◐ 🆕 2026-12-21 | Airbnb | Legal Intern, Policy | United States | intern | [link](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
+| ◐ 🆕 2026-12-21 | Apple | ESCI Safer Design & Manufacturing Intern | United States of America | intern | [link](https://jobs.apple.com/en-us/details/200683925) |
+| ◐ 🆕 2026-12-21 | Duolingo | Motion Designer Thrive Intern | Detroit, MI, United States | intern | [link](https://jobright.ai/jobs/info/6b1710d8de7588c096caf478?utm_campaign=1049&utm_source=git) |
+| 🔥◐ 🆕 2026-12-21 | Duolingo | Creative Technology, Thrive Intern | Pittsburgh, PA, United States | intern | [link](https://jobright.ai/jobs/info/6b29b0ed6b78cb63837141dc?utm_campaign=1049&utm_source=git) |
+| ◐ 🆕 2026-12-22 | Riddell | AI and Automation Intern | Irving, TX | intern | [link](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
 | ◐ 2026-12-20 | TikTok | Creative Design Intern (TikTok-Design) - 2027 Summer | Los Angeles, United States | intern | [link](https://jobright.ai/jobs/info/6a750ba5b17cba569035903b?utm_campaign=1049&utm_source=git) |
 | ◐ 2026-12-20 | TikTok | Effect Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284ff45b6af1c30dbf071?utm_campaign=1049&utm_source=git) |
-|  🆕 2026-12-21 | Applied Research Associates | Data Science Intern | Alexandria, VA | intern | [link](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
-|  🆕 2026-12-21 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | intern | [link](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
-|  🆕 2026-12-21 | Motional | Research Engineering Intern - Behaviors | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) |
-|  🆕 2026-12-21 | General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | intern | [link](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) |
+|  🆕 2026-12-21 | American Honda Motor Company, Inc. | Creative Design and Research Co-op/Intern - Fall 2027 | Torrance, CA, United States | intern | [link](https://jobright.ai/jobs/info/6b29992414df4cb6e63d27e1?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Bosch | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | intern | [link](https://jobright.ai/jobs/info/6b0db15c2899ca38473892ba?utm_campaign=1049&utm_source=git) |
+|  2026-12-21 | Applied Research Associates | Data Science Intern | Alexandria, VA | intern | [link](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
+|  2026-12-21 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | intern | [link](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
+|  2026-12-21 | Motional | Research Engineering Intern - Behaviors | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) |
+|  2026-12-21 | General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | intern | [link](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) |
+|  🆕 2026-12-21 | General Motors | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | intern | [link](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
+|  🆕 2026-12-21 | ASML | Algorithm Apps Engineer Intern | San Jose, CA | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586) |
+|  🆕 2026-12-21 | SportsMed Physical Therapy | Data & Reporting Analyst Intern | Glen Rock, NJ | intern | [link](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply) |
+|  🆕 2026-12-21 | Henry Ford Health | College Intern Data Analytics | Troy, MI | intern | [link](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686) |
+|  🆕 2026-12-21 | Motional | Research Engineer Intern - PhD, Infrastructure | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8240747003#/8240747003) |
+|  🆕 2026-12-21 | Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
+|  🆕 2026-12-21 | Motional | Research Engineering Intern - Actions, Motion Planning | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8240164003#/8240164003) |
+|  🆕 2026-12-21 | The Wonderful Company | CSR Intern - Health and Wellness Data and Analytics | Shafter, CA | intern | [link](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968) |
+|  🆕 2026-12-21 | GEICO | AI Applied Research & Machine Learning Intern | Palo Alto, CA | intern | [link](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025) |
+|  🆕 2026-12-21 | Port Authority NY NJ | Business & Data Analytics Intern | NYC | intern | [link](https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false) |
+|  🆕 2026-12-21 | Baxter International | Research and Development Intern - Embedded Software | Round Lake, IL | intern | [link](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) |
+|  🆕 2026-12-21 | Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | intern | [link](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
+|  🆕 2026-12-21 | Nissan | Customer Loyalty Data Analytics Intern | Franklin, TN | intern | [link](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) |
+|  🆕 2026-12-21 | Motional | Research Engineer Intern - Infrastructure, ML Evaluation | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) |
+|  🆕 2026-12-21 | Corbion | Data Lab Intern | Lenexa, KS | intern | [link](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) |
+|  🆕 2026-12-21 | Synopsys | AI for Power and Ground Design Intern | Sunnyvale, CA | intern | [link](https://synopsys.avature.net/careers/JobDetail/20154) |
+|  🆕 2026-12-21 | Tapestry | AI PhD Resident - Grid Planning & Expansion | Mountain View, CA | intern | [link](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994308002) |
+|  🆕 2026-12-21 | Echo Neurotechnologies | Machine Learning Intern | SF | intern | [link](https://job-boards.greenhouse.io/echo/jobs/4552580009) |
+|  🆕 2026-12-21 | Ryder System | AI Intern | Florida | intern | [link](https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323) |
+|  🆕 2026-12-21 | AMETEK | Electrical Engineer Intern - Power Electronics | San Diego, CA | intern | [link](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
+|  🆕 2026-12-21 | Samsung | Sales Data Analyst Intern | Plano, TX | intern | [link](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
+|  🆕 2026-12-21 | Acuity | Data & Business Analyst Intern | Atlanta, GA | intern | [link](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) |
 |  2026-12-20 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | intern | [link](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
-|  2026-12-19 | Redwood Research | Empirical Research Intern | Berkeley, CA | intern | [link](https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true) |
-|  2026-12-19 | Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA | intern | [link](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
-|  2026-12-19 | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/293527) |
-|  2026-12-19 | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX | intern | [link](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
-|  2026-12-19 | Astera Labs | Signal Integrity Engineer Intern | San Jose, CA | intern | [link](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) |
+|  🆕 2026-12-21 | King Technology, Inc. | Graphic Design Intern | Minnetonka, MN, United States | intern | [link](https://jobright.ai/jobs/info/6b29afb6b389ac6326acfb02?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Worcester Railers HC | Spring Graphic Design Intern | Worcester, MA, United States | intern | [link](https://jobright.ai/jobs/info/6b29aa7014df4cb6e63d317e?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Kontoor Brands, Inc. | Summer Intern - Wrangler Special Projects & Collabs Design | Greensboro, NC, United States | intern | [link](https://jobright.ai/jobs/info/6b298a42095adb91852924ee?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Kontoor Brands, Inc. | Summer Intern - Wrangler Technical Design | Greensboro, NC, United States | intern | [link](https://jobright.ai/jobs/info/6b296a54095adb9185291415?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Shakopee Mdewakanton Sioux Community (SMSC) | Creative Services Internship | Prior Lake, MN, United States | intern | [link](https://jobright.ai/jobs/info/6b29961d6b78cb6383712e94?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Cleveland Metroparks | Graphic Design Intern | Valley View, OH, United States | intern | [link](https://jobright.ai/jobs/info/6b2988468c05d77f41272377?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Cleveland Metroparks | Multimedia Intern | Valley View, OH, United States | intern | [link](https://jobright.ai/jobs/info/6b29884114df4cb6e63d1dc0?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Patrick Thompson Design | Studio Intern | Detroit, MI, United States | intern | [link](https://jobright.ai/jobs/info/6b2983b2b389ac6326acddc9?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | JOOPITER | Graphic Design Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b2970528adab3bec5615b43?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | DENOVO BRANDS, LLC | Graphic Design Intern | Rogers, AR, United States | intern | [link](https://jobright.ai/jobs/info/6b29703914df4cb6e63d1051?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Gensler | University of Cincinnati/Gensler Architecture Internship | Houston, TX, United States | intern | [link](https://jobright.ai/jobs/info/6b296f84095adb91852916b2?utm_campaign=1049&utm_source=git) |
+|  2026-12-21 | Bosch | Video Production Intern - Summer 2027 - Diablo Tools | Atlanta, GA, United States | intern | [link](https://jobright.ai/jobs/info/6b27dd558adab3bec5610b76?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Naked Farmer | Manager Intern | Tampa, FL, United States | intern | [link](https://jobright.ai/jobs/info/6b2960ffb389ac6326acca84?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | The Whiting-Turner Contracting Company | Design Management Intern | Morristown, NJ, United States | intern | [link](https://jobright.ai/jobs/info/6ac54407372c01f6cd738942?utm_campaign=1049&utm_source=git) |
 |  2026-12-21 | SPX Technologies | Graphic Design Intern Job Details / our team | Burr Ridge, IL, United States | intern | [link](https://jobright.ai/jobs/info/6b0bad6d35efce80a22a3653?utm_campaign=1049&utm_source=git) |
-|  🆕 2026-12-21 | Marsh | Government Health Consulting Financial Intern | Seattle, WA | intern | [link](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
-|  🆕 2026-12-21 | Applied Research Associates | Computational Science Intern | Alexandria, VA | intern | [link](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
-|  🆕 2026-12-21 | SharkNinja | Product Development Intern | Needham, MA | intern | [link](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
-|  🆕 2026-12-21 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | intern | [link](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
-|  🆕 2026-12-21 | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | intern | [link](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
+|  2026-12-21 | Marsh | Government Health Consulting Financial Intern | Seattle, WA | intern | [link](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
+|  2026-12-21 | Applied Research Associates | Computational Science Intern | Alexandria, VA | intern | [link](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
+|  2026-12-21 | SharkNinja | Product Development Intern | Needham, MA | intern | [link](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
+|  2026-12-21 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | intern | [link](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
+|  2026-12-21 | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | intern | [link](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
+|  🆕 2026-12-21 | Centific | Technical Intern - Masters or PhD | Remote in USA | intern | [link](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD-_JR108563-1) |
+|  🆕 2026-12-21 | New Western Acquisitions | Software Development Intern | Irving, TX | intern | [link](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply) |
+|  🆕 2026-12-21 | Kelvion | People Analytics Intern | Catoosa, OK | intern | [link](https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949) |
+|  🆕 2026-12-21 | Santander | Risk Model Development Intern | Boston, MA | intern | [link](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) |
+|  🆕 2026-12-21 | Henry Ford Health | Product Operations Intern - Government Products | Remote in USA | intern | [link](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
+|  🆕 2026-12-21 | Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | intern | [link](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) |
+|  🆕 2026-12-21 | Baxter International | Embedded Software Intern - R&D | Raleigh, NC | intern | [link](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
+|  🆕 2026-12-21 | Insulet | Product Analytics Intern | Texas | intern | [link](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) |
+|  🆕 2026-12-21 | Baxter International | R&D Intern - Electrical Engineering | Round Lake, IL | intern | [link](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
+|  🆕 2026-12-21 | Western Midstream | Operations Intern | Longmont, CO | intern | [link](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
+|  🆕 2026-12-21 | Microchip Technology | Engineering Intern - Product Validation | Chandler, AZ | intern | [link](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
+|  🆕 2026-12-21 | Element Biosciences | Software Development Intern | San Diego, CA | intern | [link](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) |
+|  🆕 2026-12-21 | AMETEK | Integrated Production Services Design Intern | Pasadena, CA | intern | [link](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors) |
+|  🆕 2026-12-21 | AMETEK | Artificial Intelligence Co-op | Rochester, NY | intern | [link](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
+|  🆕 2026-12-21 | Analog Devices | Systems Integration Engineering Intern | Wilmington, MA | intern | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445) |
+|  🆕 2026-12-21 | Nuro | Scenario Reconstruction Intern | Mountain View, CA | intern | [link](https://nuro.ai/careersitem?gh_jid=8470431) |
+|  🆕 2026-12-21 | Self-Help Credit Union | Clean Energy Impact Intern | Durham, NC | intern | [link](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595) |
+|  🆕 2026-12-20 | Blue Cross Blue Shield of Massachusetts | Student Intern- Graphic Design | Boston, MA, United States | intern | [link](https://jobright.ai/jobs/info/6b16e6e10e5f00f17d068b11?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-20 | Ace Hardware Corporation | Consumer Marketing – Graphic Designer Internship - Summer 2027 (Full Time/Paid/12 Weeks) | Oak Brook, IL, United States | intern | [link](https://jobright.ai/jobs/info/6b299984095adb9185292e20?utm_campaign=1049&utm_source=git) |
 |  2026-12-20 | American Medical Association | Intern – Medical Illustration (Hybrid) | Chicago, IL, United States | intern | [link](https://jobright.ai/jobs/info/6b2835ed14df4cb6e63ccde3?utm_campaign=1049&utm_source=git) |
 |  2026-12-20 | The Dollywood Company | Herschend Creative Studios - Graphic Design Co-op Summer 2027 | Orlando, FL, United States | intern | [link](https://jobright.ai/jobs/info/6b283e91095adb918528d833?utm_campaign=1049&utm_source=git) |
 |  2026-12-20 | Herschend Family Entertainment | Herschend Creative Studios - Graphic Design Co-op Summer 2027 | Orlando, FL, United States | intern | [link](https://jobright.ai/jobs/info/6b283ac7095adb918528d6d3?utm_campaign=1049&utm_source=git) |
-|  2026-12-20 | Bosch | Video Production Intern - Summer 2027 - Diablo Tools | Atlanta, GA, United States | intern | [link](https://jobright.ai/jobs/info/6b27dd558adab3bec5610b76?utm_campaign=1049&utm_source=git) |
 |  2026-12-20 | Timberline Construction Corporation | Design Co-op | Worcester, MA, United States | intern | [link](https://jobright.ai/jobs/info/6b27cca4095adb918528c238?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | McDermott International, Ltd | Marketing Intern, Graphic Design | Houston, TX, United States | intern | [link](https://jobright.ai/jobs/info/6ad95c7c950ef68d518506e5?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Leviton | Intern, Graphic Artist (Year-Round) | Melville, NY, United States | intern | [link](https://jobright.ai/jobs/info/6ad5deea950ef68d518330bd?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Savannah River Nuclear Solutions | Summer Intern - Media Design | Aiken, SC, United States | intern | [link](https://jobright.ai/jobs/info/6aed39f9a9ea762a040959dd?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | HP IQ | Experience Design Intern (Summer 2027) | San Francisco, CA, United States | intern | [link](https://jobright.ai/jobs/info/6af531f3cbd2ee75d155febf?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Skidmore, Owings & Merrill (SOM) | Summer Intern - City Design | San Francisco, CA, United States | intern | [link](https://jobright.ai/jobs/info/6ae8e5136c51033758f43fc3?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Skidmore, Owings & Merrill (SOM) | Summer Intern - City Design | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6ae8e4ff777c336eb6d67658?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Skidmore, Owings & Merrill (SOM) | Summer Intern - City Design | Austin, Texas, United States | intern | [link](https://jobright.ai/jobs/info/6ae8e50403f4a1104b257826?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Skidmore, Owings & Merrill (SOM) | Summer Intern - City Design | Chicago, IL, United States | intern | [link](https://jobright.ai/jobs/info/6ae8e4fe777c336eb6d67653?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | WME | Intern, Digital | Beverly Hills, CA, United States | intern | [link](https://jobright.ai/jobs/info/6b2648f48adab3bec560daed?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Rivian | Technical Intern - CMF Designer, Vehicle Studio | Irvine, CA, United States | intern | [link](https://jobright.ai/jobs/info/6ad11508256e49282e6523b5?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Rivian | Technical Intern - Vehicle Design Studio, Interiors | Irvine, CA, United States | intern | [link](https://jobright.ai/jobs/info/6ad14e53a4f99fef819437d6?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | ArtsQuest | GRAPHIC DESIGN WINTER/SPRING INTERNSHIP | Bethlehem, PA, United States | intern | [link](https://jobright.ai/jobs/info/6aecb645a2661405dc2c57e0?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | WME Group | Intern, Digital | Beverly Hills, CA, United States | intern | [link](https://jobright.ai/jobs/info/6b265f248c05d77f412698ac?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | WME Group | Intern, Art + Commerce | Brooklyn, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b26143a8adab3bec560d495?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | HDR | Lighting Intern | Pennington, NJ, United States | intern | [link](https://jobright.ai/jobs/info/6aede1465c81f621d310f1fb?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | HDR | Landscape Intern | Omaha, NE, United States | intern | [link](https://jobright.ai/jobs/info/6aecc828465e3d2371381975?utm_campaign=1049&utm_source=git) |
-| ◐ 🆕 2026-12-21 | ION Group | Product Management Analyst - Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply) |
-| ◐ 🆕 2026-12-21 | ION Group | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply) |
-| ◐ 🆕 2026-12-21 | RTX | Software Engineer New Grad | Annapolis, MD | new-grad | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
+| ◐ 2026-12-21 | ION Group | Product Management Analyst - Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply) |
+| ◐ 2026-12-21 | ION Group | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply) |
+| ◐ 2026-12-21 | RTX | Software Engineer New Grad | Annapolis, MD | new-grad | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
+| ◐ 🆕 2026-12-21 | tastytrade | Junior Software Engineer | Chicago, IL | new-grad | [link](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
+| ◐ 🆕 2026-12-21 | Tastylive | Junior Software Engineer | Chicago, IL | new-grad | [link](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) |
+| ◐ 🆕 2026-12-21 | CenturyLink | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA | new-grad | [link](https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors) |
+| ◐ 🆕 2026-12-21 | CenturyLink | Software Engineer 2 | San Jose, CA | new-grad | [link](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) |
+| ◐ 🆕 2026-12-21 | Meow | Software Engineer | NYC | new-grad | [link](https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true) |
+| ◐ 🆕 2026-12-21 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA | new-grad | [link](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | ◐ 2026-12-20 | Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN | new-grad | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594) |
-|  🆕 2026-12-21 | Weekday AI | Associate Forward Deployed Engineer | Remote in USA | new-grad | [link](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
-|  🆕 2026-12-21 | Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX | new-grad | [link](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |
-|  🆕 2026-12-21 | State of Georgia | Data Engineer 1 | Atlanta, GA | new-grad | [link](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) |
-|  🆕 2026-12-21 | Trane Technologies | Accelerated Development Program - AI & Analytics | Davidson, NC | new-grad | [link](https://careers.tranetechnologies.com/global/en/job/JR-7594) |
-|  🆕 2026-12-21 | GlobalFoundries | New Product Development Test Engineer New Grad | Richardson, TX | new-grad | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141) |
-|  🆕 2026-12-21 | Texas A&M University System | Software Applications Developer 1 | College Station, TX | new-grad | [link](https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1) |
-|  🆕 2026-12-21 | ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
-|  🆕 2026-12-21 | Elliott Davis | Associate Data Engineer | Nashville, TN | new-grad | [link](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
-|  🆕 2026-12-21 | Lilly USA | Associate Director – Digital/Data Lead | Houston, TX | new-grad | [link](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Houston-TX/Associate-Director---Digital-Data-Lead_R-117051) |
-|  🆕 2026-12-21 | Greenwood Village South | Data Engineering Associate | Des Moines, IA | new-grad | [link](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985) |
-|  2026-12-20 | Parambil | Forward Deployed Engineer | NYC | new-grad | [link](https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application?embed=true) |
-|  2026-12-20 | Gartner | Associate Data Analyst | Stamford, CT | new-grad | [link](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838) |
-|  2026-12-20 | FirstEnergy | Data Analyst 1/2 - Supply Chain Analytics | Akron, OH | new-grad | [link](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286) |
-|  2026-12-20 | Actively AI | Applied Research Engineer New Grad | NYC | new-grad | [link](http://www.actively.ai/careers?gh_jid=5516477008) |
-|  2026-12-20 | Tutor Intelligence | Electrical Engineer – Early Career - Robotics | Watertown, MA | new-grad | [link](https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true) |
-|  2026-12-19 | General Dynamics Information Technology | AI Engineer Associate | Falls Church, VA | new-grad | [link](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
-|  2026-12-19 | Boeing | Associate/Entry Level Design, Analysis and Test Engineer | St Charles, MO | new-grad | [link](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330) |
-|  🆕 2026-12-21 | Eversource Energy | Associate Analyst - Project Controls, Risk Management | Hooksett, NH | new-grad | [link](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010) |
-|  2026-12-19 | JP Morgan Chase | Market Risk Time Series Analytics Analyst | Jersey City, NJ | new-grad | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076) |
-|  2026-12-19 | JP Morgan Chase | Public Finance Analyst - Digital Products | SF | new-grad | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818458) |
-| ⭐ 🆕 2026-12-21 | Google | Software Engineer, Control Plane | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/120093372961432262) |
-| ⭐ 🆕 2026-12-21 | Google | Software Engineer, Generative Media AI, Apparel ML | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/103983466030211782) |
-| ⭐ 🆕 2026-12-21 | Apple | Firmware Engineer - Human Interface Devices | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701926) |
-| ⭐ 2026-12-19 | Apple | macOS/iOS Software Engineer, Sensing Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699654) |
-| ⭐ 2026-12-19 | Apple | Embedded Software Engineer - Firmware | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701872) |
-| ⭐ 2026-12-19 | Apple | iOS & macOS Software Engineer, Screen Time | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701763) |
-| ⭐ 2026-12-19 | Apple | Software Engineer, Distributed Build Systems - PA&T | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701906) |
-| ◐ 🆕 2026-12-21 | Cloudflare | Systems Reliability Engineer (SRE), Edge | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821) |
-| ◐ 🆕 2026-12-21 | Cohere | Product Security Engineer, North Security | Toronto | full-time | [link](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2) |
-| ◐ 🆕 2026-12-21 | NBCUniversal (DreamWorks) | Video Engineer | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000168272305) |
-| ◐ 🆕 2026-12-21 | Google | AI and Electronic Design Automation Research Engineer, DeepMind | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/92680349057721030) |
-| ◐ 🆕 2026-12-21 | Google | Data Center Mechanical Engineer, Execution Engineering NASA | San Francisco, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/83237743198380742) |
-| ◐ 2026-12-19 | Anthropic | Finance Systems Integration Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5515771008) |
-| ◐ 2026-12-19 | Apple | Data Scientist,  Apple Wallet  Analytics | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701448) |
-| ◐ 2026-12-19 | Apple | Machine Learning Systems Engineer – Video Computer Vision | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701400) |
-| ◐ 2026-12-19 | Apple | Applied AI Engineer - Health | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701684) |
-| ◐ 2026-12-19 | Apple | Data Engineering Lead  — Video Engineering | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701796) |
-| ◐ 2026-12-19 | Apple | Software Development Engineer - iOS for Keyboard | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701727) |
-| ◐ 2026-12-19 | Apple | AIML Data Operations Team Lead | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699111) |
-| ◐ 2026-12-19 | Apple | Software Development Engineer - Cellular (Instrument Engineering) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200692246) |
-|  2026-12-21 | Mercury | Marketing Compliance Specialist | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | full-time | [link](https://job-boards.greenhouse.io/mercury/jobs/6292903004) |
-|  2026-12-21 | OpenAI | Technical Threat Investigator (Violent Activities) | New York City | full-time | [link](https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0) |
-|  2026-12-21 | Apple | US - Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/114438158) |
-|  🆕 2026-12-21 | Apple | Global Insights & Support Analyst Lead | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697607) |
-|  🆕 2026-12-20 | Warner Bros Games | Inventory Operations Associate (REG FT) | IL Chicago 676 N. Michigan Ave | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/IL-Chicago-676-N-Michigan-Ave/Inventory-Operations-Associate--REG-FT-_R000109987) |
-|  🆕 2026-12-21 | Normal Computing | Solutions Engineer, AI Infrastructure | Mountain View, CA | full-time | [link](https://jobs.ashbyhq.com/NormalComputing/c1974eda-ca4c-4b59-b04d-dd493385cce7) |
-|  🆕 2026-12-21 | Anduril | Factory Operations Center Chief - AI Decision Support | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5332900007?gh_jid=5332900007) |
-|  🆕 2026-12-21 | Anduril | Sustaining Hardware Engineer, Imaging  | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333045007?gh_jid=5333045007) |
-|  2026-12-21 | SpaceX | Data Infrastructure Operations Specialist II (Starlink) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8995309002?gh_jid=8995309002) |
-|  🆕 2026-12-21 | SpaceX | Security Engineer (Identity and Access Management) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002) |
-|  2026-12-19 | Scopely | D2C Payments Lead | US - Culver City, California, United States; US - San Francisco, California, United States | full-time | [link](https://job-boards.greenhouse.io/scopely/jobs/5508820008?gh_jid=5508820008) |
-|  2026-12-19 | Supabase | Support Associate | Remote, AMER | full-time | [link](https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902) |
-|  2026-12-19 | Snowflake | Workplace Coordinator | US-NY-New York | full-time | [link](https://jobs.ashbyhq.com/snowflake/dfb5f245-c9a2-431a-bdaf-8d2a329b4d7d) |
-|  2026-12-19 | Apple | Event Coordinator, Apple Ads (AMR) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701944) |
-|  2026-12-19 | Apple | Engineering Program Specialist - R&D Source | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200695231) |
-|  2026-12-19 | Apple | Commercial Management Analyst, Apple Retail | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701902) |
-|  2026-12-19 | Anduril | Manufacturing Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329973007?gh_jid=5329973007) |
-|  🆕 2026-12-21 | Gusto | Workplace Coordinator - Scottsdale | Scottsdale, AZ - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8496092) |
-|  🆕 2026-12-21 | Gusto | Workplace Lead - Atlanta | Atlanta, GA - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8496081) |
-|  2026-12-21 | Anduril | Chief of Fires, Factory Operations Center | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5299082007?gh_jid=5299082007) |
-|  🆕 2026-12-21 | Anduril | Program Assistant | Costa Mesa, California, United States; Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333080007?gh_jid=5333080007) |
-|  2026-12-21 | Harvey | CX Specialist | San Francisco | full-time | [link](https://jobs.ashbyhq.com/harvey/0218421f-4d30-452b-becc-3323663bebd1) |
-|  2026-12-21 | Harvey | CX Specialist | New York | full-time | [link](https://jobs.ashbyhq.com/harvey/63e795a4-a2c5-44a9-b903-13938d23b048) |
-|  2026-12-21 | Harvey | CX Specialist | Remote | full-time | [link](https://jobs.ashbyhq.com/harvey/baca08b9-a1e0-4123-b4c8-0009120b7bb4) |
+| 🔥◐ 🆕 2026-12-21 | Intel | TD Memory Quality and Reliability Engineer | Santa Clara, CA | new-grad | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/TD-memory-Quality-and-Reliability-Engineer_JR0290032) |
+| ◐ 🆕 2026-12-21 | NVIDIA | Postdoctoral Researcher New Grad - Quantum Simulation and AI Research | Austin, TX | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089) |
+|  🆕 2026-12-22 | Verisk | Data Analyst - Commercial Property Insurance Programs | Jersey City, NJ | new-grad | [link](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278) |
+|  2026-12-21 | Weekday AI | Associate Forward Deployed Engineer | Remote in USA | new-grad | [link](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
+|  2026-12-21 | Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX | new-grad | [link](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |
+|  2026-12-21 | State of Georgia | Data Engineer 1 | Atlanta, GA | new-grad | [link](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) |
+|  2026-12-21 | Trane Technologies | Accelerated Development Program - AI & Analytics | Davidson, NC | new-grad | [link](https://careers.tranetechnologies.com/global/en/job/JR-7594) |
 
-## 🎯 Target companies (748 recent)
+## 🎯 Target companies (727 recent)
 
 | Posted | Company | Role | Location | Level · Term | Apply |
 |---|---|---|---|---|---|
 | ⭐ 2026-12-16 | Intel | CPU Physical Design Engineer Intern | Austin, TX | intern | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135) |
 | ⭐ 2026-12-10 | Adobe | Design Engineer Intern | SF | intern | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |
-| 🔥⭐ 2026-12-20 | Pinterest | UX Quantitative Research Intern (USA) | United States | intern | [link](https://jobright.ai/jobs/info/6aee6935bd2f33eea72dbe6b?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | TikTok | AI Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | TikTok | Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284decb96192a3684e64b?utm_campaign=1049&utm_source=git) |
+| ⭐ 2026-12-20 | Pinterest | UX Quantitative Research Intern (USA) | United States | intern | [link](https://jobright.ai/jobs/info/6aee6935bd2f33eea72dbe6b?utm_campaign=1049&utm_source=git) |
+| ⭐ 2026-12-20 | TikTok | AI Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git) |
+| ⭐ 2026-12-20 | TikTok | Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284decb96192a3684e64b?utm_campaign=1049&utm_source=git) |
 | ⭐ 2026-12-19 | Stripe | Product Design Intern | San Francisco, California, United States | intern | [link](https://jobright.ai/jobs/info/6aed1809465e3d23713846f7?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 🆕 2026-12-01 | Microsoft | UX Engineer: Intern Opportunities for University Students | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200068432) |
 | ⭐ 2026-12-01 | Microsoft | UX Engineer Intern | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
 | ⭐ 2026-11-24 | Meta | Research Scientist Intern - Machine Learning for Robust 3D Perception | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/1482835147112669) |
 | ⭐ 2026-12-15 | NVIDIA | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
@@ -158,20 +157,20 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-08 | Mercury | Software Engineer Intern | SF | intern | [link](https://job-boards.greenhouse.io/mercury/jobs/6284031004) |
 | ⭐ 2026-12-08 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | ⭐ 2026-12-07 | Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | intern | [link](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
-| 🔥⭐ 🆕 2026-12-07 | Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200070001) |
 | ⭐ 2026-12-07 | Microsoft | Software Engineer Intern - CoreAI | SF | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | ⭐ 2026-12-07 | NVIDIA | Product Management MBA Intern | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) |
 | ⭐ 2026-12-08 | Samsung Research America | Computational Designer Intern - 3D Specialist | SF | intern | [link](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) |
 | ⭐ 2026-12-04 | Amazon | Software Engineer Intern | SF | intern | [link](https://amazon.jobs/en/jobs/10619681/software-engineering-intern) |
 | ⭐ 2026-12-01 | Robinhood | Product Design Intern (Summer 2027) | New York, NY | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
-| 🔥⭐ 🆕 2026-12-01 | Microsoft | UX Research: Intern Opportunities for University Students | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200068431) |
-| 🔥⭐ 🆕 2026-12-01 | Microsoft | Product Design: Internship Opportunities for University Students | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200057343) |
 | ⭐ 2026-12-01 | ByteDance | Software Engineer Intern - CIS | San Jose, CA | intern | [link](https://jobs.bytedance.com/en/position/7713877957139810613/detail) |
 | ⭐ 2026-12-01 | Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8417735) |
 | ⭐ 2026-12-01 | ByteDance | Software Engineer Graduate Intern | San Jose, CA | intern | [link](https://jobs.bytedance.com/en/position/7714218114375764277/detail) |
+| 🔥◐ 🆕 2026-12-21 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
 | ◐ 2026-11-25 | NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
 | ◐ 2026-11-24 | Snowflake | Product Management Intern (Summer 2027) | US-CA-Menlo Park | intern | [link](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) |
 | ◐ 2026-11-24 | Amazon | Front-End Engineer Intern | Seattle, WA | intern | [link](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us) |
+| ◐ 2026-12-16 | Anduril | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
+| ◐ 2026-12-16 | Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | intern | [link](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA | intern | [link](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | intern | [link](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) |
@@ -183,8 +182,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern | San Diego, CA | intern | [link](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | intern | [link](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Portland, OR | intern | [link](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) |
-| ◐ 2026-12-16 | Anduril | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
-| ◐ 2026-12-16 | Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
 | ◐ 2026-12-16 | Amazon | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Boston, MA | intern | [link](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
 | ◐ 2026-12-16 | Amazon | 2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD) | Seattle, WA | intern | [link](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) |
 | ◐ 2026-12-16 | Amazon | NLP Engineer Intern - Artificial General Intelligence | Boston, MA | intern | [link](https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
@@ -199,11 +196,11 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-11 | Amazon | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | Redmond, WA | intern | [link](https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) |
 | ◐ 2026-12-11 | Amazon | ASIC Engineer Intern | Austin, TX | intern | [link](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) |
 | ◐ 2026-12-11 | TikTok | Machine Learning Engineer Intern - TikTok Privacy and Security | San Jose, CA | intern | [link](https://lifeattiktok.com/search/7717552744619428101) |
-| 🔥◐ 🆕 2026-12-09 | Microsoft | Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200070611) |
 | ◐ 2026-12-08 | Amazon | ASIC Engineer Intern | Cupertino, CA | intern | [link](https://amazon.jobs/en/jobs/10532796/asic-engineer) |
+| 🔥◐ 🆕 2026-12-21 | Duolingo | Creative Technology, Thrive Intern | Pittsburgh, PA, United States | intern | [link](https://jobright.ai/jobs/info/6b29b0ed6b78cb63837141dc?utm_campaign=1049&utm_source=git) |
 | ◐ 2026-12-04 | NVIDIA | Agentic AI Engineer Intern - Summer 2027 | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) |
-| ◐ 2026-12-03 | Amazon | Robotics - System Admin Engineer Intern 2027 | Austin, TX | intern | [link](https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027) |
-| ◐ 2026-12-03 | Intel | Design Verification Engineer Intern | Santa Clara, CA | intern | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) |
+|  2026-12-03 | Amazon | Robotics - System Admin Engineer Intern 2027 | Austin, TX | intern | [link](https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027) |
+|  2026-12-03 | Intel | Design Verification Engineer Intern | Santa Clara, CA | intern | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) |
 |  2026-11-30 | Netflix | Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027 | Los Gatos, California, United States of America | intern | [link](https://explore.jobs.netflix.net/careers/job/790319819644) |
 |  2026-11-30 | Amazon | Software Developer Engineer Intern | San Jose, CA | intern | [link](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) |
 |  2026-11-30 | NVIDIA | Hardware Applications Engineer Intern - Physical AI | Santa Clara, CA | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
@@ -222,9 +219,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-07 | Duolingo | Technical Animator, Thrive Intern | Pittsburgh, PA | intern | [link](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) |
 |  2026-12-09 | Samsung Research America | Machine Learning Research Engineer Intern - AI Agent Security | Mountain View, CA | intern | [link](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) |
 |  2026-12-09 | Cerebras | System Engineer Intern | Sunnyvale, CA | intern | [link](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b/application?embed=true) |
-|  2026-12-08 | Waymo | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, California | intern | [link](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
+| 🔥 🆕 2026-12-08 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Mountain View, California | intern | [link](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 |  2026-12-07 | Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | intern | [link](https://careers.withwaymo.com/jobs?gh_jid=8458009) |
-| 🔥 🆕 2026-12-01 | Microsoft | Applied Scientist: Internship Opportunities, Turing | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200064446) |
 |  2026-12-01 | Anduril | 2027 Optical Engineer Intern | Boulder, Colorado, United States; Waltham, Massachusetts, United States | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
 |  2026-12-01 | Anduril | Optical Engineer Intern | Waltham, MA | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 |  2026-11-30 | Anduril | 2027 Business Systems Engineer Intern - AES | Costa Mesa, California, United States | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
@@ -232,24 +228,23 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-15 | Roblox | [2027] Engine Software Engineer, Early Career | San Mateo, CA, United States | new-grad | [link](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
 | ⭐ 2026-12-11 | Intel | Physical Design Engineer | Santa Clara, CA | new-grad | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Physical-Design-Engineer_JR0289948) |
 | ⭐ 2026-12-10 | Qualcomm | Next-Gen High-Speed HBM - LPDDR Memory Controller ASIC Digital Design Engineer - ASIC Engineering | San Diego, CA | new-grad | [link](https://qualcomm.eightfold.ai/careers/job/446722476244) |
-| ⭐ 2026-12-07 | Intel | Silicon Packaging Design Engineer | Hillsboro, OR | new-grad | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Engineer_JR0289142) |
 | ⭐ 2026-12-16 | Microsoft | Software Engineer Security | Redmond, WA | new-grad | [link](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
 | ⭐ 2026-12-15 | Roblox | [2027] Frontend Software Engineer, Early Career | San Mateo, CA, United States | new-grad | [link](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
 | ⭐ 2026-12-15 | Roblox | [2027] Security Software Engineer, Early Career | San Mateo, CA, United States | new-grad | [link](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | ⭐ 2026-12-10 | Microsoft | Software Engineer - Engineering Operations | United States | new-grad | [link](https://apply.careers.microsoft.com/careers/job/1970393557113270) |
 | ⭐ 2026-12-09 | ByteDance | Software Engineer Graduate - GPU Resource Efficiency | San Jose, CA | new-grad | [link](https://jobs.bytedance.com/en/position/7717152533458979125/detail) |
 | ⭐ 2026-12-09 | Amazon | Forward Deployed Engineer – Software Engineer Early Career | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) |
-| ⭐ 2026-12-07 | Apple | Home Energy Software Engineer | Cupertino, CA | new-grad | [link](https://jobs.apple.com/en-us/details/200693245) |
 | ⭐ 2026-12-04 | Microsoft | Software Engineer | Annapolis Junction, MD | new-grad | [link](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | ◐ 2026-12-02 | ByteDance | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA | new-grad | [link](https://jobs.bytedance.com/en/position/7714132455716948277/detail) |
 | ◐ 2026-12-02 | Qualcomm | Software Engineer - Software Engineering | Santa Clara, CA | new-grad | [link](https://qualcomm.eightfold.ai/careers/job/446722449905) |
 | ◐ 2026-11-30 | NVIDIA | Deep Learning Software Engineer New Grad - Inference and Model Optimization | Remote in USA | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) |
+| 🔥◐ 🆕 2026-12-21 | Intel | TD Memory Quality and Reliability Engineer | Santa Clara, CA | new-grad | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/TD-memory-Quality-and-Reliability-Engineer_JR0290032) |
 | ◐ 2026-11-24 | Amazon | Front-End Engineer | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
 | ◐ 2026-12-17 | SpaceX | Software Engineer | Washington, DC | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8980338002) |
+| ◐ 2026-12-16 | Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations | new-grad | [link](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
 | ◐ 2026-12-18 | NVIDIA | Developer Technology Engineer New Grad - AI | Salt Lake City, UT | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | ◐ 2026-12-18 | Amazon | Software Development Engineer | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10508336/software-development-engineer) |
 | ◐ 2026-12-18 | Amazon | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
-| ◐ 2026-12-16 | Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations | new-grad | [link](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
 | ◐ 2026-12-15 | SpaceX | Full Stack Software Engineer (CI/CD) - CI/CD | Hawthorne, CA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8987261002) |
 | ◐ 2026-12-17 | TikTok | Research Engineer Graduate - Privacy Innovation Lab | San Jose, CA | new-grad | [link](https://lifeattiktok.com/search/7720069798315804933) |
 | ◐ 2026-12-17 | Amazon | Software Development Engineer - SoC HAL | Cupertino, CA | new-grad | [link](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) |
@@ -275,7 +270,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-08 | Amazon | Hardware Development Engineer LEO, Early Career 2027, Early Career - 2027 | Seattle, WA | new-grad | [link](https://www.amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027) |
 | ◐ 2026-12-08 | Amazon | Hardware Development Engineer LEO – Early Career | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027) |
 | ◐ 2026-12-08 | Amazon | ASIC Engineer | Cupertino, CA | new-grad | [link](https://amazon.jobs/en/jobs/10613806/asic-engineer) |
-| ◐ 2026-12-07 | Adobe | Research Scientist/Engineer | Seattle, WA | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) |
+|  2026-12-07 | Adobe | Research Scientist/Engineer | Seattle, WA | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) |
 |  2026-12-03 | SpaceX | Software Engineer - Starlink Aviation | Redmond, WA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8968043002) |
 |  2026-12-03 | SpaceX | Software Engineer - Starlink Enterprise Products | Redmond, WA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8968037002) |
 |  2026-12-01 | Verkada | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA United States | new-grad | [link](https://job-boards.greenhouse.io/verkada/jobs/5298961007) |
@@ -303,8 +298,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | PayPal | Machine Learning Engineer - Machine Learning Engineering | San Jose, CA | new-grad | [link](https://paypal.eightfold.ai/careers/job/274923791064) |
 |  2026-11-30 | Anduril | 2027 New Grad Optical Engineer | Waltham, Massachusetts, United States | new-grad | [link](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007) |
 |  2026-11-30 | Anduril | Optical Engineer New Grad | Waltham, MA | new-grad | [link](https://boards.greenhouse.io/andurilindustries/jobs/5289997007) |
-|  2026-11-21 | SpaceX | New Graduate Engineer, Electrical (Starfall) | Hawthorne, CA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) |
-|  2026-11-21 | SpaceX | New Graduate Engineer - Electrical | Hawthorne, CA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8957873002) |
 | ⭐ 2026-12-18 | DoorDash | 3D Printing Technician | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8502147) |
 | ⭐ 2026-12-18 | OpenAI | Analog Design Engineer, AI for Chip Design | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a) |
 | ⭐ 2026-12-18 | Google | Quantum Device Design Engineer, Quantum AI | Goleta, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/76808933070512838) |
@@ -321,47 +314,42 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-11 | Apple | Kernel Driver Engineer - Graphics, Games, & ML | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699346) |
 | ⭐ 2026-12-11 | Apple | SoC Physical Design Engineer, PnR | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698989) |
 | ⭐ 2026-12-11 | Apple | Hardware System Design Engineer - Apple Vision Pro | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699159) |
+| ⭐ 2026-12-10 | Snapchat | Digital IC Design Engineer | Vancouver, WA - 805 Broadway | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Vancouver-WA---805-Broadway/Digital-IC-Design-Engineer_R0047719-1) |
 | ⭐ 2026-12-10 | Apple | DDR Mixed-Signal Circuit Design Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200662899) |
 | ⭐ 2026-12-09 | Anthropic | Chip Physical Design Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506813008) |
 | ⭐ 2026-12-09 | OpenAI | RTL Design Engineer – Interconnect & Network Datapath | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/6cf91ff5-a811-435c-bf93-f3d958896599) |
-| ⭐ 2026-12-09 | Snapchat | Digital IC Design Engineer | Vancouver, WA - 805 Broadway | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Vancouver-WA---805-Broadway/Digital-IC-Design-Engineer_R0047719-1) |
 | ⭐ 2026-12-08 | Apple | Ergo Mechanical Product Design Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698010) |
-| ⭐ 2026-12-08 | Apple | ASIC Design Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698012) |
-| ⭐ 2026-12-08 | Apple | Haptics Product Design Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698494) |
-| ⭐ 🆕 2026-12-21 | Google | Software Engineer, Control Plane | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/120093372961432262) |
-| ⭐ 🆕 2026-12-21 | Google | Software Engineer, Generative Media AI, Apparel ML | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/103983466030211782) |
-| ⭐ 🆕 2026-12-21 | Apple | Firmware Engineer - Human Interface Devices | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701926) |
+| ⭐ 2026-12-21 | Apple | Firmware Engineer - Human Interface Devices | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701926) |
 | ⭐ 2026-12-04 | Anthropic | Frontend Chip Design Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5500970008) |
 | ⭐ 2026-12-04 | OpenAI | Hardware Design Engineer, AI for Chip Design | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443) |
 | ⭐ 2026-12-03 | Ubisoft | Game Economy Designer | Barcelona, CT | full-time | [link](https://jobs.smartrecruiters.com/Ubisoft2/744000165080829) |
-| ⭐ 🆕 2026-12-03 | Activision Blizzard King | Lead Gameplay Designer - Methodical Games | Raleigh | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Raleigh/Lead-Gameplay-Designer---Methodical-Games_R028455) |
-| ⭐ 🆕 2026-12-03 | Activision Blizzard King | Rendering Engineer - Methodical Games | Raleigh | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Raleigh/Rendering-Engineer---Methodical-Games_R028457) |
-| ⭐ 🆕 2026-12-03 | Activision Blizzard King | Lead Gameplay Scripter (Design) - Methodical Games | Raleigh | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Raleigh/Lead-Gameplay-Scripter--Design----Methodical-Games_R028454) |
 | ⭐ 2026-12-19 | Apple | macOS/iOS Software Engineer, Sensing Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699654) |
 | ⭐ 2026-12-19 | Apple | Embedded Software Engineer - Firmware | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701872) |
 | ⭐ 2026-12-19 | Apple | iOS & macOS Software Engineer, Screen Time | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701763) |
 | ⭐ 2026-12-19 | Apple | Software Engineer, Distributed Build Systems - PA&T | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701906) |
 | ⭐ 2026-12-01 | DoorDash | Harness / Interconnect Design Engineer (Flex) | Oakland, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8433824) |
 | ⭐ 2026-11-30 | Sony Pictures Animation | Motion Graphics Designer and Animator - Feature | Los Angeles, California, United States | full-time | [link](https://job-boards.greenhouse.io/sonypicturesanimation/jobs/8219808003) |
-| ⭐ 2026-12-18 | Roblox | Software Engineer, Continuous Integration | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) |
-| ⭐ 2026-12-18 | Roblox | Software Engineer, Creator Content | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8475761?gh_jid=8475761) |
 | ⭐ 2026-12-18 | Twitch | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8993679002) |
 | ⭐ 2026-12-18 | Twilio | Software Engineer (L2) Supernetwork | Remote - Estonia | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8494651) |
+| ⭐ 2026-12-18 | Roblox | Software Engineer, Continuous Integration | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) |
+| ⭐ 2026-12-18 | Roblox | Software Engineer, Creator Content | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8475761?gh_jid=8475761) |
 | ⭐ 2026-12-18 | Cloudflare | Software Engineer, Application Security | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452) |
 | ⭐ 2026-12-18 | ElevenLabs | Full-Stack Engineer (Backend Leaning) - Platform Engineering | Remote | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
 | ⭐ 2026-12-18 | ElevenLabs | Full-Stack Engineer (Backend Leaning) - Payments Engineering | Remote | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
 | ⭐ 2026-12-18 | Apple | Systems Software Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700499) |
 | ⭐ 2026-12-18 | Apple | Industrial Design Studio Coordinator | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701787) |
-| ⭐ 2026-12-17 | Roblox | Security Software Engineer Technical Lead - Threat Vulnerability Management  | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8440816?gh_jid=8440816) |
 | ⭐ 2026-12-17 | Twitch | Software Engineer I, Creator Monetization | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8986120002) |
-| ⭐ 2026-12-17 | OpenAI | Software Engineer, Distributed Systems Reliability | Seattle | full-time | [link](https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23) |
+| ⭐ 2026-12-17 | Roblox | Security Software Engineer Technical Lead - Threat Vulnerability Management  | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8440816?gh_jid=8440816) |
 | ⭐ 2026-12-17 | Palantir | Software Engineer - Connectivity Platform and Product | New York, NY | full-time | [link](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) |
+| ⭐ 2026-12-17 | OpenAI | Software Engineer, Distributed Systems Reliability | Seattle | full-time | [link](https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23) |
 | ⭐ 2026-12-17 | Google | UX Researcher, AI and Infrastructure | Kirkland, WA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124278423454393030) |
 | ⭐ 2026-12-17 | Apple | Camera Embedded Software Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701285) |
 | ⭐ 2026-12-17 | Apple | Software Engineer, System Services & Daemons, Core OS | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701142) |
 | ⭐ 2026-12-17 | Apple | Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700325) |
 | ⭐ 2026-12-17 | Apple | Localization Software Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698326) |
 | ⭐ 2026-12-17 | Apple | Software Engineer, Accessibility | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700596) |
+| ⭐ 2026-11-23 | Notion | Design Engineer, Notion.com | New York, New York | full-time | [link](https://jobs.ashbyhq.com/notion/881d1ece-c6a4-476d-b18d-d699627195e5) |
+| ⭐ 2026-11-23 | Google | ASIC Design Engineer, Cloud TPU | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124040766807777990) |
 | ⭐ 2026-12-16 | Vercel | Software Engineer, Full-Stack | Hybrid - San Francisco, New York City | full-time | [link](https://job-boards.greenhouse.io/vercel/jobs/6288853004) |
 | ⭐ 2026-12-16 | Roblox | Software Engineer, Subscriptions | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8431246?gh_jid=8431246) |
 | ⭐ 2026-12-16 | Google | UX Designer, YouTube Partner Program | San Bruno, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/74770369793139398) |
@@ -369,43 +357,39 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-16 | Apple | Software Development Engineer in Test, Full Stack, Creativity Apps | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700503) |
 | ⭐ 2026-12-16 | Apple | AR/VR Software Engineer - Spatial System UI, Vision Products Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200696147) |
 | ⭐ 2026-12-16 | Apple | Software Engineer, Automations and Shortcuts, Proactive | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200675289) |
-| ⭐ 2026-11-23 | Notion | Design Engineer, Notion.com | New York, New York | full-time | [link](https://jobs.ashbyhq.com/notion/881d1ece-c6a4-476d-b18d-d699627195e5) |
-| ⭐ 2026-11-23 | Google | ASIC Design Engineer, Cloud TPU | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124040766807777990) |
-| ⭐ 2026-11-21 | Snapchat | Design Engineer, Core Snapchat | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Design-Engineer--Core-Snapchat_R0046158-1) |
-| ⭐ 2026-11-21 | Snapchat | PCB Design Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/PCB-Design-Engineer_R0045397-1) |
-| ⭐ 🆕 2026-11-21 | Activision Blizzard King | Associate Technical Artist (Contract) | Los Angeles | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Los-Angeles/Associate-Technical-Artist--Contract-_R028245) |
-| ⭐ 2026-12-15 | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | New York City | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8383896) |
-| ⭐ 2026-12-15 | Dropbox | Backend Product Software Engineer, Product Trust | Remote - US: Select locations | full-time | [link](https://jobs.dropbox.com/listing/8415561?gh_jid=8415561) |
-| ⭐ 2026-12-15 | Coinbase | Software Engineer (Prime Spot) | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) |
-| ⭐ 2026-12-15 | OpenAI | Software Engineer, Youth Well-Being | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
-| ⭐ 2026-12-15 | OpenAI | Software Engineer, API SDK | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) |
-| ⭐ 2026-12-15 | Google | Industrial Design CAD Sculptor, Devices and Services | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/88901005470507718) |
-| ⭐ 2026-12-15 | Google | Search Design System Data Scientist | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/135133270395232966) |
-| ⭐ 2026-12-15 | Apple | Software Engineer, cloudOS Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699891) |
-| ◐ 2026-12-14 | Robinhood | Software Engineer | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132) |
-| ◐ 2026-12-14 | Robinhood | Software Engineer | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
+| ⭐ 2026-11-22 | Snapchat | Design Engineer, Core Snapchat | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Design-Engineer--Core-Snapchat_R0046158-1) |
+| ⭐ 2026-11-22 | Snapchat | PCB Design Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/PCB-Design-Engineer_R0045397-1) |
+| ◐ 2026-12-15 | Dropbox | Backend Product Software Engineer, Product Trust | Remote - US: Select locations | full-time | [link](https://jobs.dropbox.com/listing/8415561?gh_jid=8415561) |
+| ◐ 2026-12-15 | Coinbase | Software Engineer (Prime Spot) | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) |
+| ◐ 2026-12-15 | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | New York City | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8383896) |
+| ◐ 2026-12-15 | OpenAI | Software Engineer, Youth Well-Being | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
+| ◐ 2026-12-15 | OpenAI | Software Engineer, API SDK | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) |
+| ◐ 2026-12-15 | Google | Industrial Design CAD Sculptor, Devices and Services | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/88901005470507718) |
+| ◐ 2026-12-15 | Google | Search Design System Data Scientist | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/135133270395232966) |
+| ◐ 2026-12-15 | Snapchat | Embedded Software Engineer, Wireless Cellular, Level 5 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Wireless-Cellular--Level-5_R0047765-1) |
+| ◐ 2026-12-15 | Apple | Software Engineer, cloudOS Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699891) |
+| ◐ 2026-12-14 | Robinhood | Software Engineer | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136) |
+| ◐ 2026-12-14 | Robinhood | Software Engineer | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099) |
 | ◐ 2026-12-14 | Robinhood | Software Engineer II, Backend | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890) |
 | ◐ 2026-12-14 | Ramp | Software Engineer, Backend, Billing | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1) |
+| ◐ 2026-12-14 | Palantir | Full Stack Software Engineer - Sovereign AI Platform | New York, NY | full-time | [link](https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c) |
 | ◐ 2026-12-14 | OpenAI | Software Engineer, Delivery / CD | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2) |
 | ◐ 2026-12-14 | OpenAI | Founding Engineer, Verticals | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/9e1a3c73-62bc-41b6-a485-7779dc8cc176) |
 | ◐ 2026-12-14 | OpenAI | Software Engineer, Model Serving Platform (Performance) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09) |
-| ◐ 2026-12-14 | Palantir | Full Stack Software Engineer - Sovereign AI Platform | New York, NY | full-time | [link](https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c) |
-| ◐ 2026-12-14 | Snapchat | Embedded Software Engineer, Wireless Cellular, Level 5 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Wireless-Cellular--Level-5_R0047765-1) |
-| ◐ 🆕 2026-12-14 | Warner Bros Games | Advanced Software Engineer | UT Salt Lake City 175 East 400 South | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Advanced-Software-Engineer_R000110245) |
 | ◐ 2026-12-14 | Apple | AR/VR Software Engineer - Capture, Vision Products Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699408) |
 | ◐ 2026-12-14 | Apple | File Systems Software Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699591) |
 | ◐ 2026-12-14 | Apple | Materials Engineer, Packaging Product Design | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200691003) |
 | ◐ 2026-12-14 | Apple | CAD Software Engineer, Silicon Design Infrastructure | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699588) |
-| ◐ 2026-12-16 | Anduril | PCB Design Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329419007?gh_jid=5329419007) |
 | ◐ 2026-12-16 | Writer | Design engineer (US) | New York City, NY | full-time | [link](https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4) |
+| ◐ 2026-12-16 | Anduril | PCB Design Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329419007?gh_jid=5329419007) |
+| ◐ 2026-11-22 | Snapchat | Software Engineer, C++, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--C----Level-4_R0046977-1) |
+| ◐ 2026-11-22 | Snapchat | Software Engineer, C++, Level 5 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--C----Level-5_R0047035-1) |
 | ◐ 2026-12-15 | Normal Computing | Custom Memory Design Engineer | Mountain View, CA | full-time | [link](https://jobs.ashbyhq.com/NormalComputing/4ab438bd-0929-4c05-956a-0b5143fea7ab) |
 | ◐ 2026-12-12 | Twilio | Software Engineer (L2) | Remote - US | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8476924) |
-| ◐ 2026-11-21 | Snapchat | Software Engineer, C++, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--C----Level-4_R0046977-1) |
-| ◐ 2026-11-21 | Snapchat | Software Engineer, C++, Level 5 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--C----Level-5_R0047035-1) |
 | ◐ 2026-12-17 | Anduril | Mission Software Engineer, C++ | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007) |
+| ◐ 2026-12-11 | Affirm | Analytics Lead, Full Stack (Merchant Pricing) | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8223054003) |
 | ◐ 2026-12-11 | Roblox | Software Engineer, Identity and Access Management | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) |
 | ◐ 2026-12-11 | MongoDB | Software Engineer, Cluster Scalability | British Columbia; Ontario; United States | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8416855) |
-| ◐ 2026-12-11 | Affirm | Analytics Lead, Full Stack (Merchant Pricing) | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8223054003) |
 | ◐ 2026-12-11 | OpenAI | Software Engineer, Workplace Systems | Mountain View | full-time | [link](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) |
 | ◐ 2026-12-11 | Apple | Software Engineer - Storage Substrate | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200691280) |
 | ◐ 2026-12-11 | Apple | Software Engineer, Streaming Media Ecosystem Tech | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699352) |
@@ -417,48 +401,47 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-10 | Apple | Software Engineer, Enterprise Technology Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200647370) |
 | ◐ 2026-12-10 | Apple | Software Engineer (Platform Software Engineer),  G&A Solutions Engineering (GSE) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200693547) |
 | ◐ 2026-12-18 | GitLab | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) |
-| ◐ 2026-12-09 | MongoDB | Software Engineer 3, Billing Platform | New York City | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8435729) |
 | ◐ 2026-12-09 | Robinhood | Associate Product Design | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src=&gh_jid=8469693) |
 | ◐ 2026-12-09 | Robinhood | Software Engineer | Bellevue, WA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412) |
 | ◐ 2026-12-09 | Robinhood | Software Engineer  | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139) |
 | ◐ 2026-12-09 | Robinhood | Software Engineer  | Bellevue, WA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242) |
 | ◐ 2026-12-09 | Robinhood | Software Engineer, Credit Cards & Banking Platform | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src=&gh_jid=8469448) |
+| ◐ 2026-12-09 | MongoDB | Software Engineer 3, Billing Platform | New York City | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8435729) |
 | ◐ 2026-12-09 | Snowflake | Senio Software Engineer | US-CA-Menlo Park | full-time | [link](https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14) |
 | ◐ 2026-12-09 | Google | UX Designer, MarTech and Applied AI | Los Angeles, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/73547820237234886) |
 | ◐ 2026-12-09 | Apple | Embedded Software Engineer - Thermal Management | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698588) |
+| ◐ 2026-12-08 | Snapchat | Software Engineer, Audio, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Audio--Level-4_R0047695-1) |
 | ◐ 2026-12-08 | Apple | Cellular RF Systems Architect - Transceiver and Front-End Architecture | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698555) |
-| ◐ 2026-12-08 | Apple | Software Engineer, OS and System Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200683813) |
-| ◐ 2026-12-08 | Apple | Software Engineer (Framework Solutions), AI & Data Platforms (AiDP) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200680196) |
-| ◐ 2026-12-08 | Apple | Software Engineer - Core OS Telemetry, CoreOS  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200664148) |
-| ◐ 2026-12-08 | Apple | Siri UI Quality Engineer, Siri UI Automation & Evaluation | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200696719) |
 | ◐ 2026-12-11 | 2K | Junior Game Capture Artist | Los Angeles, California, United States; Novato, California, United States | full-time | [link](https://job-boards.greenhouse.io/2k/jobs/8225674003) |
 | ◐ 2026-12-11 | Cerebras | Lead RTL Design Engineer | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/e2beb9e5-4119-4d35-8ba8-811ef817e696) |
 | ◐ 2026-12-07 | Plaid | Software Engineer - Security Engineering | Seattle Office | full-time | [link](https://jobs.ashbyhq.com/plaid/f214bf6c-2008-4eab-8943-03f5d03088c2) |
 | ◐ 2026-12-07 | Notion | Software Engineer, Infrastructure Security | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d) |
 | ◐ 2026-12-07 | Snowflake | Software Engineer - Cortex Tools | US-CA-Menlo Park | full-time | [link](https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83) |
-| ◐ 2026-12-07 | Snapchat | Software Engineer, Audio, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Audio--Level-4_R0047695-1) |
 | ◐ 2026-12-05 | DoorDash | Software Engineer, Compute | San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) |
-| ◐ 2026-12-04 | Stripe | Frontend Engineer, Payments & Risk | N/A | full-time | [link](https://stripe.com/jobs/search?gh_jid=8289422) |
-| ◐ 2026-12-04 | Anthropic | Security Software Engineer, Claude Code | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
+| ◐ 2026-12-05 | Snapchat | Embedded Software Engineer, Camera, Level 3 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) |
 | ◐ 2026-12-04 | Twitch | Software Engineer I, Ads | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
+| ◐ 2026-12-04 | Chime | Software Engineer, Deposits & Insights | San Francisco, CA, USA | full-time | [link](https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002) |
+| ◐ 2026-12-04 | Affirm | Software Engineer I, Backend | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | ◐ 2026-12-04 | Scopely | Lead UI Designer | US - Culver City, California, United States; US - United States | full-time | [link](https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008) |
 | ◐ 2026-12-04 | Coinbase | Software Engineer | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733) |
-| ◐ 2026-12-04 | Affirm | Software Engineer I, Backend | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| ◐ 2026-12-04 | Chime | Software Engineer, Deposits & Insights | San Francisco, CA, USA | full-time | [link](https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002) |
+| ◐ 2026-12-04 | Stripe | Frontend Engineer, Payments & Risk | N/A | full-time | [link](https://stripe.com/jobs/search?gh_jid=8289422) |
+| ◐ 2026-12-04 | Anthropic | Security Software Engineer, Claude Code | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | ◐ 2026-12-04 | Supabase | Software Engineer, Observability - Logging (Japan, Singapore) | Remote, APAC | full-time | [link](https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723) |
 | ◐ 2026-12-04 | OpenAI | Software Engineer, Safety Data Flywheel | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa) |
 | ◐ 2026-12-04 | OpenAI | Full-Stack Software Engineer, Child Safety Tools & Systems | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d7dfc19d-e508-4522-91fa-e31c3b612a47) |
-| ◐ 2026-12-04 | Snapchat | Embedded Software Engineer, Camera, Level 3 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) |
 | ◐ 2026-12-04 | Google | Software Engineer, Monetization Engineering, DeepMind | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/140817599481946822) |
-| ◐ 2026-12-07 | Hasbro (WotC) | Game Designer (Contract/Temporary) - D&D Universes Beyond | Renton, Washington, United States | full-time | [link](https://job-boards.greenhouse.io/hasbro/jobs/4538545009) |
-| ◐ 2026-12-07 | Anduril | Propulsion Engineer, Subsonic Missiles (Air Breathing Engine Integration) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311809007?gh_jid=5311809007) |
 | ◐ 2026-12-03 | Plaid | Tech Lead Software Engineer, Unified Link | San Francisco HQ | full-time | [link](https://jobs.ashbyhq.com/plaid/c8c9f90e-1a7d-4efc-930d-c0f716523bad) |
 | ◐ 2026-12-03 | Notion | Software Engineer, Trust & Safety | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0) |
 | ◐ 2026-12-03 | OpenAI | Software Engineer, Inference Services - Multicloud | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b) |
 | ◐ 2026-12-03 | Google | UX Designer, YouTube Ads Living Room | San Bruno, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/73811505459405510) |
+| ◐ 2026-12-07 | Hasbro (WotC) | Game Designer (Contract/Temporary) - D&D Universes Beyond | Renton, Washington, United States | full-time | [link](https://job-boards.greenhouse.io/hasbro/jobs/4538545009) |
+| ◐ 2026-12-07 | Anduril | Propulsion Engineer, Subsonic Missiles (Air Breathing Engine Integration) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311809007?gh_jid=5311809007) |
 | ◐ 2026-12-02 | Reddit | Full-Stack Software Engineer, Signals | Remote - United States | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
 | ◐ 2026-12-02 | OpenAI | Frontend Software Engineer, Dots | New York City | full-time | [link](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
 | ◐ 2026-12-02 | OpenAI | Software Engineer, Workload Validation | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703) |
+| ◐ 🆕 2026-12-21 | Peloton | Security Software Engineer, Application Security | New York, New York | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399979) |
+| ◐ 🆕 2026-12-21 | Waymo | Software Engineer, Motion Control | Mountain View, CA, USA | full-time | [link](https://careers.withwaymo.com/jobs?gh_jid=8504748) |
+| ◐ 🆕 2026-12-21 | Anduril | Software Engineer  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333446007?gh_jid=5333446007) |
 | ◐ 2026-12-01 | Robinhood | Software Engineer, Developer Infrastructure  | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091) |
 | ◐ 2026-12-01 | Affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8207833003) |
 | ◐ 2026-12-01 | Supabase | Software Engineer - Pipelines | Remote, Global | full-time | [link](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
@@ -467,29 +450,33 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-11-30 | Vercel | Security Software Engineer, Detection & Response | Remote - United States | full-time | [link](https://job-boards.greenhouse.io/vercel/jobs/6273062004) |
 | ◐ 2026-11-30 | Snowflake | Software Engineer — Engineering Systems, Continuous Integration | US-WA-Bellevue | full-time | [link](https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594) |
 | ◐ 2026-11-30 | OpenAI | Software Engineer, Businesses on ChatGPT | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479) |
+| ◐ 🆕 2026-12-22 | Apple | RFIC Validation and Characterization Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701961) |
+| ◐ 🆕 2026-12-22 | Apple | Digital Mixed-Signal Modeling Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700972) |
 | ◐ 2026-12-03 | Faire | Design Engineer, Design Platform | New York City, NY; San Francisco, CA | full-time | [link](https://boards.greenhouse.io/faire/jobs/8970110002?gh_jid=8970110002) |
-| ◐ 🆕 2026-12-21 | Cloudflare | Systems Reliability Engineer (SRE), Edge | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821) |
-| ◐ 🆕 2026-12-21 | Cohere | Product Security Engineer, North Security | Toronto | full-time | [link](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2) |
-| ◐ 🆕 2026-12-21 | Google | AI and Electronic Design Automation Research Engineer, DeepMind | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/92680349057721030) |
-| ◐ 🆕 2026-12-21 | Google | Data Center Mechanical Engineer, Execution Engineering NASA | San Francisco, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/83237743198380742) |
 | ◐ 2026-12-02 | Anduril | Electrical Design Engineer, Expeditionary Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5314324007?gh_jid=5314324007) |
+| ◐ 2026-12-21 | Cloudflare | Systems Reliability Engineer (SRE), Edge | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821) |
+| ◐ 2026-12-21 | Cohere | Product Security Engineer, North Security | Toronto | full-time | [link](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2) |
+| ◐ 2026-12-21 | Google | AI and Electronic Design Automation Research Engineer, DeepMind | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/92680349057721030) |
+| ◐ 2026-12-21 | Google | Data Center Mechanical Engineer, Execution Engineering NASA | San Francisco, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/83237743198380742) |
+| ◐ 🆕 2026-12-21 | Apple | SoC Power Binning and Post-Si Optimization Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702338) |
+| ◐ 2026-12-21 | Apple | Power System Design and Integration Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702264) |
+| ◐ 🆕 2026-12-21 | Apple | Machine Learning Engineer - Sensing & Connectivity | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702309) |
+| ◐ 🆕 2026-12-21 | Apple | Video Apps Performance Test Engineer, Creativity Apps | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702298) |
 | ◐ 2026-11-25 | Robinhood | Software Engineer, Web, Government Products | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577) |
-| ◐ 2026-11-25 | NBCUniversal (DreamWorks) | Software Engineer (Atlassian Platform Support) | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000163743261) |
 | ◐ 2026-11-24 | Robinhood | Software Engineer, Full Stack, Government Products | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591) |
 | ◐ 2026-11-24 | OpenAI | Software Engineer, Full Stack — ChatGPT Voice | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
 | ◐ 2026-11-24 | OpenAI | Software Engineer, Backend — ChatGPT Voice | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a) |
 | ◐ 2026-11-24 | OpenAI | Software Engineer, Space Foundations — Real-Time Systems | Seattle | full-time | [link](https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866) |
 | ◐ 2026-11-24 | OpenAI | Software Engineer, Space Foundations — Search & Databases | Seattle | full-time | [link](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) |
-| ◐ 2026-11-23 | Anthropic | Software Engineer, Model-to-Product Behavior Engineering | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5487188008) |
 | ◐ 2026-11-23 | Roblox | Software Engineer, Data Tooling | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8395051?gh_jid=8395051) |
+| ◐ 2026-11-23 | Anthropic | Software Engineer, Model-to-Product Behavior Engineering | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5487188008) |
+| ◐ 2026-11-22 | Snapchat | Core Product Designer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Core-Product-Designer_H226CPD3-1) |
+| ◐ 2026-11-22 | Snapchat | Embedded Software Engineer, Power, Level 5 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Power--Level-5_R0047128-2) |
 | ◐ 2026-12-18 | Verkada | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
-| ◐ 2026-12-18 | Block (Square) | Software Engineer, Cloud Infrastructure — Platform Foundations | New York, NY, United States of America | full-time | [link](http://block.xyz/careers/jobs/5516018008?gh_jid=5516018008) |
 | ◐ 2026-12-18 | Block (Square) | Software Engineer, Cloud Infrastructure — Platform Foundations | Bay Area, CA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5514415008?gh_jid=5514415008) |
+| ◐ 2026-12-18 | Block (Square) | Software Engineer, Cloud Infrastructure — Platform Foundations | New York, NY, United States of America | full-time | [link](http://block.xyz/careers/jobs/5516018008?gh_jid=5516018008) |
 | ◐ 2026-12-18 | Mercor | Backend Software Engineer, Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d) |
 | ◐ 2026-12-18 | Lambda Labs | Software Engineer – Identity & Access Management | Bellevue Office | full-time | [link](https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a) |
-| ◐ 2026-11-21 | Snapchat | Core Product Designer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Core-Product-Designer_H226CPD3-1) |
-| ◐ 2026-11-21 | Snapchat | Embedded Software Engineer, Power, Level 5 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Power--Level-5_R0047128-2) |
-| ◐ 🆕 2026-11-21 | Activision Blizzard King | Lead UX Designer | Santa Monica | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Santa-Monica/Lead-UX-Designer_R026708-2) |
 | ◐ 2026-12-19 | Apple | Machine Learning Systems Engineer – Video Computer Vision | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701400) |
 | ◐ 2026-12-19 | Apple | Applied AI Engineer - Health | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701684) |
 | ◐ 2026-12-19 | Apple | Software Development Engineer - iOS for Keyboard | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701727) |
@@ -497,6 +484,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-17 | Anduril | Mission Software Engineer, Missiles | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326065007?gh_jid=5326065007) |
 | ◐ 2026-12-17 | Anduril | Mission Software Engineer, Robotics  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007) |
 | ◐ 2026-12-17 | Anduril | Production Software Engineer, DevOps | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007) |
+| ◐ 2026-12-16 | Mercor | Software Engineer, Frontier Data Products  | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728) |
 | ◐ 2026-12-18 | Nintendo | Assoc Engineer (NTD) | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4557423009) |
 | ◐ 2026-12-18 | Nintendo | Engineer, Cloud Infrastructure (NTD) | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4559351009) |
 | ◐ 2026-12-18 | Nintendo | Engineer, Security (NTD) | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4560328009) |
@@ -510,8 +498,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-18 | Apple | Secure Systems Engineer - Platform Architecture | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701108) |
 | ◐ 2026-12-18 | Apple | Software Development Engineer Test - Customer Systems  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700043) |
 | ◐ 2026-12-18 | Apple | iPhone Hardware System Design Electrical Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701401) |
-| ◐ 2026-12-16 | Mercor | Software Engineer, Frontier Data Products  | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728) |
-| ◐ 2026-12-15 | Anduril | Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007) |
+|  2026-12-15 | Anduril | Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007) |
 |  2026-12-17 | Anthropic | OT Security Engineer, Physical Security and Building Systems | Remote-Friendly (Travel Required), United States | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5513121008) |
 |  2026-12-17 | Anthropic | Security Engineer - Threat Intel | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5513924008) |
 |  2026-12-17 | OpenAI | Manufacturing & Quality Engineer, PCBA | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840) |
@@ -528,20 +515,18 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-16 | DoorDash | Corporate Infrastructure Engineer lll | Austin, TX; Baltimore, MD; Chicago, IL; Denver, CO; Hartford, CT; New Haven, CT; Philadelphia, PA; Miami, FL; Atlanta, GA; Tempe, AZ  | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8494049) |
 |  2026-12-16 | Apple | Manufacturing Quality Engineer (MQE) - Thermal | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699669) |
 |  2026-12-16 | Apple | Modem System Test Engineer - Wireless Technologies and Ecosystems | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699942) |
-|  2026-12-16 | Apple | Power System Design and Integration Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200683974) |
 |  2026-12-16 | Apple | Hardware Systems Integration Engineer - Apple Watch | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699978) |
 |  2026-12-16 | Apple | Manufacturing Quality Engineer (MQE) - Watch | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699624) |
-|  2026-12-15 | Databricks | Forward Deployed Engineer | Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) |
 |  2026-12-15 | Discord | QA Automation Engineer, Oracle ERP | San Francisco Bay Area or Remote (U.S.) | full-time | [link](https://job-boards.greenhouse.io/discord/jobs/8987422002) |
+|  2026-12-15 | Twilio | AV & Event Engineer | San Francisco, California | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8478015) |
 |  2026-12-15 | Reddit | Backend Engineer III, User Safety | Remote - United States | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8263445) |
 |  2026-12-15 | Reddit | Machine Learning Platform Engineer | Remote - United States | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8486997) |
-|  2026-12-15 | Twilio | AV & Event Engineer | San Francisco, California | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8478015) |
 |  2026-12-15 | Robinhood | Applications Engineer, Corporate Systems | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8348044?t=gh_src=&gh_jid=8348044) |
+|  2026-12-15 | Databricks | Forward Deployed Engineer | Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) |
 |  2026-12-15 | Supabase | API Engineer  | Remote, AMER | full-time | [link](https://jobs.ashbyhq.com/supabase/620bcab3-787c-4ffe-bd37-5d45e209925e) |
 |  2026-12-15 | Cohere | Forward Deployed Engineer, Agentic Platform | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9) |
 |  2026-12-15 | OpenAI | Data Engineer, Capacity Analysis & Tooling | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a) |
 |  2026-12-15 | Apple | Systems Quality Robotics Automation Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699658) |
-|  2026-12-15 | Apple | Plastic Tooling Engineer  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699766) |
 |  2026-12-15 | Apple | Embedded Runtimes Quality Engineer, Core OS | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699700) |
 |  2026-12-15 | Apple | Performance Qualification Engineer, PCC Release Engineering | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699881) |
 |  2026-12-15 | Apple | Software Big Data Engineer - Apple Services Engineering | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699666) |
@@ -553,12 +538,12 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-15 | Apple | Network Engineer, Infrastructure Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697255) |
 |  2026-12-15 | Apple | Display Electrical Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699599) |
 |  2026-12-14 | Figma | AI Engineer | San Francisco, CA • New York, NY • United States | full-time | [link](https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004) |
-|  2026-12-14 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE) | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
 |  2026-12-14 | Robinhood | Android Engineer, Crypto Core Trading | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) |
 |  2026-12-14 | Robinhood | Android Engineer II, Government Products | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8486131?t=gh_src=&gh_jid=8486131) |
 |  2026-12-14 | Robinhood | Android Engineer II, Money Experience | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477799?t=gh_src=&gh_jid=8477799) |
 |  2026-12-14 | Robinhood | Android Engineer II, Social | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477801?t=gh_src=&gh_jid=8477801) |
 |  2026-12-14 | Robinhood | iOS Engineer II, Government Products | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477846?t=gh_src=&gh_jid=8477846) |
+|  2026-12-14 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE) | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
 |  2026-12-14 | DoorDash | Manufacturing Test Engineer - Dot | Oakland, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8485149) |
 |  2026-12-14 | ElevenLabs | Safety Engineer (Backend Leaning) | United Kingdom | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
 |  2026-12-14 | OpenAI | Data Engineer, People Innovation Labs | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62) |
@@ -571,10 +556,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-14 | Apple | Embedded Systems Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698884) |
 |  2026-12-14 | Apple | Silicon Validation Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699330) |
 |  2026-12-14 | Apple | Embedded Firmware Engineer - Image Signal Processor (ISP) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699388) |
-|  🆕 2026-12-14 | Microsoft | Quantum Electrical Engineer | United States, Washington, Redmond | full-time | [link](https://jobs.careers.microsoft.com/global/en/job/200069715) |
 |  2026-12-11 | 2K | Lead UI Artist | Novato, California, United States | full-time | [link](https://job-boards.greenhouse.io/2k/jobs/7989584003) |
 |  2026-12-11 | Block (Square) | Software Engineer, Bank Rails | Bay Area, CA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008) |
-|  2026-12-11 | Block (Square) | Software Engineer, Bank Rails | Seattle, WA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008) |
+|  2026-12-11 | Block (Square) | Software Engineer, Bank Rails | Seattle, WA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008) |
 |  2026-12-11 | Anduril | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007) |
 |  2026-12-11 | Anduril | Rust Software Engineer, Secure Communications | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007) |
 |  2026-12-10 | Anduril | Robotics Software Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323745007?gh_jid=5323745007) |
@@ -585,10 +569,10 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-12 | Twilio | Machine Learning Engineer L2 | Remote - US | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8476922) |
 |  2026-12-12 | Twilio | Machine Learning Engineer L3 | Remote - US | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8476926) |
 |  2026-12-09 | Lambda Labs | Software Engineer - Fleet Orchestration Data Platform | San Francisco Office (Fremont St) | full-time | [link](https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd) |
+|  2026-12-11 | Coinbase | Security Engineer, Infrastructure | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961) |
+|  2026-12-11 | Cloudflare | Systems Engineer | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8472062?gh_jid=8472062) |
 |  2026-12-11 | Anthropic | Data Center Electrical Engineer | Remote-Friendly (Travel Required), United States | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5508491008) |
 |  2026-12-11 | Anthropic | Data Center Mechanical Engineer | Remote-Friendly (Travel Required), United States | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5508496008) |
-|  2026-12-11 | Cloudflare | Systems Engineer | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8472062?gh_jid=8472062) |
-|  2026-12-11 | Coinbase | Security Engineer, Infrastructure | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961) |
 |  2026-12-11 | Apple | Software Developer, AI Development Workflows | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699339) |
 |  2026-12-11 | Apple | Wireless SOC Design Verification Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699199) |
 |  2026-12-11 | Apple | Perception Algorithms Engineer - Special Project | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699345) |
@@ -608,13 +592,12 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-10 | Apple | Power Delivery Engineer - iPhone | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698682) |
 |  2026-12-10 | Apple | DevOps / Infrastructure Engineer — Firmware Validation | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698806) |
 |  2026-12-10 | Apple | AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698930) |
-|  2026-12-10 | Apple | Data Engineer, Apple Ads | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698920) |
 |  2026-12-10 | Apple | MAC Design Verification Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200688959) |
 |  2026-12-10 | Apple | Display Quality Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698929) |
 |  2026-12-10 | Apple | Wireless RF OTA Cellular Validation Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698938) |
-|  2026-12-09 | Anthropic | Chip Design Verification Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506994008) |
 |  2026-12-09 | Robinhood | Network Engineer | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8458813?t=gh_src=&gh_jid=8458813) |
 |  2026-12-09 | Coinbase | Site Reliability Engineer - Client Platform  | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910) |
+|  2026-12-09 | Anthropic | Chip Design Verification Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506994008) |
 |  2026-12-09 | ElevenLabs | IT Engineer | Remote | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/9aca205e-b2bc-405b-85d6-3d2aadbe49b1) |
 |  2026-12-09 | Notion | Research Engineer, Notion Labs | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da) |
 |  2026-12-09 | Snowflake | Software Development Engineer | US-WA-Bellevue | full-time | [link](https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457) |
@@ -632,6 +615,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | Apple | Hardware Systems Engineer, Multi-Physics (iPhone System Technologies) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698627) |
 |  2026-12-09 | Apple | Power Integrity Engineer - iPhone  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698629) |
 |  2026-12-09 | Apple | Software Development Engineer - Test | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200688638) |
+|  2026-12-08 | GitLab | Intermediate Backend Engineer | Remote, Canada; Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
+|  2026-12-08 | Coinbase | Data Analytics Engineer | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) |
 |  2026-12-08 | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | full-time | [link](https://stripe.com/jobs/search?gh_jid=8465328) |
 |  2026-12-08 | Anthropic | Hardware Systems Engineer, Signal Integrity | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5505954008) |
 |  2026-12-08 | Anthropic | Hardware Systems Engineer, Thermal | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5505796008) |
@@ -639,24 +624,19 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | Anthropic | Research Engineer / Scientist,  Pretraining Alignment | New York City, NY; San Francisco, CA / New York City, NY; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
 |  2026-12-08 | Anthropic | Structural Engineer, Data Center Infrastructure | Remote-Friendly (Travel Required), United States | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5499889008) |
 |  2026-12-08 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus) | Maryland; Virginia; Washington, D.C. | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002) |
-|  2026-12-08 | GitLab | Intermediate Backend Engineer | Remote, Canada; Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
-|  2026-12-08 | Coinbase | Data Analytics Engineer | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) |
 |  2026-12-08 | Apple | Tools and Automation Engineer, Vision Products Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698286) |
 |  2026-12-08 | Apple | Machine Learning Research Engineer, Vision- Language Models | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200628549) |
 |  2026-12-08 | Apple | Camera and Photos - QA Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698347) |
 |  2026-12-08 | Apple | Software Development Engineer - Frameworks, Wireless Technologies & Ecosystems | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697776) |
-|  2026-12-08 | Apple | Hardware  System Design Electrical Engineer - iPhone Devboard | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698528) |
-|  2026-12-08 | Apple | Machine Learning Algorithm Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200689245) |
-|  2026-12-08 | Apple | Machine Learning Engineer - Proactive | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698377) |
-|  2026-12-08 | Apple | iPhone Hardware Test Engineer – iPhone System EE Team | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698511) |
-|  2026-12-08 | Apple | Software Development Engineer – Apps, Enterprise Technology Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697800) |
+|  2026-12-07 | PlayStation (SIE) | Site Reliability Engineer II | United States, Aliso Viejo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281693004) |
 |  2026-12-07 | Anthropic | Product Engineer, Finetuning  | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) |
 |  2026-12-07 | Anthropic | Research Engineer, Visual Safety | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503602008) |
 |  2026-12-07 | Anthropic | Supplier Industrialization Engineer | Austin, TX; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5504201008) |
-|  2026-12-07 | PlayStation (SIE) | Site Reliability Engineer II | United States, Aliso Viejo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281693004) |
 |  2026-12-07 | DoorDash | Firmware Engineer | Oakland, CA; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8457382) |
 |  2026-12-07 | OpenAI | Manufacturing Optical Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4) |
 |  2026-12-02 | Anduril | Mission Software Engineer, Intelligence Systems | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007) |
+|  2026-12-21 | Apple | US-Technical Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702313) |
+|  🆕 2026-12-21 | Apple | Artist Bookings and Promotions Coordinator | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700506) |
 |  2026-12-01 | Anduril | Mission Systems Software Engineer, Clearance Eligible | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007) |
 |  2026-11-30 | Anduril | Embedded Software Engineer, Manufacturing  | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303349007?gh_jid=5303349007) |
 |  2026-11-30 | Anduril | Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Anchorage, Alaska, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007) |
@@ -673,7 +653,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-02 | Google | Lead CPU Design Verification Engineer, Silicon | Austin, TX, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/102040401350664902) |
 |  2026-12-02 | Google | Data Center Metro Electrical Engineer | Amarillo, TX, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/134496335335170758) |
 |  2026-12-02 | Google | Data Center Metro Mechanical Engineer | Amarillo, TX, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124787372784001734) |
-|  🆕 2026-12-21 | Anduril | Sustaining Hardware Engineer, Imaging  | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333045007?gh_jid=5333045007) |
+|  🆕 2026-12-21 | Peloton | Machine Learning Engineer, CV | New York, New York | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629) |
+|  🆕 2026-12-21 | Verkada | Hardware Engineer (Summer Co-Op 2027) | San Mateo, CA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5331186007) |
+|  🆕 2026-12-21 | Baseten | Security Engineer, Infrastructure Security | Remote | full-time | [link](https://jobs.ashbyhq.com/baseten/3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2) |
+|  🆕 2026-12-21 | Baseten | Security Engineer, Product Security | Remote | full-time | [link](https://jobs.ashbyhq.com/baseten/bb927ddf-d648-4c19-b230-9461d137b01a) |
+|  🆕 2026-12-21 | Baseten | Security Engineer, Detection and Response | Remote | full-time | [link](https://jobs.ashbyhq.com/baseten/8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f) |
+|  🆕 2026-12-21 | Anduril | Manufacturing Engineer, Avionics Production | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333432007?gh_jid=5333432007) |
+|  2026-12-21 | Anduril | Sustaining Hardware Engineer, Imaging  | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333045007?gh_jid=5333045007) |
+|  🆕 2026-12-21 | Anduril | Thermal Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323604007?gh_jid=5323604007) |
 |  2026-12-01 | Twilio | Machine Learning Engineer 4 | Remote - US | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8405831) |
 |  2026-12-01 | Cloudflare | Community Engineer, AI & Developer Experience | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8406907?gh_jid=8406907) |
 |  2026-12-01 | Plaid | Integrations Operations Engineer | San Francisco HQ | full-time | [link](https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07) |
@@ -682,69 +669,62 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-25 | Anduril | Flight Software Engineer | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309020007?gh_jid=5309020007) |
 |  2026-11-30 | Cloudflare | Systems Engineer - CI | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8418051?gh_jid=8418051) |
 |  2026-11-30 | DoorDash | Digital & Embedded Electrical Engineer - Dot | Oakland, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8430699) |
-|  2026-11-30 | Google | Electrical Manufacturing Engineer, Platforms Infrastructure Engineering | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/132159392089809606) |
-|  2026-11-24 | Anduril | Software Engineer - Command and Control A600 | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5287086007?gh_jid=5287086007) |
 |  2026-11-24 | Baseten | Software Engineer - Core Platform (Agent Infra) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c) |
-|  2026-12-18 | Apple | US-Technical Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697491) |
-|  2026-12-18 | Apple | Aesthetics Reasoning Scientist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200696310) |
+|  2026-11-24 | Anduril | Software Engineer - Command and Control A600 | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5287086007?gh_jid=5287086007) |
 |  2026-11-23 | Speak | Software Engineer - Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/speak/c53b34f1-01d8-4cff-ae74-73c4d6706d6a) |
 |  2026-11-23 | Decagon | Software Engineer, Developer Platform | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/491d67c4-b877-4ddc-895a-496eed6777ed) |
 |  2026-11-23 | Decagon | Software Engineer, Cloud Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/87d6c46a-365c-4d97-98ca-de7e29b6cf72) |
+|  2026-12-18 | Apple | Aesthetics Reasoning Scientist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200696310) |
+|  2026-11-26 | Supabase | Platform Engineer - Database  | Remote, EMEA | full-time | [link](https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9) |
 |  2026-12-17 | CD Projekt Red | Expert Environment Artist | Boston, MA | full-time | [link](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167770259) |
 |  2026-12-19 | Anduril | Manufacturing Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329973007?gh_jid=5329973007) |
-|  2026-11-26 | Supabase | Platform Engineer - Database  | Remote, EMEA | full-time | [link](https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9) |
 |  2026-11-25 | Discord | Data Engineer | San Francisco Bay Area | full-time | [link](https://job-boards.greenhouse.io/discord/jobs/8942144002) |
 |  2026-11-25 | Cloudflare | Network Engineer | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) |
 |  2026-11-25 | Supabase | Product Security Engineer | Remote, Global | full-time | [link](https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5) |
-|  🆕 2026-11-25 | Google | Data Center Mechanical Engineer | Bridgeport, AL, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/74126907456529094) |
+|  2026-11-25 | Google | Data Center Mechanical Engineer | Bridgeport, AL, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/74126907456529094) |
 |  2026-11-24 | OpenAI | Applied AI Engineer, Mid-Market Enterprise | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4) |
+|  2026-11-23 | Dropbox | Security Engineer, Offensive Security | Remote - US: Select locations | full-time | [link](https://jobs.dropbox.com/listing/8328568?gh_jid=8328568) |
+|  2026-11-23 | GitLab | Intermediate Security Engineer, Security Incident Response Team (SIRT) | Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8950027002) |
+|  2026-11-23 | PlayStation (SIE) | Software Development Engineer in Test II | United States, San Diego, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004) |
+|  2026-11-23 | PlayStation (SIE) | Software Development Engineer in Test II | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004) |
+|  2026-11-23 | OpenAI | Optical Mechanical Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/0cbc1196-37ee-4c41-b02b-12653309a8f7) |
 |  2026-12-16 | Apple | AIML Resident - Applied Sensing & Health | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700419) |
 |  2026-12-16 | Apple | AIML Resident - Siri Speech | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700430) |
 |  2026-12-16 | Apple | AIML Resident - Multimodal Intelligence | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700448) |
 |  2026-12-16 | Apple | AIML Resident - Audio Algorithms | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700404) |
 |  2026-12-16 | Apple | AIML Resident - Machine Intelligence Neural Design (MIND) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700015) |
-|  2026-11-23 | GitLab | Intermediate Security Engineer, Security Incident Response Team (SIRT) | Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8950027002) |
-|  2026-11-23 | Dropbox | Security Engineer, Offensive Security | Remote - US: Select locations | full-time | [link](https://jobs.dropbox.com/listing/8328568?gh_jid=8328568) |
-|  2026-11-23 | PlayStation (SIE) | Software Development Engineer in Test II | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004) |
-|  2026-11-23 | PlayStation (SIE) | Software Development Engineer in Test II | United States, San Diego, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004) |
-|  2026-11-23 | OpenAI | Optical Mechanical Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/0cbc1196-37ee-4c41-b02b-12653309a8f7) |
-|  2026-12-18 | Anduril | Electrical Engineer, Warfighter Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331291007?gh_jid=5331291007) |
-|  2026-12-18 | Anduril | Weapons Integration Engineer  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331142007?gh_jid=5331142007) |
-|  2026-12-18 | Modal | Lead, Platform Engineer | New York | full-time | [link](https://jobs.ashbyhq.com/modal/60632beb-2b6d-4c21-a7aa-2905c6b42fc0) |
 |  2026-11-22 | OpenAI | Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281) |
 |  2026-11-22 | OpenAI | Research Engineer/Research Scientist-Post Training, Proactivity | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa) |
 |  2026-11-22 | OpenAI | Research Engineer/Research Scientist- Post Training, Model Experience | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445) |
 |  2026-11-22 | OpenAI | Research Engineer / Research Scientist - Post Training, Memory | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b) |
 |  2026-11-22 | OpenAI | Research Engineer / Research Scientist, Human Flourishing | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef) |
 |  2026-11-22 | OpenAI | Research Engineer / Research Scientist, Health | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948) |
-|  2026-11-21 | Anthropic | Research Engineer / Research Scientist, Finetuning | San Francisco, CA / New York City, NY / Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5489567008) |
-|  2026-11-21 | Snapchat | Integrated Circuit Design Verification Engineer | Vancouver, WA - 805 Broadway | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Vancouver-WA---805-Broadway/Integrated-Circuit-Design-Verification-Engineer_R0046055) |
-|  2026-11-21 | Snapchat | Electrical Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Electrical-Engineer_H226EE1) |
-|  🆕 2026-11-21 | Warner Bros Games | Advanced Systems Engineer (Broadcast & Live Production) | GA Atlanta 1050 Techwood Drive NW | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/GA-Atlanta-1050-Techwood-Drive-NW/Advanced-Systems-Engineer--Broadcast---Live-Production-_R000107632) |
-|  🆕 2026-11-21 | Warner Bros Games | Associate BIT Field Engineer | DC Washington 820 1st Street NE | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/Associate-BIT-Field-Engineer_R000098795) |
-|  🆕 2026-11-21 | Warner Bros Games | Broadcast IT Field Engineer | DC Washington 820 1st Street NE | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/BIT-Field-Engineer_R000093788) |
-|  🆕 2026-11-21 | Warner Bros Games | Systems Engineer III - Live Production | DC Washington 820 1st Street NE | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/Sr-BIT-Engineer_R000107383) |
+|  2026-11-22 | Snapchat | Integrated Circuit Design Verification Engineer | Vancouver, WA - 805 Broadway | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Vancouver-WA---805-Broadway/Integrated-Circuit-Design-Verification-Engineer_R0046055) |
+|  2026-11-22 | Snapchat | Electrical Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Electrical-Engineer_H226EE1) |
+|  2026-12-18 | Modal | Lead, Platform Engineer | New York | full-time | [link](https://jobs.ashbyhq.com/modal/60632beb-2b6d-4c21-a7aa-2905c6b42fc0) |
+|  2026-12-18 | Anduril | Electrical Engineer, Warfighter Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331291007?gh_jid=5331291007) |
+|  2026-12-18 | Anduril | Weapons Integration Engineer  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331142007?gh_jid=5331142007) |
 |  2026-12-17 | Gusto | Client Platform Engineer | Denver, CO - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8193619) |
 |  2026-12-17 | Block (Square) | Security Engineer | Salt Lake City, UT, United States of America | full-time | [link](http://block.xyz/careers/jobs/5503646008?gh_jid=5503646008) |
+|  2026-12-17 | Mercor | Security Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/c942145f-bfbb-4f25-8358-8e05426c18d4) |
+|  2026-12-17 | Mercor | Security Engineer | New York City | full-time | [link](https://jobs.ashbyhq.com/mercor/b8db5180-ea16-432b-a27c-35cf9554cb05) |
+|  2026-12-17 | Lambda Labs | Facility Operations Engineer (Plano, TX) | Dallas, TX - Data Center | full-time | [link](https://jobs.ashbyhq.com/Lambda/88681a36-3318-480c-b309-38ec821c1e03) |
 |  2026-12-17 | Anduril | Associate Systems Security Engineer, Program Protection | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007) |
 |  2026-12-17 | Anduril | Component Manufacturing Process Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316251007?gh_jid=5316251007) |
 |  2026-12-17 | Anduril | Manufacturing Test Engineer - Product & Integration Test | Quonset, Rhode Island, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326941007?gh_jid=5326941007) |
 |  2026-12-17 | Anduril | Quality Engineer, Radar Systems | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5330591007?gh_jid=5330591007) |
-|  2026-12-17 | Mercor | Security Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/c942145f-bfbb-4f25-8358-8e05426c18d4) |
-|  2026-12-17 | Mercor | Security Engineer | New York City | full-time | [link](https://jobs.ashbyhq.com/mercor/b8db5180-ea16-432b-a27c-35cf9554cb05) |
-|  2026-12-17 | Lambda Labs | Facility Operations Engineer (Plano, TX) | Dallas, TX - Data Center | full-time | [link](https://jobs.ashbyhq.com/Lambda/88681a36-3318-480c-b309-38ec821c1e03) |
 |  2026-12-14 | Google | Global Product Solutions Lead, YouTube Creatives | San Francisco, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124638294469157574) |
 |  2026-12-16 | Box | Value Engineer | San Francisco, CA, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8486395) |
+|  2026-12-16 | Writer | AI deployment engineer (Central) | Chicago, IL | full-time | [link](https://jobs.ashbyhq.com/WRITER/2236b10d-5bd1-4968-89b9-9a1c3d17857a) |
+|  2026-12-16 | Writer | AI deployment engineer (West) | San Francisco, CA | full-time | [link](https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5) |
+|  2026-12-16 | Cerebras | ML Algorithm Mapping and Performance Engineer, Core ML | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/fe581188-2bc1-4fce-856d-2df0936a7f56) |
+|  2026-12-16 | Cerebras | Packaging Assembly Engineer | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/4e13886a-c41c-4713-9268-198b336ba093) |
 |  2026-12-16 | Anduril | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328926007?gh_jid=5328926007) |
 |  2026-12-16 | Anduril | Digital Tools Engineer, Manufacturing (WMS) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328842007?gh_jid=5328842007) |
 |  2026-12-16 | Anduril | Manufacturing Engineer | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328886007?gh_jid=5328886007) |
 |  2026-12-16 | Anduril | Manufacturing Engineer, Electromagnetic Warfare | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328915007?gh_jid=5328915007) |
 |  2026-12-16 | Anduril | Site Reliability Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328927007?gh_jid=5328927007) |
 |  2026-12-16 | Anduril | Sourcing Engineer, Mechanical | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303580007?gh_jid=5303580007) |
-|  2026-12-16 | Writer | AI deployment engineer (Central) | Chicago, IL | full-time | [link](https://jobs.ashbyhq.com/WRITER/2236b10d-5bd1-4968-89b9-9a1c3d17857a) |
-|  2026-12-16 | Writer | AI deployment engineer (West) | San Francisco, CA | full-time | [link](https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5) |
-|  2026-12-16 | Cerebras | ML Algorithm Mapping and Performance Engineer, Core ML | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/fe581188-2bc1-4fce-856d-2df0936a7f56) |
-|  2026-12-16 | Cerebras | Packaging Assembly Engineer | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/4e13886a-c41c-4713-9268-198b336ba093) |
 |  2026-12-15 | Normal Computing | Hardware Engineer, Analog Design | Mountain View, CA | full-time | [link](https://jobs.ashbyhq.com/NormalComputing/468572cb-828e-4350-84b0-f49eae30c0ec) |
 |  2026-12-15 | Anduril | Actuation Test Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327668007?gh_jid=5327668007) |
 |  2026-12-15 | Anduril | Chief Engineer, Radar Systems | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327440007?gh_jid=5327440007) |
@@ -758,11 +738,11 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-15 | Anduril | System Safety Engineer | Atlanta, Georgia, United States; Broomfield, Colorado, United States; Huntsville, Alabama, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327005007?gh_jid=5327005007) |
 |  2026-12-12 | Apple | AIML Search Architect - Services Special Projects | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699228) |
 |  2026-12-14 | Samsara | Applied Scientist, Safety AI | Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | full-time | [link](https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056) |
+|  2026-12-14 | Decagon | Internal Tools and Automation Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/c319f356-1671-4655-b7c1-cbef66a3d9d0) |
 |  2026-12-14 | Anduril | Electrical Engineer, Warfighter Systems  | Mountain View, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326391007?gh_jid=5326391007) |
 |  2026-12-14 | Anduril | Failure Analysis & Supplier Quality Engineer (Electronics/PCBA) | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326946007?gh_jid=5326946007) |
 |  2026-12-14 | Anduril | Manufacturing Engineer, Battlespace Awareness | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326950007?gh_jid=5326950007) |
 |  2026-12-14 | Anduril | Product Sourcing Engineer, Advanced Effects Electronics | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326677007?gh_jid=5326677007) |
-|  2026-12-14 | Decagon | Internal Tools and Automation Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/c319f356-1671-4655-b7c1-cbef66a3d9d0) |
 |  2026-12-11 | Apple | Real-Time Computer Vision Architect | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699123) |
 |  2026-12-10 | OpenAI | Applied Scientist, Life Sciences - Protein Design | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/2ff4d4f2-2794-487c-ae9e-2e8119229a99) |
 |  2026-12-10 | OpenAI | Applied Scientist, Life Sciences - Small Molecular Design | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/402b4466-0318-4e4e-ae0e-16c12dc4d982) |
@@ -775,9 +755,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | Figma | Solutions Consultant, Strategic | San Francisco, CA • New York, NY • United States | full-time | [link](https://boards.greenhouse.io/figma/jobs/6284146004?gh_jid=6284146004) |
 |  2026-12-09 | Epic Games | Lead Character Artist | Cary,North Carolina,United States | full-time | [link](https://epicgames.com/careers/jobs/6284369004?gh_jid=6284369004) |
 |  2026-12-08 | Apple | Mechanical Prototyper - Vision Products Group | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698536) |
+|  2026-12-11 | Cerebras | Metrology & Measurement Engineer | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/8a1c924a-b838-45ee-8626-d594156e6852) |
 |  2026-12-11 | Anduril | Manufacturing Engineer, Electrical Design  | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5320955007?gh_jid=5320955007) |
 |  2026-12-11 | Anduril | Mechanical Engineer, Roadrunner | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5324370007?gh_jid=5324370007) |
-|  2026-12-11 | Cerebras | Metrology & Measurement Engineer | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/8a1c924a-b838-45ee-8626-d594156e6852) |
 |  2026-12-10 | Anduril | AI Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007) |
 |  2026-12-10 | Anduril | Electrical Engineer - Validation | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313686007?gh_jid=5313686007) |
 |  2026-12-10 | Anduril | Manufacturing Test Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323525007?gh_jid=5323525007) |
@@ -786,22 +766,26 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | Anduril | Electrical Validation Engineer, Intel Systems | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322057007?gh_jid=5322057007) |
 |  2026-12-09 | Anduril | Flight Test Engineer - Advanced Effects | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322319007?gh_jid=5322319007) |
 |  2026-12-09 | Anduril | Integration and Test Engineer, Iron Bird | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5302478007?gh_jid=5302478007) |
-|  2026-12-09 | Anduril | Machine Learning Tracking Engineer | Broomfield, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007) |
 |  2026-12-09 | Anduril | Machine Learning Tracking Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007) |
+|  2026-12-09 | Anduril | Machine Learning Tracking Engineer | Broomfield, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007) |
 |  2026-12-09 | Anduril | Product Sourcing Engineer, Energetics & Propellant Chemicals | Huntsville, Alabama, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321762007?gh_jid=5321762007) |
-|  2026-12-09 | Anduril | Site Reliability Engineer - Deployed, Connected Warfare | Honolulu, Hawaii, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007) |
 |  2026-12-09 | Anduril | Site Reliability Engineer - Deployed, Connected Warfare | Colorado Springs, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321775007?gh_jid=5321775007) |
-|  2026-12-08 | Verkada | Hardware Engineer | San Mateo, CA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5321096007) |
+|  2026-12-09 | Anduril | Site Reliability Engineer - Deployed, Connected Warfare | Honolulu, Hawaii, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007) |
 |  2026-12-08 | Fivetran | AI Technical Engineer | Denver, Colorado, United States, AMER; Oakland, California, United States, AMER; USA - Austin (dbt) | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8225825003) |
+|  2026-12-08 | Verkada | Hardware Engineer | San Mateo, CA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5321096007) |
 |  2026-12-08 | Anduril | Electrical Engineer, Manufacturing Test | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5320681007?gh_jid=5320681007) |
 |  2026-12-08 | Anduril | Quality Engineer, Analytics | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317629007?gh_jid=5317629007) |
 |  2026-12-08 | Anduril | RF Manufacturing Test Engineer | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5320683007?gh_jid=5320683007) |
 |  2026-12-08 | Anduril | Software Production Engineer, Radar Systems | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5320949007?gh_jid=5320949007) |
-|  2026-12-04 | Stripe | Product Lead, Authorization Boost | New York, Seattle, San Francisco, US - Remote | full-time | [link](https://stripe.com/jobs/search?gh_jid=8447249) |
 |  2026-12-04 | Twitch | Applied Scientist II, Community | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8971851002) |
+|  2026-12-04 | Stripe | Product Lead, Authorization Boost | New York, Seattle, San Francisco, US - Remote | full-time | [link](https://stripe.com/jobs/search?gh_jid=8447249) |
 |  2026-12-04 | Perplexity | Design Communications Editor | San Francisco | full-time | [link](https://jobs.ashbyhq.com/Perplexity/89c2706a-e39e-4731-9224-6646a753c77b) |
 |  2026-12-04 | OpenAI | Strategic Intelligence Analyst, Model Behavior and Alignment | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18) |
+|  2026-12-03 | PlayStation (SIE) | SDET Contractor | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6266935004) |
+|  2026-12-03 | OpenAI | Applied Scientist, Life Sciences | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656) |
 |  2026-12-07 | Waymo | Systems Engineer, Motion Safety | Mountain View, CA, US | full-time | [link](https://careers.withwaymo.com/jobs?gh_jid=8458106) |
+|  2026-12-07 | Lovable | Analytics Engineer | Boston | full-time | [link](https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970) |
+|  2026-12-07 | Decagon | Research Engineer, Speech Models | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4) |
 |  2026-12-07 | Anduril | Mechanical Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318908007?gh_jid=5318908007) |
 |  2026-12-07 | Anduril | Mechanical Engineer, Missiles | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318932007?gh_jid=5318932007) |
 |  2026-12-07 | Anduril | Propulsion Engineer, High Speed Missiles (Ramjet Integration) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318476007?gh_jid=5318476007) |
@@ -809,28 +793,24 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-07 | Anduril | Propulsion Integration Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311819007?gh_jid=5311819007) |
 |  2026-12-07 | Anduril | Quality Enterprise Systems Engineer, Global Quality Data | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317622007?gh_jid=5317622007) |
 |  2026-12-07 | Anduril | Technical Field Operations Engineer, Hazard Zone Deployment | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318802007?gh_jid=5318802007) |
-|  2026-12-07 | Lovable | Analytics Engineer | Boston | full-time | [link](https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970) |
-|  2026-12-07 | Decagon | Research Engineer, Speech Models | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4) |
-|  2026-12-03 | PlayStation (SIE) | SDET Contractor | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6266935004) |
-|  2026-12-03 | OpenAI | Applied Scientist, Life Sciences | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656) |
 |  2026-12-02 | Replit | Cloud Marketplace Lead | Foster City, CA | full-time | [link](https://jobs.ashbyhq.com/replit/8dd168e2-fba0-4e59-be11-f441ede2aca3) |
 |  2026-12-01 | Riot Games | Environment Concept Art Lead - League of Legends | Los Angeles, USA | full-time | [link](https://www.riotgames.com/en/work-with-us/job/8406822?gh_jid=8406822) |
 |  2026-12-05 | Anduril | Fluids Systems Engineer, Space | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5236389007?gh_jid=5236389007) |
 |  2026-12-04 | Peloton | Field Quality Engineer III | New York, New York | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399975) |
+|  2026-12-04 | Baseten | Systems Engineer - Fleet Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) |
+|  2026-12-04 | Cognition | Developer Field Marketer | North America / San Francisco, New York City | full-time | [link](https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd) |
 |  2026-12-04 | Anduril | Electrical Sustainment Engineer | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317810007?gh_jid=5317810007) |
 |  2026-12-04 | Anduril | Lead Project Engineer, Secure Communications | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5314260007?gh_jid=5314260007) |
 |  2026-12-04 | Anduril | Manufacturing Tooling Engineer, Fury | Ashville, Ohio, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5159960007?gh_jid=5159960007) |
-|  2026-12-04 | Anduril | Product Sourcing Engineer, Mechanical | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007) |
 |  2026-12-04 | Anduril | Product Sourcing Engineer, Mechanical | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303602007?gh_jid=5303602007) |
-|  2026-12-04 | Anduril | Product Sourcing Engineer, Optics and Infrared Materials | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317462007?gh_jid=5317462007) |
+|  2026-12-04 | Anduril | Product Sourcing Engineer, Mechanical | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007) |
 |  2026-12-04 | Anduril | Product Sourcing Engineer, Optics and Infrared Materials | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303650007?gh_jid=5303650007) |
+|  2026-12-04 | Anduril | Product Sourcing Engineer, Optics and Infrared Materials | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317462007?gh_jid=5317462007) |
 |  2026-12-04 | Anduril | Radar Algorithms Engineer | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317808007?gh_jid=5317808007) |
-|  2026-12-04 | Anduril | Sourcing Engineer, Electrical & Semiconductors | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303598007?gh_jid=5303598007) |
 |  2026-12-04 | Anduril | Sourcing Engineer, Electrical & Semiconductors | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317438007?gh_jid=5317438007) |
+|  2026-12-04 | Anduril | Sourcing Engineer, Electrical & Semiconductors | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303598007?gh_jid=5303598007) |
 |  2026-12-04 | Anduril | Systems Engineer, Advanced Concepts | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311807007?gh_jid=5311807007) |
 |  2026-12-04 | Anduril | Technical Operations Engineer, Air Defense (FDE) (Maritime) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316583007?gh_jid=5316583007) |
-|  2026-12-04 | Baseten | Systems Engineer - Fleet Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) |
-|  2026-12-04 | Cognition | Developer Field Marketer | North America / San Francisco, New York City | full-time | [link](https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd) |
 |  2026-12-03 | Anduril | Aviation Maintenance Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316440007?gh_jid=5316440007) |
 |  2026-12-03 | Anduril | Battery Modeling and Simulation Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5293550007?gh_jid=5293550007) |
 |  2026-12-03 | Anduril | Battery Welding Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5293552007?gh_jid=5293552007) |
@@ -840,9 +820,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | Anduril | Payload Electrical Engineer | Costa Mesa, California, United States; Santa Ana, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313372007?gh_jid=5313372007) |
 |  2026-12-03 | Anduril | Product Sourcing Engineer | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5236061007?gh_jid=5236061007) |
 |  2026-12-03 | Anduril | System Diagnostic Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5300947007?gh_jid=5300947007) |
+|  2026-12-02 | Cerebras | Security Engineer, AI Native Development | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd) |
 |  2026-12-02 | Anduril | Mission Systems Radar Engineer, Clearance Eligible | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5315176007?gh_jid=5315176007) |
 |  2026-12-02 | Anduril | Power System Test Engineer, Expeditionary Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5314651007?gh_jid=5314651007) |
-|  2026-12-02 | Cerebras | Security Engineer, AI Native Development | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd) |
 |  2026-12-01 | Waymo | Machine Learning Engineer, Scenes, Traffic Controls | Mountain View, California, United States, San Francisco, California, United States | full-time | [link](https://careers.withwaymo.com/jobs?gh_jid=8435392) |
 |  2026-12-01 | Anduril | Actuation and Fluid Power Systems Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007) |
 |  2026-12-01 | Anduril | Chief Engineer, Radar Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312958007?gh_jid=5312958007) |
@@ -860,6 +840,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-01 | Anduril | Mechanisms Engineer, Missiles  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308811007?gh_jid=5308811007) |
 |  2026-12-01 | Anduril | Mission Systems Electrical Engineer, Clearance Eligible | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313366007?gh_jid=5313366007) |
 |  2026-12-01 | Anduril | Mission Systems Firmware Engineer, Clearance Eligible | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313371007?gh_jid=5313371007) |
+|  2026-12-01 | Anduril | Product Quality Engineer - Barracuda | Santa Ana, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5271320007?gh_jid=5271320007) |
 |  2026-12-01 | Anduril | RF Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312988007?gh_jid=5312988007) |
 |  2026-12-01 | Anduril | System Integration & Test Engineer, Radar Systems | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313278007?gh_jid=5313278007) |
 |  2026-12-01 | Anduril | Systems Integration Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308871007?gh_jid=5308871007) |
@@ -872,27 +853,25 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-25 | Samsara | Solutions Integration Engineer II | Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX | full-time | [link](https://www.samsara.com/company/careers/roles/8412267?gh_jid=8412267) |
 |  2026-11-25 | Anduril | Mission Operations Engineer, Connected Warfare | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309873007?gh_jid=5309873007) |
 |  2026-11-25 | Anduril | Systems Engineer, Quality | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5291271007?gh_jid=5291271007) |
-|  2026-11-25 | Anduril | Systems Engineer, Space Imaging | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007) |
 |  2026-11-25 | Anduril | Systems Engineer, Space Imaging | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007) |
+|  2026-11-25 | Anduril | Systems Engineer, Space Imaging | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007) |
+|  2026-11-24 | Mercor | Production Engineer, Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383) |
+|  2026-11-24 | Baseten | Site Reliability / Cloud Platform Engineer (Agent Infra) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1) |
 |  2026-11-24 | Anduril | Autonomous Test Engineer - Advanced Effects | Dallas, Texas, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308954007?gh_jid=5308954007) |
-|  🆕 2026-11-24 | Anduril | NPI Product Quality Engineer, Secure Communications  | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308547007?gh_jid=5308547007) |
+|  2026-11-24 | Anduril | NPI Product Quality Engineer, Secure Communications  | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308547007?gh_jid=5308547007) |
 |  2026-11-24 | Anduril | Radar Algorithms Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308639007?gh_jid=5308639007) |
 |  2026-11-24 | Anduril | Technical Operations Engineer - Barracuda | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5298680007?gh_jid=5298680007) |
-|  2026-11-24 | Baseten | Site Reliability / Cloud Platform Engineer (Agent Infra) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1) |
-|  2026-11-24 | Mercor | Production Engineer, Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383) |
 |  2026-11-23 | Peloton | Security Engineer, Incident Response | New York, New York | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399961) |
 |  2026-11-23 | Sardine | Mobile SDK Engineer | United States | full-time | [link](https://jobs.ashbyhq.com/sardine/608df249-9777-4149-8fd2-5e3130c760a4) |
+|  2026-11-23 | Cerebras | Manufacturing Engineer - Mechanical | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/13d0e34f-51e6-4267-a9c4-98e5ef0d74bc) |
 |  2026-11-23 | Anduril | Chief Engineer, Launcher Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5307006007?gh_jid=5307006007) |
 |  2026-11-23 | Anduril | Hardware Reliability Engineer, Battlespace Awareness | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5307295007?gh_jid=5307295007) |
 |  2026-11-23 | Anduril | Mechanical Engineer, Mechanisms & Vehicle Structures | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5225973007?gh_jid=5225973007) |
-|  2026-11-23 | Cerebras | Manufacturing Engineer - Mechanical | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/13d0e34f-51e6-4267-a9c4-98e5ef0d74bc) |
-|  2026-11-21 | Harvey | Creative AI Engineer | New York | full-time | [link](https://jobs.ashbyhq.com/harvey/a42047fc-fbd1-4e14-bf10-15207ae2d060) |
-|  2026-11-21 | Harvey | Creative AI Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/harvey/e46d48b8-57c7-401c-be33-f56774dc072d) |
 |  2026-12-14 | 2K | Expert Environment Concept Artist | San Mateo, California, United States | full-time | [link](https://job-boards.greenhouse.io/2k/jobs/8225683003) |
 |  2026-12-11 | 2K | Lead Level Artist | Novato, California, United States | full-time | [link](https://job-boards.greenhouse.io/2k/jobs/8226911003) |
 |  2026-12-11 | 2K | Lead Lighting Artist | Novato, California, United States | full-time | [link](https://job-boards.greenhouse.io/2k/jobs/8226924003) |
 
-## Graphics / Game / 3D (18 recent)
+## Graphics / Game / 3D (14 recent)
 
 | Posted | Company | Role | Location | Level · Term | Apply |
 |---|---|---|---|---|---|
@@ -906,12 +885,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-18 | DoorDash | 3D Printing Technician | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8502147) |
 | ⭐ 2026-12-11 | Apple | Kernel Driver Engineer - Graphics, Games, & ML | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699346) |
 | ⭐ 2026-12-03 | Ubisoft | Game Economy Designer | Barcelona, CT | full-time | [link](https://jobs.smartrecruiters.com/Ubisoft2/744000165080829) |
-| ⭐ 🆕 2026-12-03 | Activision Blizzard King | Lead Gameplay Designer - Methodical Games | Raleigh | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Raleigh/Lead-Gameplay-Designer---Methodical-Games_R028455) |
-| ⭐ 🆕 2026-12-03 | Activision Blizzard King | Rendering Engineer - Methodical Games | Raleigh | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Raleigh/Rendering-Engineer---Methodical-Games_R028457) |
-| ⭐ 🆕 2026-12-03 | Activision Blizzard King | Lead Gameplay Scripter (Design) - Methodical Games | Raleigh | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Raleigh/Lead-Gameplay-Scripter--Design----Methodical-Games_R028454) |
-| ⭐ 🆕 2026-11-21 | Activision Blizzard King | Associate Technical Artist (Contract) | Los Angeles | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Los-Angeles/Associate-Technical-Artist--Contract-_R028245) |
 | ◐ 2026-12-11 | 2K | Junior Game Capture Artist | Los Angeles, California, United States; Novato, California, United States | full-time | [link](https://job-boards.greenhouse.io/2k/jobs/8225674003) |
-| ◐ 🆕 2026-12-21 | NBCUniversal (DreamWorks) | Video Engineer | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000168272305) |
+| ◐ 2026-12-21 | NBCUniversal (DreamWorks) | Video Engineer | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000168272305) |
 |  2026-12-16 | Apple | Color Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699861) |
 |  2026-12-11 | Apple | Real-Time Computer Vision Architect | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699123) |
 
@@ -936,59 +911,76 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-11 | 2K | Lead Lighting Artist | Novato, California, United States | full-time | [link](https://job-boards.greenhouse.io/2k/jobs/8226924003) |
 |  2026-12-11 | Baseten | Creative Producer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/da793f89-648f-46e7-a795-e23bfe91537f) |
 
-## Design / UX (133 recent)
+## Design / UX (128 recent)
 
 | Posted | Company | Role | Location | Level · Term | Apply |
 |---|---|---|---|---|---|
 | ⭐ 2026-12-10 | Adobe | Design Engineer Intern | SF | intern | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |
-| 🔥⭐ 2026-12-20 | Pinterest | UX Quantitative Research Intern (USA) | United States | intern | [link](https://jobright.ai/jobs/info/6aee6935bd2f33eea72dbe6b?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | TikTok | AI Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | TikTok | Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284decb96192a3684e64b?utm_campaign=1049&utm_source=git) |
+| ⭐ 2026-12-20 | Pinterest | UX Quantitative Research Intern (USA) | United States | intern | [link](https://jobright.ai/jobs/info/6aee6935bd2f33eea72dbe6b?utm_campaign=1049&utm_source=git) |
+| ⭐ 2026-12-20 | TikTok | AI Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284d871acd469eeda85e3?utm_campaign=1049&utm_source=git) |
+| ⭐ 2026-12-20 | TikTok | Product Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284decb96192a3684e64b?utm_campaign=1049&utm_source=git) |
+| 🔥⭐ 🆕 2026-12-21 | DrewFeig | Video Editing and Motion Graphics Intern | Georgia, United States | intern | [link](https://jobright.ai/jobs/info/6b29908614df4cb6e63d2309?utm_campaign=1049&utm_source=git) |
 | ⭐ 2026-12-19 | Stripe | Product Design Intern | San Francisco, California, United States | intern | [link](https://jobright.ai/jobs/info/6aed1809465e3d23713846f7?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 🆕 2026-12-01 | Microsoft | UX Engineer: Intern Opportunities for University Students | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200068432) |
 | ⭐ 2026-12-01 | Microsoft | UX Engineer Intern | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
 | ⭐ 2026-12-18 | Moog | Design Engineer Intern - Embedded Systems | Blacksburg, VA | intern | [link](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
 | ⭐ 2026-12-10 | Micron Technology | Design Engineer Intern | San Jose, CA | intern | [link](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379) |
 | ⭐ 2026-12-08 | Amentum | Digital & Logic Design Engineer Intern | Huntsville, AL | intern | [link](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459) |
-| 🔥⭐ 🆕 2026-12-21 | Oscar Health | Product Design Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b29410ab389ac6326acb7b7?utm_campaign=1049&utm_source=git) |
+| 🔥⭐ 🆕 2026-12-21 | State of Wisconsin Investment Board | UI/UX Intern | Madison, Wisconsin, United States | intern | [link](https://jobright.ai/jobs/info/6ab597bad85922de20ce27ae?utm_campaign=1049&utm_source=git) |
+| 🔥⭐ 🆕 2026-12-21 | Realityworks, Inc | Industrial Design Intern | Eau Claire, WI, United States | intern | [link](https://jobright.ai/jobs/info/6b299289095adb9185292ae6?utm_campaign=1049&utm_source=git) |
+| 🔥⭐ 2026-12-21 | Oscar Health | Product Design Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b29410ab389ac6326acb7b7?utm_campaign=1049&utm_source=git) |
 | ⭐ 2026-12-01 | Robinhood | Product Design Intern (Summer 2027) | New York, NY | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
-| 🔥⭐ 🆕 2026-12-01 | Microsoft | UX Research: Intern Opportunities for University Students | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200068431) |
-| 🔥⭐ 🆕 2026-12-01 | Microsoft | Product Design: Internship Opportunities for University Students | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200057343) |
-| 🔥⭐ 2026-12-20 | Skydio | UX Product Design Intern | San Mateo, CA, United States | intern | [link](https://jobright.ai/jobs/info/6aee14e8caf8e660b87da671?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | Clearwater Analytics | UX/UI/Technical Content Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6a975486f5337b2cf732191d?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | Dorman Products | IT User Experience and Technology Communications Intern | Colmar, Pennsylvania, United States | intern | [link](https://jobright.ai/jobs/info/6af85fdd34e2d29dcb7549a2?utm_campaign=1049&utm_source=git) |
-| 🔥⭐ 2026-12-20 | Dorman Products | IT User Experience and Technology Communications Intern Job Details / Dorman Products | Colmar, Pennsylvania, United States | intern | [link](https://jobright.ai/jobs/info/6b0f362bf9455b0083abff34?utm_campaign=1049&utm_source=git) |
-| ◐ 2026-12-19 | Stellantis | 2027 Product Design Office (PDO) – Auto Design Internship | Auburn Hills, MI, United States | intern | [link](https://jobright.ai/jobs/info/6a96ea0bf5337b2cf731ea88?utm_campaign=1049&utm_source=git) |
+| ◐ 🆕 2026-12-20 | Fellowes Brands | Industrial Design Intern | Schaumburg, IL, United States | intern | [link](https://jobright.ai/jobs/info/6b295db88adab3bec5615114?utm_campaign=1049&utm_source=git) |
+| ◐ 2026-12-20 | Skydio | UX Product Design Intern | San Mateo, CA, United States | intern | [link](https://jobright.ai/jobs/info/6aee14e8caf8e660b87da671?utm_campaign=1049&utm_source=git) |
+| ◐ 2026-12-20 | Clearwater Analytics | UX/UI/Technical Content Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6a975486f5337b2cf732191d?utm_campaign=1049&utm_source=git) |
+| ◐ 2026-12-19 | Stellantis | 2027 Product Design Office (PDO) – Auto Design Internship | Auburn Hills, MI, United States | intern | [link](https://jobright.ai/jobs/info/6aecb2c23a3fa7f03ea882f8?utm_campaign=1049&utm_source=git) |
 | ◐ 2026-12-19 | SharkNinja | Spring 2027: Product Design Engineering Co-op, Shark (January to June) | Needham, MA, United States | intern | [link](https://jobright.ai/jobs/info/6acfdc7478d51ae69ce08773?utm_campaign=1049&utm_source=git) |
 | ◐ 2026-12-19 | Generac | Industrial Design Intern | Waukesha, WI, United States | intern | [link](https://jobright.ai/jobs/info/6b254bd9b389ac6326abfa16?utm_campaign=1049&utm_source=git) |
-| ◐ 2026-12-18 | MillerKnoll | Product Design Intern | Stamford, CT, United States | intern | [link](https://jobright.ai/jobs/info/6b2581c86b78cb6383705d58?utm_campaign=1049&utm_source=git) |
 | ◐ 2026-12-18 | Forward Networks | UI Engineer Intern | Santa Clara, CA | intern | [link](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
 | ◐ 2026-12-02 | Hyundai Motor Company | UX Prototype Intern | Irvine, CA | intern | [link](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors) |
+| ◐ 🆕 2026-12-21 | Duolingo | Motion Designer Thrive Intern | Detroit, MI, United States | intern | [link](https://jobright.ai/jobs/info/6b1710d8de7588c096caf478?utm_campaign=1049&utm_source=git) |
+| 🔥◐ 🆕 2026-12-21 | Duolingo | Creative Technology, Thrive Intern | Pittsburgh, PA, United States | intern | [link](https://jobright.ai/jobs/info/6b29b0ed6b78cb63837141dc?utm_campaign=1049&utm_source=git) |
 | ◐ 2026-12-20 | TikTok | Creative Design Intern (TikTok-Design) - 2027 Summer | Los Angeles, United States | intern | [link](https://jobright.ai/jobs/info/6a750ba5b17cba569035903b?utm_campaign=1049&utm_source=git) |
 | ◐ 2026-12-20 | TikTok | Effect Design Intern (TikTok-Design) - 2027 Summer | San Jose, CA, United States | intern | [link](https://jobright.ai/jobs/info/6a7284ff45b6af1c30dbf071?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | American Honda Motor Company, Inc. | Creative Design and Research Co-op/Intern - Fall 2027 | Torrance, CA, United States | intern | [link](https://jobright.ai/jobs/info/6b29992414df4cb6e63d27e1?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Bosch | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | intern | [link](https://jobright.ai/jobs/info/6b0db15c2899ca38473892ba?utm_campaign=1049&utm_source=git) |
 |  2026-11-23 | Honeywell | Energy and Utilities Software Product Design and AI Development Intern | Raleigh, NC | intern | [link](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159367) |
 |  2026-12-18 | Bosch | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | intern | [link](https://jobright.ai/jobs/info/6b0db77f39539c788e6db528?utm_campaign=1049&utm_source=git) |
 |  2026-12-07 | Duolingo | Motion Designer Thrive Intern | Detroit, MI | intern | [link](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) |
+|  🆕 2026-12-21 | King Technology, Inc. | Graphic Design Intern | Minnetonka, MN, United States | intern | [link](https://jobright.ai/jobs/info/6b29afb6b389ac6326acfb02?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Worcester Railers HC | Spring Graphic Design Intern | Worcester, MA, United States | intern | [link](https://jobright.ai/jobs/info/6b29aa7014df4cb6e63d317e?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Kontoor Brands, Inc. | Summer Intern - Wrangler Special Projects & Collabs Design | Greensboro, NC, United States | intern | [link](https://jobright.ai/jobs/info/6b298a42095adb91852924ee?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Kontoor Brands, Inc. | Summer Intern - Wrangler Technical Design | Greensboro, NC, United States | intern | [link](https://jobright.ai/jobs/info/6b296a54095adb9185291415?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Shakopee Mdewakanton Sioux Community (SMSC) | Creative Services Internship | Prior Lake, MN, United States | intern | [link](https://jobright.ai/jobs/info/6b29961d6b78cb6383712e94?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Cleveland Metroparks | Graphic Design Intern | Valley View, OH, United States | intern | [link](https://jobright.ai/jobs/info/6b2988468c05d77f41272377?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Cleveland Metroparks | Multimedia Intern | Valley View, OH, United States | intern | [link](https://jobright.ai/jobs/info/6b29884114df4cb6e63d1dc0?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Patrick Thompson Design | Studio Intern | Detroit, MI, United States | intern | [link](https://jobright.ai/jobs/info/6b2983b2b389ac6326acddc9?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | JOOPITER | Graphic Design Intern | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b2970528adab3bec5615b43?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | DENOVO BRANDS, LLC | Graphic Design Intern | Rogers, AR, United States | intern | [link](https://jobright.ai/jobs/info/6b29703914df4cb6e63d1051?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Gensler | University of Cincinnati/Gensler Architecture Internship | Houston, TX, United States | intern | [link](https://jobright.ai/jobs/info/6b296f84095adb91852916b2?utm_campaign=1049&utm_source=git) |
+|  2026-12-21 | Bosch | Video Production Intern - Summer 2027 - Diablo Tools | Atlanta, GA, United States | intern | [link](https://jobright.ai/jobs/info/6b27dd558adab3bec5610b76?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | Naked Farmer | Manager Intern | Tampa, FL, United States | intern | [link](https://jobright.ai/jobs/info/6b2960ffb389ac6326acca84?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-21 | The Whiting-Turner Contracting Company | Design Management Intern | Morristown, NJ, United States | intern | [link](https://jobright.ai/jobs/info/6ac54407372c01f6cd738942?utm_campaign=1049&utm_source=git) |
 |  2026-12-21 | SPX Technologies | Graphic Design Intern Job Details / our team | Burr Ridge, IL, United States | intern | [link](https://jobright.ai/jobs/info/6b0bad6d35efce80a22a3653?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-20 | Blue Cross Blue Shield of Massachusetts | Student Intern- Graphic Design | Boston, MA, United States | intern | [link](https://jobright.ai/jobs/info/6b16e6e10e5f00f17d068b11?utm_campaign=1049&utm_source=git) |
+|  🆕 2026-12-20 | Ace Hardware Corporation | Consumer Marketing – Graphic Designer Internship - Summer 2027 (Full Time/Paid/12 Weeks) | Oak Brook, IL, United States | intern | [link](https://jobright.ai/jobs/info/6b299984095adb9185292e20?utm_campaign=1049&utm_source=git) |
 |  2026-12-20 | American Medical Association | Intern – Medical Illustration (Hybrid) | Chicago, IL, United States | intern | [link](https://jobright.ai/jobs/info/6b2835ed14df4cb6e63ccde3?utm_campaign=1049&utm_source=git) |
 |  2026-12-20 | The Dollywood Company | Herschend Creative Studios - Graphic Design Co-op Summer 2027 | Orlando, FL, United States | intern | [link](https://jobright.ai/jobs/info/6b283e91095adb918528d833?utm_campaign=1049&utm_source=git) |
 |  2026-12-20 | Herschend Family Entertainment | Herschend Creative Studios - Graphic Design Co-op Summer 2027 | Orlando, FL, United States | intern | [link](https://jobright.ai/jobs/info/6b283ac7095adb918528d6d3?utm_campaign=1049&utm_source=git) |
-|  2026-12-20 | Bosch | Video Production Intern - Summer 2027 - Diablo Tools | Atlanta, GA, United States | intern | [link](https://jobright.ai/jobs/info/6b27dd558adab3bec5610b76?utm_campaign=1049&utm_source=git) |
 |  2026-12-20 | Timberline Construction Corporation | Design Co-op | Worcester, MA, United States | intern | [link](https://jobright.ai/jobs/info/6b27cca4095adb918528c238?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | McDermott International, Ltd | Marketing Intern, Graphic Design | Houston, TX, United States | intern | [link](https://jobright.ai/jobs/info/6ad95c7c950ef68d518506e5?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | Leviton | Intern, Graphic Artist (Year-Round) | Melville, NY, United States | intern | [link](https://jobright.ai/jobs/info/6ad5deea950ef68d518330bd?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | Savannah River Nuclear Solutions | Summer Intern - Media Design | Aiken, SC, United States | intern | [link](https://jobright.ai/jobs/info/6aed39f9a9ea762a040959dd?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | HP IQ | Experience Design Intern (Summer 2027) | San Francisco, CA, United States | intern | [link](https://jobright.ai/jobs/info/6af531f3cbd2ee75d155febf?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | Skidmore, Owings & Merrill (SOM) | Summer Intern - City Design | San Francisco, CA, United States | intern | [link](https://jobright.ai/jobs/info/6ae8e5136c51033758f43fc3?utm_campaign=1049&utm_source=git) |
+|  2026-12-19 | Skidmore, Owings & Merrill (SOM) | Summer Intern - City Design | Chicago, IL, United States | intern | [link](https://jobright.ai/jobs/info/6ae8e4fe777c336eb6d67653?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | Skidmore, Owings & Merrill (SOM) | Summer Intern - City Design | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6ae8e4ff777c336eb6d67658?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | Skidmore, Owings & Merrill (SOM) | Summer Intern - City Design | Austin, Texas, United States | intern | [link](https://jobright.ai/jobs/info/6ae8e50403f4a1104b257826?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Skidmore, Owings & Merrill (SOM) | Summer Intern - City Design | Chicago, IL, United States | intern | [link](https://jobright.ai/jobs/info/6ae8e4fe777c336eb6d67653?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | WME | Intern, Digital | Beverly Hills, CA, United States | intern | [link](https://jobright.ai/jobs/info/6b2648f48adab3bec560daed?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | Rivian | Technical Intern - CMF Designer, Vehicle Studio | Irvine, CA, United States | intern | [link](https://jobright.ai/jobs/info/6ad11508256e49282e6523b5?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | Rivian | Technical Intern - Vehicle Design Studio, Interiors | Irvine, CA, United States | intern | [link](https://jobright.ai/jobs/info/6ad14e53a4f99fef819437d6?utm_campaign=1049&utm_source=git) |
+|  2026-12-19 | Rivian | Technical Intern - Vehicle Design Studio, Interiors | Irvine, CA, United States | intern | [link](https://jobright.ai/jobs/info/6ad1324318608b6f36f82342?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | ArtsQuest | GRAPHIC DESIGN WINTER/SPRING INTERNSHIP | Bethlehem, PA, United States | intern | [link](https://jobright.ai/jobs/info/6aecb645a2661405dc2c57e0?utm_campaign=1049&utm_source=git) |
+|  2026-12-19 | WME Group | Intern, Art + Commerce | Brooklyn, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b262ba514df4cb6e63c8a92?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | WME Group | Intern, Digital | Beverly Hills, CA, United States | intern | [link](https://jobright.ai/jobs/info/6b265f248c05d77f412698ac?utm_campaign=1049&utm_source=git) |
-|  2026-12-19 | WME Group | Intern, Art + Commerce | Brooklyn, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b26143a8adab3bec560d495?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | HDR | Lighting Intern | Pennington, NJ, United States | intern | [link](https://jobright.ai/jobs/info/6aede1465c81f621d310f1fb?utm_campaign=1049&utm_source=git) |
 |  2026-12-19 | HDR | Landscape Intern | Omaha, NE, United States | intern | [link](https://jobright.ai/jobs/info/6aecc828465e3d2371381975?utm_campaign=1049&utm_source=git) |
 |  2026-12-18 | WME | Intern, Art + Commerce | Brooklyn, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b260f83095adb91852890e3?utm_campaign=1049&utm_source=git) |
@@ -997,54 +989,34 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | Milwaukee Bucks Inc. | Graphic Design Intern | Milwaukee, WI, United States | intern | [link](https://jobright.ai/jobs/info/6b25d2e38c05d77f41268112?utm_campaign=1049&utm_source=git) |
 |  2026-12-18 | Milwaukee Bucks Inc. | Video Intern | Milwaukee, WI, United States | intern | [link](https://jobright.ai/jobs/info/6b25d2b914df4cb6e63c7852?utm_campaign=1049&utm_source=git) |
 |  2026-12-18 | Music@Menlo | Merchandising and Design Intern | Atherton, California, United States | intern | [link](https://jobright.ai/jobs/info/6b25ca5114df4cb6e63c7546?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | Menlo School | Merchandising and Design Intern | Atherton, CA, United States | intern | [link](https://jobright.ai/jobs/info/6b25c8aa6b78cb638370803f?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | Galderma | Galderma Summer 2027 Intern: Aesthetics Marketing | Orange County, CA, United States | intern | [link](https://jobright.ai/jobs/info/6b25a76114df4cb6e63c636c?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | MillerKnoll | Intern, Interiors | New York City, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b25a87f6b78cb6383706f6b?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | LS3P ASSOCIATES LTD. | ATL 2027 Summer Intern - Architecture | Atlanta, GA, United States | intern | [link](https://jobright.ai/jobs/info/6b257392b389ac6326ac0e10?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | LS3P ASSOCIATES LTD. | SAV 2027 Summer Intern - Architecture | Savannah, GA, United States | intern | [link](https://jobright.ai/jobs/info/6b25745914df4cb6e63c4711?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | LS3P ASSOCIATES LTD. | GSO 2027 Summer Intern - Architecture | Greensboro, NC, United States | intern | [link](https://jobright.ai/jobs/info/6b25737f14df4cb6e63c465d?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | Valley Bank | Intern - Creative Services | Morristown, NJ, United States | intern | [link](https://jobright.ai/jobs/info/6b25822c8c05d77f41265acb?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | Helen of Troy | Digital Design Intern - OXO | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b25a049095adb9185286a5e?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | The University of Kansas School of Business | Communications and Advancement Graphic Design Intern - Student Hourly | Lawrence, KS, United States | intern | [link](https://jobright.ai/jobs/info/6b25a9ae8adab3bec560b25b?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | Center for Public Partnerships & Research | Communications and Advancement Graphic Design Intern - Student Hourly | Topeka metropolitan area, United States | intern | [link](https://jobright.ai/jobs/info/6b2592c48c05d77f4126619b?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | Tarte Cosmetics | Spring 2027 Digital Design Internship | New York, NY, United States | intern | [link](https://jobright.ai/jobs/info/6b25919db389ac6326ac1e17?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | Jo and Jax | Graphic Design Intern | Pleasant Grove, UT, United States | intern | [link](https://jobright.ai/jobs/info/6b2588ff8c05d77f41265dcf?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | LS3P ASSOCIATES LTD. | JAX 2027 Summer Intern - Architecture | Jacksonville, FL, United States | intern | [link](https://jobright.ai/jobs/info/6b25747f8c05d77f412650ae?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | LS3P ASSOCIATES LTD. | Summer Intern - Architecture | Greenville, SC, United States | intern | [link](https://jobright.ai/jobs/info/6b2574698c05d77f412650a1?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | LS3P ASSOCIATES LTD. | Summer Intern - Architecture | Myrtle Beach, SC, United States | intern | [link](https://jobright.ai/jobs/info/6b2574618c05d77f41265099?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | LS3P ASSOCIATES LTD. | Summer Intern - Architecture | Wilmington, NC, United States | intern | [link](https://jobright.ai/jobs/info/6b257455095adb9185285104?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | LS3P ASSOCIATES LTD. | Summer Intern - Architecture | Charleston, SC, United States | intern | [link](https://jobright.ai/jobs/info/6b257391b389ac6326ac0e0f?utm_campaign=1049&utm_source=git) |
-|  2026-12-18 | LS3P ASSOCIATES LTD. | Summer Intern - Architecture | Charlotte, NC, United States | intern | [link](https://jobright.ai/jobs/info/6b257387b389ac6326ac0e01?utm_campaign=1049&utm_source=git) |
 |  2026-12-08 | Samsung Research America | Computational Designer Intern | SF | intern | [link](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) |
 | ⭐ 2026-12-10 | Marvell | Digital IC Design Engineer – Early Career | Westborough, MA | new-grad | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Digital-IC-Design-Engineer---Early-Career_2605497) |
 | ⭐ 2026-12-08 | Renesas Electronics | Digital Design Engineer | Austin, TX | new-grad | [link](https://jobs.smartrecruiters.com/RenesasElectronics/744000166058280) |
 | ⭐ 2026-12-18 | Google | Quantum Device Design Engineer, Quantum AI | Goleta, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/76808933070512838) |
 | ⭐ 2026-12-17 | Apple | GPU Physical Verification Design Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700697) |
 | ⭐ 2026-12-11 | Apple | Manufacturing Design Engineer (MDE) – Residual Stress & Deformation Mechanics | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699395) |
-| ⭐ 2026-12-09 | Snapchat | Digital IC Design Engineer | Vancouver, WA - 805 Broadway | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Vancouver-WA---805-Broadway/Digital-IC-Design-Engineer_R0047719-1) |
-| ⭐ 🆕 2026-12-21 | Apple | Firmware Engineer - Human Interface Devices | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701926) |
+| ⭐ 2026-12-10 | Snapchat | Digital IC Design Engineer | Vancouver, WA - 805 Broadway | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Vancouver-WA---805-Broadway/Digital-IC-Design-Engineer_R0047719-1) |
+| ⭐ 2026-12-21 | Apple | Firmware Engineer - Human Interface Devices | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701926) |
 | ⭐ 2026-12-18 | Apple | Industrial Design Studio Coordinator | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701787) |
 | ⭐ 2026-12-17 | Stripe | Product Designer, Revenue | United States | full-time | [link](https://stripe.com/jobs/search?gh_jid=8485545) |
 | ⭐ 2026-12-17 | Google | UX Researcher, AI and Infrastructure | Kirkland, WA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124278423454393030) |
-| ⭐ 2026-12-16 | Google | UX Designer, YouTube Partner Program | San Bruno, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/74770369793139398) |
 | ⭐ 2026-11-23 | Notion | Design Engineer, Notion.com | New York, New York | full-time | [link](https://jobs.ashbyhq.com/notion/881d1ece-c6a4-476d-b18d-d699627195e5) |
-| ⭐ 2026-11-21 | Snapchat | Design Engineer, Core Snapchat | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Design-Engineer--Core-Snapchat_R0046158-1) |
-| ⭐ 2026-12-15 | Google | Search Design System Data Scientist | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/135133270395232966) |
+| ⭐ 2026-12-16 | Google | UX Designer, YouTube Partner Program | San Bruno, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/74770369793139398) |
+| ⭐ 2026-11-22 | Snapchat | Design Engineer, Core Snapchat | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Design-Engineer--Core-Snapchat_R0046158-1) |
+| ◐ 2026-12-15 | Google | Search Design System Data Scientist | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/135133270395232966) |
 | ◐ 2026-12-16 | Writer | Design engineer (US) | New York City, NY | full-time | [link](https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4) |
 | ◐ 2026-12-15 | Normal Computing | Custom Memory Design Engineer | Mountain View, CA | full-time | [link](https://jobs.ashbyhq.com/NormalComputing/4ab438bd-0929-4c05-956a-0b5143fea7ab) |
 | ◐ 2026-12-10 | Figma | Product Designer, FigJam | San Francisco, CA • New York, NY • United States | full-time | [link](https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004) |
 | ◐ 2026-12-09 | Robinhood | Associate Product Design | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src=&gh_jid=8469693) |
 | ◐ 2026-12-09 | Google | UX Designer, MarTech and Applied AI | Los Angeles, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/73547820237234886) |
-| ◐ 2026-12-08 | Apple | Siri UI Quality Engineer, Siri UI Automation & Evaluation | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200696719) |
 | ◐ 2026-12-04 | Scopely | Lead UI Designer | US - Culver City, California, United States; US - United States | full-time | [link](https://job-boards.greenhouse.io/scopely/jobs/5500836008?gh_jid=5500836008) |
 | ◐ 2026-12-03 | Google | UX Designer, YouTube Ads Living Room | San Bruno, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/73811505459405510) |
 | ◐ 2026-12-01 | Google | UX Researcher, Accounts and Ecosystem | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/125801809699578566) |
 | ◐ 2026-12-01 | Google | UX Designer, Billing | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/78542394756080326) |
 | ◐ 2026-12-03 | Faire | Design Engineer, Design Platform | New York City, NY; San Francisco, CA | full-time | [link](https://boards.greenhouse.io/faire/jobs/8970110002?gh_jid=8970110002) |
-| ◐ 2026-11-21 | Snapchat | Core Product Designer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Core-Product-Designer_H226CPD3-1) |
-| ◐ 🆕 2026-11-21 | Activision Blizzard King | Lead UX Designer | Santa Monica | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Santa-Monica/Lead-UX-Designer_R026708-2) |
+| ◐ 2026-11-22 | Snapchat | Core Product Designer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Core-Product-Designer_H226CPD3-1) |
 |  2026-12-11 | 2K | Lead UI Artist | Novato, California, United States | full-time | [link](https://job-boards.greenhouse.io/2k/jobs/7989584003) |
-|  2026-12-18 | OpenAI | Content Designer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83) |
+|  🆕 2026-12-21 | DoorDash | Industrial Designer (Hardware & Prototyping) - DoorDash Air | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8506801) |
 |  2026-12-18 | Google | Interaction Designer, YouTube Shorts Creation | San Bruno, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/112445341877314246) |
 |  2026-12-18 | Google | Forward Deployed Agentic Conversational Designer, Google Cloud Agentic Applications | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/139388736877011654) |
 |  2026-12-17 | Nintendo | Designer [Contract] (Retro Studios) | Austin, TX | full-time | [link](https://careers.nintendo.com/?gh_jid=4558621009) |
@@ -1064,9 +1036,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-02 | Airbnb | Creative Production Lead | San Francisco, CA | full-time | [link](https://careers.airbnb.com/positions/8367920?gh_jid=8367920) |
 |  2026-11-25 | Airbnb | Creative Lead, Design | San Francisco, CA | full-time | [link](https://careers.airbnb.com/positions/8360678?gh_jid=8360678) |
 |  2026-11-23 | Google | Technical Design Lead, GBOedu Stratetgy and Operations | New York, NY, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/130897767995187910) |
-|  2026-11-21 | Snapchat | Creative Strategist | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Creative-Strategist_R0047414-1) |
-|  🆕 2026-11-21 | Warner Bros Games | Advanced Designer, Narrative | UT Salt Lake City 175 East 400 South | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Advanced-Designer--Narrative_R000108894) |
-|  🆕 2026-11-21 | Warner Bros Games | Advanced Designer, Systems | UT Salt Lake City 175 East 400 South | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Advanced-Designer--Systems_R000109059) |
+|  2026-11-22 | Snapchat | Creative Strategist | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Creative-Strategist_R0047414-1) |
 |  2026-12-16 | SpaceX | Tooling Designer, Injection Molding | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986946002?gh_jid=8986946002) |
 |  2026-12-15 | Harvey | Learning Experience Designer, Agentic Content | San Francisco | full-time | [link](https://jobs.ashbyhq.com/harvey/f180ceaf-bf24-4cd0-9cd8-49086b577ebd) |
 |  2026-12-15 | Harvey | Learning Experience Designer, Agentic Content | New York | full-time | [link](https://jobs.ashbyhq.com/harvey/fb47e267-ce85-4fcd-9bbe-bda79afd341b) |
@@ -1074,7 +1044,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | SpaceX | Spaceport Designer, Architect (Starbase Development) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8973162002?gh_jid=8973162002) |
 |  2026-12-07 | Hasbro (WotC) | Digital Designer (Contract/Temporary) - D&D Universes Beyond | Renton, Washington, United States | full-time | [link](https://job-boards.greenhouse.io/hasbro/jobs/4538556009) |
 
-## Software Engineering (1221 recent)
+## Software Engineering (1210 recent)
 
 | Posted | Company | Role | Location | Level · Term | Apply |
 |---|---|---|---|---|---|
@@ -1082,12 +1052,17 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-08 | ByteDance | Software Engineer Intern - Infrastructure Distributed Storage | San Jose, CA | intern | [link](https://jobs.bytedance.com/en/position/7714139341548554501/detail) |
 | ⭐ 2026-12-08 | Mercury | Software Engineer Intern | SF | intern | [link](https://job-boards.greenhouse.io/mercury/jobs/6284031004) |
 | ⭐ 2026-12-07 | Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | intern | [link](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
-| 🔥⭐ 🆕 2026-12-07 | Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200070001) |
 | ⭐ 2026-12-07 | Microsoft | Software Engineer Intern - CoreAI | SF | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | ⭐ 2026-12-04 | Amazon | Software Engineer Intern | SF | intern | [link](https://amazon.jobs/en/jobs/10619681/software-engineering-intern) |
+| 🔥⭐ 🆕 2026-12-21 | PURIS | Software Engineer Intern | Minneapolis, MN | intern | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
+| 🔥⭐ 🆕 2026-12-21 | State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA | intern | [link](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
+| 🔥⭐ 🆕 2026-12-21 | Centerfield | Software Engineer Intern | LA | intern | [link](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true) |
+| 🔥⭐ 🆕 2026-12-21 | Booz Allen | Software Engineer Intern | McLean, VA | intern | [link](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712) |
+| 🔥⭐ 🆕 2026-12-21 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | intern | [link](https://myjobs.adp.com/bessemer/job/5001244571500) |
 | ⭐ 2026-12-01 | ByteDance | Software Engineer Intern - CIS | San Jose, CA | intern | [link](https://jobs.bytedance.com/en/position/7713877957139810613/detail) |
 | ⭐ 2026-12-01 | Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8417735) |
 | ⭐ 2026-12-01 | ByteDance | Software Engineer Graduate Intern | San Jose, CA | intern | [link](https://jobs.bytedance.com/en/position/7714218114375764277/detail) |
+| 🔥◐ 🆕 2026-12-21 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
 | ◐ 2026-11-24 | Amazon | Front-End Engineer Intern | Seattle, WA | intern | [link](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us) |
 | ◐ 2026-12-18 | Tesla | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX | intern | [link](https://www.tesla.com/careers/search/job/293401) |
 | ◐ 2026-12-18 | Tesla | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/293227) |
@@ -1119,6 +1094,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-17 | Schonfeld | Software Engineer Intern | Greenwich, CT | intern | [link](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) |
 | ◐ 2026-12-17 | Prophet | Software Engineer Intern - AI Foundry & Digital Growth | NYC | intern | [link](https://job-boards.greenhouse.io/prophet/jobs/4765482005) |
 | ◐ 2026-12-17 | SPS Commerce | Software Engineer Intern | Minneapolis, MN | intern | [link](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) |
+| ◐ 2026-12-17 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | intern | [link](https://jobs.smartrecruiters.com/Veolia/744000167701749) |
+| ◐ 2026-12-16 | Anduril | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
+| ◐ 2026-12-16 | Collaborative Robotics | Software Engineer Intern - Agentic Robotics | Santa Clara, CA | intern | [link](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true) |
+| ◐ 2026-12-16 | Collaborative Robotics | Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics | Santa Clara, CA | intern | [link](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true) |
+| ◐ 2026-12-16 | Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | intern | [link](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
+| ◐ 2026-12-16 | Schneider Electric | Software Engineer Intern | Irvine, CA | intern | [link](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) |
+| ◐ 2026-12-16 | Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
+| ◐ 2026-12-16 | Smartsheet | Software Engineer Intern - Create, Onboarding & Learning Team | Bellevue, WA | intern | [link](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | intern | [link](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA | intern | [link](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | intern | [link](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) |
@@ -1130,19 +1113,13 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern | San Diego, CA | intern | [link](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | intern | [link](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) |
 | ◐ 2026-12-18 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Portland, OR | intern | [link](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) |
-| ◐ 2026-12-16 | Anduril | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
-| ◐ 2026-12-16 | Collaborative Robotics | Software Engineer Intern - Agentic Robotics | Santa Clara, CA | intern | [link](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true) |
-| ◐ 2026-12-16 | Collaborative Robotics | Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics | Santa Clara, CA | intern | [link](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true) |
-| ◐ 2026-12-16 | Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | intern | [link](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
-| ◐ 2026-12-16 | Schneider Electric | Software Engineer Intern | Irvine, CA | intern | [link](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) |
-| ◐ 2026-12-16 | Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
-| ◐ 2026-12-16 | Smartsheet | Software Engineer Intern - Create, Onboarding & Learning Team | Bellevue, WA | intern | [link](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) |
 | ◐ 2026-12-15 | Infleqtion | Software Engineer Intern | Madison, WI | intern | [link](https://apply.workable.com/coldquanta/j/762CA7A812/apply) |
 | ◐ 2026-12-15 | Infleqtion | Software Engineer Intern | Boulder, CO | intern | [link](https://apply.workable.com/coldquanta/j/C9C9A6A200/apply) |
 | ◐ 2026-12-15 | Unisys | Software Engineer Intern | Eagan, MN | intern | [link](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) |
 | ◐ 2026-12-15 | Shield AI | Software Engineer Co-op - Hardware Test | Seattle, WA | intern | [link](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) |
 | ◐ 2026-12-15 | Air Space Intelligence | Software Engineer Intern | Boston, MA | intern | [link](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true) |
 | ◐ 2026-12-15 | Businessolver | Software Engineer Intern | Remote in USA | intern | [link](https://www.businessolver.com/careers/openings/?gh_jid=8487756) |
+| ◐ 🆕 2026-12-21 | ManTech | C/C++ Developer Intern | Lexington Park, MD | intern | [link](https://mantech.avature.net/en_US/careers/JobDetail/67703) |
 | ◐ 2026-12-14 | Northrop Grumman | Software Engineer Intern | Linthicum Heights, MD | intern | [link](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) |
 | ◐ 2026-12-14 | NetJets | Software Engineer Intern | Columbus, OH | intern | [link](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors) |
 | ◐ 2026-12-14 | Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | intern | [link](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) |
@@ -1200,7 +1177,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-07 | CodeRabbit | Software Engineer Intern | SF | intern | [link](https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a/application?embed=true) |
 | ◐ 2026-12-07 | Trace3 | Software Engineer Intern | Colorado Springs, CO | intern | [link](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
 | ◐ 2026-12-07 | Nebo | Full Stack Engineer Intern | Atlanta, GA | intern | [link](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) |
-| ◐ 2026-12-07 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | intern | [link](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499) |
 | ◐ 2026-12-07 | Proofpoint | Software Engineer Intern | Toronto, ON, Canada | intern | [link](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
 | ◐ 2026-12-07 | Smartsheet | Software Engineer Intern - Find Team | Bellevue, WA | intern | [link](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) |
 | ◐ 2026-12-05 | Starfish Space | Software Engineer Intern | Tukwila, WA | intern | [link](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
@@ -1211,7 +1187,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-03 | GoFundMe | Software Engineer Intern | SF | intern | [link](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
 | ◐ 2026-12-03 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Palo Alto, CA | intern | [link](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true) |
 | ◐ 2026-12-03 | Jabil | Software Engineer Intern - Power Electronics | St. Petersburg, FL | intern | [link](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637) |
-| ◐ 2026-12-03 | Pacific Defense | Software Engineer Intern | Mukilteo, WA | intern | [link](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) |
 | ◐ 2026-12-02 | Staples | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA | intern | [link](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
 | ◐ 2026-12-02 | Podium | Software Engineer Intern | Lehi, UT | intern | [link](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
 | ◐ 2026-12-02 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Applications - Infotainment & Mobile | Palo Alto, CA | intern | [link](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true) |
@@ -1226,6 +1201,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-11-30 | Blacksmith | Software Engineer Intern | NYC | intern | [link](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374/application?embed=true) |
 | ◐ 2026-11-30 | Netic | Software Engineer Intern | SF | intern | [link](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true) |
 | ◐ 2026-12-04 | NVIDIA | Agentic AI Engineer Intern - Summer 2027 | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) |
+| ◐ 🆕 2026-12-22 | Riddell | AI and Automation Intern | Irving, TX | intern | [link](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
+|  🆕 2026-12-21 | ASML | Algorithm Apps Engineer Intern | San Jose, CA | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586) |
+|  🆕 2026-12-21 | Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
 |  2026-12-01 | Robinhood | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
 |  2026-11-26 | Atoms | Software Engineer Intern | Seattle, WA | intern | [link](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 |  2026-11-25 | Bandwidth | Software Engineer Intern | Raleigh, NC | intern | [link](https://job-boards.greenhouse.io/bandwidth/jobs/8414452) |
@@ -1238,7 +1216,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | Amazon | Software Developer Engineer Intern | San Jose, CA | intern | [link](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) |
 |  2026-11-24 | QinetiQ | Software Engineer Intern | Fort Belvoir, VA | intern | [link](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) |
 |  2026-11-24 | York Space Systems | Ground Software Engineer Intern | Greenwood Village, CO | intern | [link](https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902) |
-|  2026-12-20 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | intern | [link](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 |  2026-11-23 | First Resonance | Software Engineer Intern - Platform | LA | intern | [link](https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7/application?embed=true) |
 |  2026-11-23 | Benchling | Software Engineer Intern | SF | intern | [link](https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099/application?embed=true) |
 |  2026-11-23 | Lifeway | Software Engineer Intern - Full Stack - Back-End | Remote in USA | intern | [link](https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false) |
@@ -1247,7 +1224,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-23 | Cadence Design Systems | Software Engineer Intern - Circuit Simulation | Austin, TX | intern | [link](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251) |
 |  2026-11-23 | Illinois Tool Works | Software Engineer Intern | Fairmont, MN | intern | [link](https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356) |
 |  2026-11-23 | Rockwell Automation | Software Engineer Intern | Milwaukee, WI | intern | [link](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2) |
-|  2026-11-21 | Acuity Insurance | Software Engineer Intern | Remote in USA | intern | [link](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) |
+|  2026-12-20 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | intern | [link](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 |  2026-12-19 | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX | intern | [link](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
 |  2026-11-25 | Coinbase | Security Engineer Intern | Hybrid - New York, NY | intern | [link](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
 |  2026-11-25 | Microsoft | Research Intern - Memory Pathfinding | Mountain View, CA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557079448) |
@@ -1312,6 +1289,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-11 | General Dynamics Information Technology | Artificial Intelligence / Software Developer Intern | Sterling, VA | intern | [link](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1) |
 |  2026-12-11 | CarMax | Software Engineering & AI Intern | Richmond, VA | intern | [link](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447) |
 |  2026-12-11 | Eulerity | Web Development Engineer Intern | NYC | intern | [link](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) |
+|  🆕 2026-12-11 | Gauss Management Research & Engineering | Web Application Developer Intern | South Ogden, UT | intern | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4621147) |
 |  2026-12-10 | Southwest Power Pool | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | intern | [link](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) |
 |  2026-12-10 | General Dynamics Mission Systems | Systems Engineer Intern | Dedham, MA | intern | [link](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) |
 |  2026-12-10 | Tactile Medical | Integration Engineer Intern | Minneapolis, MN | intern | [link](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) |
@@ -1330,16 +1308,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | ASML | Proto Operations Engineer Intern | Wilton, CT | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449) |
 |  2026-12-08 | Tesla | Product Support Engineer Intern - Service Engineering | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/292388) |
 |  2026-12-08 | GEICO | TDP Software and AI Intern | Palo Alto, CA | intern | [link](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) |
-|  2026-12-07 | OCLC | Security Engineer Intern | Dublin, OH | intern | [link](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992) |
-|  2026-12-07 | Milliman | AI Product Engineer Intern - CMH Health | Remote in USA | intern | [link](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143) |
 |  2026-12-07 | Parspec | Application Engineer Intern | San Mateo, CA | intern | [link](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true) |
-|  2026-12-07 | University of Phoenix | Application Engineer Intern | Remote in USA | intern | [link](https://uop.avature.net/careers/JobDetail/26100) |
 |  2026-12-07 | Cooper Standard | AI & Digital Tools Intern - Fluids Product Development | Northville, MI | intern | [link](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594) |
 |  2026-12-07 | Bristol Myers Squibb | Data Science Intern - Data Science - Pharmacometric Programming | Cambridge, MA | intern | [link](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) |
-|  2026-12-07 | G2 | AI Engineering Intern | Chicago, IL | intern | [link](https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application?embed=true) |
-|  2026-12-07 | Proofpoint | AI Engineer Intern | Sunnyvale, CA | intern | [link](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099) |
 |  2026-12-07 | Bristol Myers Squibb | Agentic AI & Enterprise Workflow Automation Intern | Remote in USA | intern | [link](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336) |
-|  🆕 2026-12-21 | Applied Research Associates | Computational Science Intern | Alexandria, VA | intern | [link](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
+|  2026-12-21 | Applied Research Associates | Computational Science Intern | Alexandria, VA | intern | [link](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
+|  🆕 2026-12-21 | New Western Acquisitions | Software Development Intern | Irving, TX | intern | [link](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply) |
+|  🆕 2026-12-21 | Element Biosciences | Software Development Intern | San Diego, CA | intern | [link](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) |
+|  🆕 2026-12-21 | AMETEK | Artificial Intelligence Co-op | Rochester, NY | intern | [link](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
 |  2026-12-04 | Toyota Research Institute | Robotics Intern - Research Transfer and Operations | Los Altos, CA | intern | [link](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply) |
 |  2026-12-04 | US Foods | Application Developer Intern | Rosemont, IL | intern | [link](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447) |
 |  2026-12-04 | Tesla | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/292179) |
@@ -1356,13 +1332,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-01 | By Light Professional IT Services | AI Intern | Orlando, FL | intern | [link](https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false) |
 |  2026-12-01 | Formlabs | Business Systems Engineer Intern | Somerville, MA | intern | [link](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |
 |  2026-12-01 | ASML | Operational Efficiency Engineer Intern | San Diego, CA | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669) |
+|  2026-11-24 | Blizzard Entertainment | Tech Art Intern | Irvine, CA | intern | [link](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383) |
 |  2026-11-30 | Anduril | 2027 Business Systems Engineer Intern - AES | Costa Mesa, California, United States | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
 |  2026-11-30 | BCM One | AI Automation Intern | Grand Rapids, MI | intern | [link](https://bcmone.bamboohr.com/careers/628/) |
 |  2026-11-30 | Ralliant | Software Platform Engineer Intern | Beaverton, OR | intern | [link](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) |
 |  2026-11-30 | Arkansas Blue Cross | Federal Employee Program Developer Intern | Little Rock, AR | intern | [link](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890) |
 |  2026-11-30 | University Corporation for Atmospheric Research | EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams | Boulder, CO | intern | [link](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |
 |  2026-11-30 | RaceTrac | Software Developer Intern | Atlanta, GA | intern | [link](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
-|  2026-11-24 | Blizzard Entertainment | Tech Art Intern | Irvine, CA | intern | [link](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383) |
+|  2026-11-29 | Micron Technology | Product Development AI Intern | Boise, ID | intern | [link](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) |
 |  2026-12-18 | Corsair | Software Engineering: Ecommerce Platform Intern | Milpitas, CA | intern | [link](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) |
 |  2026-12-18 | Oil-Dri Corporation of America | Application Delivery Intern | Chicago, IL | intern | [link](https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876) |
 |  2026-12-18 | Lucid Motors | Advanced Manufacturing Technology Intern - Tech Development | Phoenix, AZ | intern | [link](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
@@ -1370,7 +1347,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | E Ink | Epaper Display Co-op | Billerica, MA | intern | [link](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) |
 |  2026-12-18 | Invesco | Early Career Engineering Intern | Atlanta, GA | intern | [link](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1) |
 |  2026-12-18 | Invesco | Early Career Intern - Engineering | Atlanta, GA | intern | [link](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341) |
-|  2026-11-29 | Micron Technology | Product Development AI Intern | Boise, ID | intern | [link](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) |
 |  2026-12-17 | Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | intern | [link](https://synopsys.avature.net/careers/JobDetail/20126) |
 |  2026-12-17 | Planet Labs | Radiometry Software Engineering Intern - Calibration & Validation | SF | intern | [link](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
 |  2026-12-17 | Paccar | Software Development Intern | McKinney, TX | intern | [link](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors) |
@@ -1381,12 +1357,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-24 | SambaNova Systems | Runtime Engineer Intern | Austin, TX | intern | [link](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) |
 |  2026-11-24 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | intern | [link](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) |
 |  2026-11-24 | Draper | Simulation Engineer Intern | Cambridge, MA | intern | [link](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
-|  2026-12-16 | Cencora | IT Software Development Intern | Conshohocken, PA | intern | [link](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
-|  2026-12-16 | Synopsys | R&D Engineering Intern | Sunnyvale, CA | intern | [link](https://synopsys.avature.net/careers/JobDetail/20028) |
-|  2026-12-16 | Equinix | Forward Deployment Engineering Intern | Redwood City, CA | intern | [link](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) |
-|  2026-12-16 | Alexion | Statistical Programming Intern | Boston, MA | intern | [link](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
-|  2026-12-16 | Figure | Middleware Intern | San Jose, CA | intern | [link](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
-|  2026-12-16 | Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | intern | [link](https://synopsys.avature.net/careers/JobDetail/20125) |
 |  2026-11-23 | CornerStone Partners | AI and Automation Intern | Charlottesville, VA | intern | [link](https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027) |
 |  2026-11-23 | Capital Technology Group | Software Developer Intern | Silver Spring, MD | intern | [link](https://boards.greenhouse.io/capitaltg/jobs/5281563007) |
 |  2026-11-23 | Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | intern | [link](https://careers.itw.com/global/en/job/JR11356) |
@@ -1394,6 +1364,12 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-23 | Samsung | Software Development Engineer Intern | Mountain View, CA | intern | [link](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018) |
 |  2026-11-23 | ASRC Federal | Software Development Intern - Data Applications | Aberdeen Proving Ground, MD | intern | [link](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986) |
 |  2026-11-23 | HP Inc. | Personal Systems Engineer Intern | Spring, TX | intern | [link](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1) |
+|  2026-12-16 | Cencora | IT Software Development Intern | Conshohocken, PA | intern | [link](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
+|  2026-12-16 | Synopsys | R&D Engineering Intern | Sunnyvale, CA | intern | [link](https://synopsys.avature.net/careers/JobDetail/20028) |
+|  2026-12-16 | Equinix | Forward Deployment Engineering Intern | Redwood City, CA | intern | [link](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) |
+|  2026-12-16 | Alexion | Statistical Programming Intern | Boston, MA | intern | [link](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
+|  2026-12-16 | Figure | Middleware Intern | San Jose, CA | intern | [link](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
+|  2026-12-16 | Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | intern | [link](https://synopsys.avature.net/careers/JobDetail/20125) |
 |  2026-12-15 | Ribbon | Software Engineering Co-op - Cloud SaaS Applications | Westford, MA | intern | [link](https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090) |
 |  2026-12-15 | ORAU | Applied Super Intelligence Intern - SI | Oak Ridge, TN | intern | [link](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) |
 |  2026-12-15 | Trinzic | Planetary Sampling Automation Development Intern | Mountain View, CA | intern | [link](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1) |
@@ -1421,7 +1397,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | intern | [link](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |
 |  2026-12-09 | Roche | RDS Sequencing Network Intern - Sequencing Software Chapter | Santa Clara, CA | intern | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) |
 |  2026-12-09 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA | intern | [link](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
-|  2026-12-08 | Synopsys | Technical Engineering Intern | Austin, TX | intern | [link](https://synopsys.avature.net/careers/JobDetail/19910) |
 |  2026-12-08 | Smartsheet | Software Engineering Intern - Vsactual | Bellevue, WA | intern | [link](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
 |  2026-12-08 | Medpace | Software Development Co-op | Cincinnati, OH | intern | [link](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us) |
 |  2026-12-08 | Geoprobe Systems | Software Development Intern | Salina, KS | intern | [link](https://apply.workable.com/geoprobe/j/C17B5D6E69/apply) |
@@ -1434,13 +1409,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | T-Mobile | Software Engineering Intern | Atlanta, GA | intern | [link](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978) |
 |  2026-12-08 | Uhaul | Software Development Intern | Phoenix, AZ | intern | [link](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023) |
 |  2026-12-07 | State of North Carolina | Application Development Intern | North Carolina | intern | [link](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759) |
-|  2026-12-07 | Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | intern | [link](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
 |  2026-12-07 | GM Financial | Robotic Process Automation Intern | Irving, TX | intern | [link](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
-|  2026-12-07 | RAVE Aerospace | Software Engineering Intern | Brea, CA | intern | [link](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply) |
-|  2026-12-07 | Ally Financial | Technology Intern - Software Engineering | Detroit, MI | intern | [link](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501) |
 |  2026-12-07 | Samsung Research America | 2027 Spring/Summer Intern - Memory and Personalization | Mountain View, CA | intern | [link](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) |
 |  2026-12-07 | HeartFlow | Software Development Intern - Reporting and Visualization | SF | intern | [link](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004) |
-|  2026-12-07 | Smartsheet | Software Engineering Intern - Table Team | Bellevue, WA | intern | [link](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526) |
 |  2026-12-04 | Bloomberg Industry Group | Engineering Intern - News Automation | Arlington County, Arlington, VA | intern | [link](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017) |
 |  2026-12-04 | Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | intern | [link](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |
 |  2026-12-04 | Auburn University | Student Web Assistant Intern | Auburn, AL | intern | [link](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us) |
@@ -1449,6 +1420,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | iCapital Network | Pre-Investments Technology Intern | NYC | intern | [link](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) |
 |  2026-12-02 | First PREMIER Bank | Software Development Intern | Sioux Falls, SD | intern | [link](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) |
 |  2026-12-02 | M&T Bank | Technology Intern | Buffalo, NY | intern | [link](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
+|  🆕 2026-12-02 | Synopsys | Computational Mechanics & Meshing Intern | Sunnyvale, CA | intern | [link](https://synopsys.avature.net/careers/JobDetail/19909) |
 |  2026-12-02 | Texas Capital Bank | Technology Intern | Richardson, TX | intern | [link](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) |
 |  2026-12-02 | Ameren | Application Development Co-op | St. Louis, MO | intern | [link](https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1) |
 |  2026-12-01 | ASML | Virtual Training Simulation Engineering Intern - Virtual Training Development | San Diego, CA | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208) |
@@ -1469,7 +1441,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-23 | Samsung | 5G vRAN Automation Intern | Plano, TX | intern | [link](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025) |
 |  2026-11-23 | ASRC Federal | Super Intelligence Engineering Intern | Aberdeen Proving Ground, MD | intern | [link](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988) |
 |  2026-11-23 | HP Inc. | Personal Systems Engineering Intern | Spring, TX | intern | [link](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404) |
-|  2026-11-21 | Lucid Motors | ADAS Platform Tools Intern | Newark, CA | intern | [link](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
 | ⭐ 2026-12-15 | Roblox | [2027] Engine Software Engineer, Early Career | San Mateo, CA, United States | new-grad | [link](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
 | ⭐ 2026-12-16 | Microsoft | Software Engineer Security | Redmond, WA | new-grad | [link](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
 | ⭐ 2026-12-15 | Roblox | [2027] Frontend Software Engineer, Early Career | San Mateo, CA, United States | new-grad | [link](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
@@ -1477,10 +1448,15 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-10 | Microsoft | Software Engineer - Engineering Operations | United States | new-grad | [link](https://apply.careers.microsoft.com/careers/job/1970393557113270) |
 | ⭐ 2026-12-09 | ByteDance | Software Engineer Graduate - GPU Resource Efficiency | San Jose, CA | new-grad | [link](https://jobs.bytedance.com/en/position/7717152533458979125/detail) |
 | ⭐ 2026-12-09 | Amazon | Forward Deployed Engineer – Software Engineer Early Career | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) |
-| ⭐ 2026-12-07 | Apple | Home Energy Software Engineer | Cupertino, CA | new-grad | [link](https://jobs.apple.com/en-us/details/200693245) |
 | ⭐ 2026-12-04 | Microsoft | Software Engineer | Annapolis Junction, MD | new-grad | [link](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | ◐ 2026-12-02 | ByteDance | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA | new-grad | [link](https://jobs.bytedance.com/en/position/7714132455716948277/detail) |
-| ◐ 🆕 2026-12-21 | RTX | Software Engineer New Grad | Annapolis, MD | new-grad | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
+| ◐ 2026-12-21 | RTX | Software Engineer New Grad | Annapolis, MD | new-grad | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
+| ◐ 🆕 2026-12-21 | tastytrade | Junior Software Engineer | Chicago, IL | new-grad | [link](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
+| ◐ 🆕 2026-12-21 | Tastylive | Junior Software Engineer | Chicago, IL | new-grad | [link](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) |
+| ◐ 🆕 2026-12-21 | CenturyLink | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA | new-grad | [link](https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors) |
+| ◐ 🆕 2026-12-21 | CenturyLink | Software Engineer 2 | San Jose, CA | new-grad | [link](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) |
+| ◐ 🆕 2026-12-21 | Meow | Software Engineer | NYC | new-grad | [link](https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true) |
+| ◐ 🆕 2026-12-21 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA | new-grad | [link](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | ◐ 2026-11-30 | Perplexity AI | Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives | Washington, DC | new-grad | [link](https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application?embed=true) |
 | ◐ 2026-12-20 | Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN | new-grad | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594) |
 | ◐ 2026-11-24 | Amazon | Front-End Engineer | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
@@ -1506,8 +1482,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-17 | Amentum | Software Engineer 1 | Hanover, MD | new-grad | [link](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1) |
 | ◐ 2026-12-17 | Empower | Associate Software Engineer | Remote in USA | new-grad | [link](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1) |
 | ◐ 2026-12-17 | USAA | Full-Stack Software Engineer | Plano, TX | new-grad | [link](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830) |
-| ◐ 2026-12-18 | Amazon | Software Development Engineer | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10508336/software-development-engineer) |
-| ◐ 2026-12-18 | Amazon | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
 | ◐ 2026-12-16 | Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations | new-grad | [link](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
 | ◐ 2026-12-16 | Trimble | AI Agentic Software Engineer | Westminster, CO | new-grad | [link](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806) |
 | ◐ 2026-12-16 | Red Arch Solutions | Junior Cloud Software Engineer | Laurel, MD | new-grad | [link](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
@@ -1517,6 +1491,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-16 | Multiply Labs | Software Engineer - Planning | SF | new-grad | [link](https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198/apply) |
 | ◐ 2026-12-16 | SAIC | Software Engineer | Chantilly, VA | new-grad | [link](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073) |
 | ◐ 2026-12-16 | Horizon Intelligence Labs | AI Software Engineer | Cambridge, MA | new-grad | [link](https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7/application?embed=true) |
+| ◐ 2026-12-18 | Amazon | Software Development Engineer | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10508336/software-development-engineer) |
+| ◐ 2026-12-18 | Amazon | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
 | ◐ 2026-12-15 | Capgemini | Junior AI-Native Software Engineer | NYC | new-grad | [link](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) |
 | ◐ 2026-12-15 | Celestica | Software Engineer Graduate Development Program - Software | Austin, TX | new-grad | [link](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) |
 | ◐ 2026-12-15 | Super Micro Computer | Software Engineer - Switch Design | San Jose, CA | new-grad | [link](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors) |
@@ -1562,7 +1538,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-09 | Intelliguard | Full-Stack Software Engineer | Columbus, OH | new-grad | [link](https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c) |
 | ◐ 2026-12-09 | Intelliguard | Front-End Developer | Columbus, OH | new-grad | [link](https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb) |
 | ◐ 2026-12-09 | Ncino | Associate Software Engineer - AWS Platform | North Carolina | new-grad | [link](https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009) |
-| ◐ 2026-12-09 | Amentum | Entry Level Software Engineer | Fredericksburg, VA | new-grad | [link](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513) |
 | ◐ 2026-12-09 | Western Alliance | Software Engineer 1 | Columbus, OH | new-grad | [link](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252) |
 | ◐ 2026-12-11 | Amazon | Systems Development Engineer, Early Career – 2027 (US) | Seattle, WA | new-grad | [link](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) |
 | ◐ 2026-12-11 | ByteDance | Research Scientist Graduate - AI-Native Database Systems | San Jose, CA | new-grad | [link](https://jobs.bytedance.com/en/position/7709968441256888629/detail) |
@@ -1578,15 +1553,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-08 | MetroStar | Associate Software Engineer | Reston, VA | new-grad | [link](https://metrostar.com/job-post/?gh_jid=8228702003) |
 | ◐ 2026-12-08 | RTX | Software Engineer 1 - Mission Systems | Fullerton, CA | new-grad | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685) |
 | ◐ 2026-12-08 | Peraton | Software Engineer | Herndon, VA | new-grad | [link](https://peraton.jibeapply.com/jobs/182597?icims=1&lang=en-us) |
-| ◐ 2026-12-07 | Everfox | Software Engineer 1 | Richardson, TX | new-grad | [link](https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763) |
 | ◐ 2026-12-07 | Built Technologies | Software Engineer 1 - Internal Tooling | Nashville, TN | new-grad | [link](https://job-boards.greenhouse.io/getbuilt/jobs/4761399005) |
-| ◐ 2026-12-07 | Northmarq | Junior Full Stack Engineer | Bloomington, MN | new-grad | [link](https://job-boards.greenhouse.io/northmarq/jobs/5504138008) |
-| ◐ 2026-12-07 | Machina Cognita Technologies | Junior Software Engineer | Carlsbad, CA | new-grad | [link](https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true) |
-| ◐ 2026-12-07 | Machina Cognita Technologies | Junior Software Engineer | Northern Virginia, VA | new-grad | [link](https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true) |
-| ◐ 2026-12-07 | Machina Cognita Technologies | Junior Software Engineer | Lafayette, IN | new-grad | [link](https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true) |
 | ◐ 2026-12-07 | SpaceX | Full Stack Software Engineer - Components - Software Tools | Hawthorne, CA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8974631002) |
 | ◐ 2026-12-07 | Nebo | Entry-Level Full Stack Engineering | Atlanta, GA | new-grad | [link](https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship) |
-| ◐ 2026-12-07 | Pure Storage | Software Engineer - Hyperscale CI and Testfleet Support | Santa Clara, CA | new-grad | [link](https://job-boards.greenhouse.io/purestorage/jobs/8442717) |
 | ◐ 2026-12-07 | Baba | Software Engineer | NYC | new-grad | [link](https://jobs.ashbyhq.com/baba/a9fb1a9c-88c6-4c39-903f-37dc19696018/application?embed=true) |
 | ◐ 2026-12-07 | DHI Group | Associate Software Engineer | Des Moines, IA | new-grad | [link](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
 | ◐ 2026-12-09 | Amazon | Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027 | Arlington, VA | new-grad | [link](https://www.amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) |
@@ -1605,6 +1574,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | Keysight Technologies | R&D Software Engineer | Calabasas, CA | new-grad | [link](https://jobs.keysight.com/jobs/60963?icims=1&lang=en-us) |
 |  2026-12-03 | Relativity Space | Software Engineer 1 | Long Beach, CA | new-grad | [link](https://boards.greenhouse.io/relativity/jobs/8969954002) |
 |  2026-12-03 | Oracle | Software Engineer New Grad Intern - Undergrad - Full-Time | Nashville, TN | new-grad | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) |
+|  🆕 2026-12-02 | JSL Technologies | Entry Level Software Engineer | Port Hueneme, CA | new-grad | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662) |
 |  2026-12-01 | Verkada | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA United States | new-grad | [link](https://job-boards.greenhouse.io/verkada/jobs/5298961007) |
 |  2026-12-01 | Investure | Software Engineer - Generalist | Charlottesville, VA | new-grad | [link](https://investure.bamboohr.com/careers/85/) |
 |  2026-12-01 | VAST Data | Top Graduate Software Engineer - V-Force | NYC | new-grad | [link](https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer---v-force---new-york/B7.765) |
@@ -1620,10 +1590,13 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | NVIDIA | AI and Quant Devtech Engineer New Grad | California | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) |
 |  2026-12-03 | NVIDIA | Developer Technology Engineer - Compute Compression and Data Processing | Canada | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999) |
 |  2026-11-27 | Synectic Solutions | Software Engineer 1 | Norco, CA | new-grad | [link](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I) |
-|  🆕 2026-12-21 | Weekday AI | Associate Forward Deployed Engineer | Remote in USA | new-grad | [link](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
-|  🆕 2026-12-21 | Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX | new-grad | [link](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |
-|  🆕 2026-12-21 | Texas A&M University System | Software Applications Developer 1 | College Station, TX | new-grad | [link](https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1) |
-|  🆕 2026-12-21 | ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
+|  2026-12-21 | Weekday AI | Associate Forward Deployed Engineer | Remote in USA | new-grad | [link](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
+|  2026-12-21 | Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX | new-grad | [link](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |
+|  2026-12-21 | Texas A&M University System | Software Applications Developer 1 | College Station, TX | new-grad | [link](https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1) |
+|  2026-12-21 | ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
+|  🆕 2026-12-21 | Leidos | Junior Growth Production Engineer | Reston, VA | new-grad | [link](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675) |
+|  🆕 2026-12-21 | Fit Franchise Brands | AI & Systems Integration Coordinator | Manalapan Township, NJ | new-grad | [link](https://themaxchallenge.applytojob.com/apply/xtvdgEHFAG/AI-Systems-Integration-Coordinator) |
+|  🆕 2026-12-21 | UMRF Ventures Website | Associate AI Solutions Developer | Memphis, TN | new-grad | [link](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) |
 |  2026-12-01 | Amazon | Quality Assurance Engineer, Summer US 2027 | Seattle, WA | new-grad | [link](https://www.amazon.jobs/en/jobs/10618475/quality-assurance-engineer-summer-us-2027) |
 |  2026-11-26 | Scout AI | Software Engineer New Grad - Core Systems | Sunnyvale, CA | new-grad | [link](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true) |
 |  2026-11-25 | Veeva Systems | Associate Software Engineer New Grad | Raleigh, NC | new-grad | [link](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f/apply) |
@@ -1633,11 +1606,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-24 | Serko | Software Engineer 1 | Seattle, WA | new-grad | [link](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
 |  2026-11-24 | Peraton | Software Engineer - Ignite Innovator Pgm | Blacksburg, VA | new-grad | [link](https://peraton.jibeapply.com/jobs/177377?icims=1&lang=en-us) |
 |  2026-11-24 | Rubrik | Software Engineer - Data Protection | Palo Alto, CA | new-grad | [link](https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058) |
-|  2026-12-20 | Parambil | Forward Deployed Engineer | NYC | new-grad | [link](https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application?embed=true) |
 |  2026-11-23 | Wyetech | Software Engineer Level 0 - Full Stack Development | Annapolis Junction, MD | new-grad | [link](https://wyetech.applytojob.com/apply/xzmg4UGLyj/SWE-0-Software-Engineer) |
 |  2026-11-23 | Wyetech | Software Engineer Level 1 | Hanover, MD | new-grad | [link](https://wyetech.applytojob.com/apply/Erj5wQF10w/Software-Engineer-Level-1) |
-|  2026-11-21 | Acuity Insurance | Software Engineer 1 | Wisconsin | new-grad | [link](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=2621ceb4-172b-4f80-b042-b76aab90a2df) |
-|  2026-11-21 | Secureframe | Software Engineer New Grad | NYC | new-grad | [link](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb/application?embed=true) |
+|  2026-12-20 | Parambil | Forward Deployed Engineer | NYC | new-grad | [link](https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd/application?embed=true) |
 |  2026-12-16 | Amazon | Applied Scientist | Boston, MA | new-grad | [link](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) |
 |  2026-12-05 | Amentum | C/C++ GUI Developer | Houston, TX | new-grad | [link](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) |
 |  2026-12-18 | Harwood International | AI & Business Solutions Analyst | Dallas, TX | new-grad | [link](https://recruiting2.ultipro.com/HAR1031HARW/JobBoard/c9aeaa76-492e-433b-9455-1daa0f53557f/OpportunityDetail?opportunityId=b6bfe62d-463f-480d-b5e4-4709c0ed435e) |
@@ -1694,8 +1665,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | Northrop Grumman | Associate Software Systems Engineer / Software Systems Engineer | Huntsville, AL | new-grad | [link](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Systems-Engineer---Software-Systems-Engineer---Huntsville-AL_R10263338) |
 |  2026-12-08 | CTG | Junior Software Developer | Dallas, TX | new-grad | [link](https://careers.ctg.com/jobs/20643?icims=1&lang=en-us) |
 |  2026-12-07 | Third Wave Systems | Software Development Engineer | Eden Prairie, MN | new-grad | [link](https://apply.workable.com/third-wave-systems/j/CA3B53B825/apply) |
-|  2026-12-07 | State of Montana | Software Developer | Helena, MT | new-grad | [link](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142998) |
-|  2026-12-07 | University of Wisconsin System | AI Automation Specialist | Menomonie, WI | new-grad | [link](https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Menomonie-WI/AI-Automation-Specialist_JR10017257) |
 |  2026-12-06 | Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA | new-grad | [link](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1) |
 |  2026-12-04 | University of Chicago | Staff Engineer | Chicago, IL | new-grad | [link](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Staff-Engineer_JR35851) |
 |  2026-12-03 | Select Medical | Application Engineer 1 | Mechanicsburg, PA | new-grad | [link](https://jobs-selectmedicalcorp.icims.com/jobs/393484/job?mobile=true&needsRedirect=false) |
@@ -1709,10 +1678,10 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-25 | Oracle | Systems Engineer 1 | Kansas City, MO | new-grad | [link](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350415) |
 |  2026-11-25 | M&T Bank | Technology Development Program - Software Engineering - AI & Engineering Platforms | Buffalo, NY | new-grad | [link](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--AI---Engineering-Platforms-_R92449) |
 |  2026-11-24 | Dakota Kitchen & Bath | Visual Basic Developer & Systems Support Specialist | Sioux Falls, SD | new-grad | [link](https://dakotakitchen.bamboohr.com/careers/215/) |
-|  2026-12-16 | Leidos | Entry-Level Computer Scientist | Huntsville, AL | new-grad | [link](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Computer-Scientist_R-00198985) |
 |  2026-11-23 | GHD | Graduate Developer | Farmington Hills, MI | new-grad | [link](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29509) |
 |  2026-11-23 | WebAI | Junior Software Developer | Austin, TX | new-grad | [link](https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true) |
 |  2026-11-23 | Fiserv | Product Support Engineer | King of Prussia, PA | new-grad | [link](https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Software-Development-Engineering---Professional-II_R-10407127) |
+|  2026-12-16 | Leidos | Entry-Level Computer Scientist | Huntsville, AL | new-grad | [link](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Computer-Scientist_R-00198985) |
 |  2026-11-22 | Calyx Containers | Junior Software Developer - Print & Packaging | West Valley City, UT | new-grad | [link](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging) |
 |  2026-11-22 | Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX | new-grad | [link](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679) |
 |  2026-12-15 | Caterpillar | IT Generalist Apprentice | Nashville, TN | new-grad | [link](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) |
@@ -1722,8 +1691,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-11 | Manulife Financial | Graduate Recruitment Opportunities - Technology | Boston, MA | new-grad | [link](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Graduate-Recruitment-Opportunities--GRO----Technology_JR26120251) |
 |  2026-12-10 | CIS Secure | Modeling and Simulation Analyst | Aberdeen Proving Ground, MD | new-grad | [link](https://careers-cis.icims.com/jobs/2617/job?mobile=true&needsRedirect=false) |
 |  2026-12-09 | Huntington Bancshares | Project Delivery Analyst | Columbus, OH | new-grad | [link](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077517) |
+|  2026-12-08 | Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | new-grad | [link](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077472) |
 |  2026-12-08 | Air Distribution Technologies | Manufacturing Support Specialist | Tarboro, NC | new-grad | [link](https://airdistribution.rec.pro.ukg.net/AIR1501ADTI/JobBoard/e0c92f4e-2f94-474d-95c7-2d0f178ae3e6/OpportunityDetail?opportunityId=08d5209f-2a68-4c1e-b7e9-8ffb32de0ebe) |
-|  2026-12-07 | Huntington Bancshares | Technology Delivery Analyst | Columbus, OH | new-grad | [link](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077438) |
 |  2026-12-04 | Touro University | Graduate Assistant - Website Maintenance | NYC | new-grad | [link](https://tcuscareers-touro.icims.com/jobs/14188/job?mobile=true&needsRedirect=false) |
 |  2026-12-04 | Chickasaw Nation Industries | Technical Specialist | Egg Harbor Township, NJ | new-grad | [link](https://cni.wd503.myworkdayjobs.com/CNI/job/Egg-Harbor-Twp-NJ/Technical-Specialist_R9834) |
 |  2026-12-03 | KSB | Digital Transformation Strategist | Grovetown, GA | new-grad | [link](https://ksb.wd3.myworkdayjobs.com/KSB_ExternalCareerSite/job/Grovetown-GA/Digital-Transformation-Startegist_JR_31401) |
@@ -1735,25 +1704,23 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-24 | Peraton | Software Engineering - Ignite Innovator Pgm | Blacksburg, VA | new-grad | [link](https://careers-peraton.icims.com/jobs/177377/job?mobile=true&needsRedirect=false) |
 |  2026-11-24 | SAIC | Computer Programmer Level 1 | Oklahoma City, OK | new-grad | [link](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619464) |
 |  2026-11-23 | Wyetech | Computer Network Operations Analyst/Programmer 1 | Hanover, MD | new-grad | [link](https://wyetech.applytojob.com/apply/I6yESx7fUy/CNO-AnalystProgrammer-1) |
-| ⭐ 🆕 2026-12-21 | Google | Software Engineer, Control Plane | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/120093372961432262) |
-| ⭐ 🆕 2026-12-21 | Google | Software Engineer, Generative Media AI, Apparel ML | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/103983466030211782) |
 | ⭐ 2026-12-19 | Apple | macOS/iOS Software Engineer, Sensing Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699654) |
 | ⭐ 2026-12-19 | Apple | Embedded Software Engineer - Firmware | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701872) |
 | ⭐ 2026-12-19 | Apple | iOS & macOS Software Engineer, Screen Time | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701763) |
 | ⭐ 2026-12-19 | Apple | Software Engineer, Distributed Build Systems - PA&T | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701906) |
+| ⭐ 2026-12-18 | Twitch | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8993679002) |
+| ⭐ 2026-12-18 | Twilio | Software Engineer (L2) Supernetwork | Remote - Estonia | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8494651) |
 | ⭐ 2026-12-18 | Roblox | Software Engineer, Account Authentication | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
 | ⭐ 2026-12-18 | Roblox | Software Engineer, Continuous Integration | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) |
 | ⭐ 2026-12-18 | Roblox | Software Engineer, Creator Content | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8475761?gh_jid=8475761) |
-| ⭐ 2026-12-18 | Twitch | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8993679002) |
-| ⭐ 2026-12-18 | Twilio | Software Engineer (L2) Supernetwork | Remote - Estonia | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8494651) |
 | ⭐ 2026-12-18 | Cloudflare | Software Engineer, Application Security | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452) |
 | ⭐ 2026-12-18 | ElevenLabs | Full-Stack Engineer (Backend Leaning) - Platform Engineering | Remote | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0) |
 | ⭐ 2026-12-18 | ElevenLabs | Full-Stack Engineer (Backend Leaning) - Payments Engineering | Remote | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90) |
 | ⭐ 2026-12-18 | Apple | Systems Software Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700499) |
-| ⭐ 2026-12-17 | Roblox | Security Software Engineer Technical Lead - Threat Vulnerability Management  | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8440816?gh_jid=8440816) |
 | ⭐ 2026-12-17 | Twitch | Software Engineer I, Creator Monetization | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8986120002) |
-| ⭐ 2026-12-17 | OpenAI | Software Engineer, Distributed Systems Reliability | Seattle | full-time | [link](https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23) |
+| ⭐ 2026-12-17 | Roblox | Security Software Engineer Technical Lead - Threat Vulnerability Management  | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8440816?gh_jid=8440816) |
 | ⭐ 2026-12-17 | Palantir | Software Engineer - Connectivity Platform and Product | New York, NY | full-time | [link](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) |
+| ⭐ 2026-12-17 | OpenAI | Software Engineer, Distributed Systems Reliability | Seattle | full-time | [link](https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23) |
 | ⭐ 2026-12-17 | Apple | Camera Embedded Software Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701285) |
 | ⭐ 2026-12-17 | Apple | Software Engineer, System Services & Daemons, Core OS | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701142) |
 | ⭐ 2026-12-17 | Apple | Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700325) |
@@ -1765,32 +1732,31 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-16 | Apple | Software Development Engineer in Test, Full Stack, Creativity Apps | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700503) |
 | ⭐ 2026-12-16 | Apple | AR/VR Software Engineer - Spatial System UI, Vision Products Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200696147) |
 | ⭐ 2026-12-16 | Apple | Software Engineer, Automations and Shortcuts, Proactive | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200675289) |
-| ⭐ 2026-12-15 | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | New York City | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8383896) |
-| ⭐ 2026-12-15 | Dropbox | Backend Product Software Engineer, Product Trust | Remote - US: Select locations | full-time | [link](https://jobs.dropbox.com/listing/8415561?gh_jid=8415561) |
-| ⭐ 2026-12-15 | Coinbase | Software Engineer (Prime Spot) | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) |
-| ⭐ 2026-12-15 | OpenAI | Software Engineer, Youth Well-Being | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
-| ⭐ 2026-12-15 | OpenAI | Software Engineer, API SDK | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) |
-| ⭐ 2026-12-15 | Apple | Software Engineer, cloudOS Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699891) |
-| ◐ 2026-12-14 | Robinhood | Software Engineer | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132) |
-| ◐ 2026-12-14 | Robinhood | Software Engineer | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126) |
+| ◐ 2026-12-15 | Dropbox | Backend Product Software Engineer, Product Trust | Remote - US: Select locations | full-time | [link](https://jobs.dropbox.com/listing/8415561?gh_jid=8415561) |
+| ◐ 2026-12-15 | Coinbase | Software Engineer (Prime Spot) | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) |
+| ◐ 2026-12-15 | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | New York City | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8383896) |
+| ◐ 2026-12-15 | OpenAI | Software Engineer, Youth Well-Being | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
+| ◐ 2026-12-15 | OpenAI | Software Engineer, API SDK | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) |
+| ◐ 2026-12-15 | Snapchat | Embedded Software Engineer, Wireless Cellular, Level 5 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Wireless-Cellular--Level-5_R0047765-1) |
+| ◐ 2026-12-15 | Apple | Software Engineer, cloudOS Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699891) |
+| ◐ 2026-12-14 | Robinhood | Software Engineer | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136) |
+| ◐ 2026-12-14 | Robinhood | Software Engineer | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099) |
 | ◐ 2026-12-14 | Robinhood | Software Engineer II, Backend | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890) |
 | ◐ 2026-12-14 | Ramp | Software Engineer, Backend, Billing | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1) |
+| ◐ 2026-12-14 | Palantir | Full Stack Software Engineer - Sovereign AI Platform | New York, NY | full-time | [link](https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c) |
 | ◐ 2026-12-14 | OpenAI | Software Engineer, Delivery / CD | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2) |
 | ◐ 2026-12-14 | OpenAI | Founding Engineer, Verticals | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/9e1a3c73-62bc-41b6-a485-7779dc8cc176) |
 | ◐ 2026-12-14 | OpenAI | Software Engineer, Model Serving Platform (Performance) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09) |
-| ◐ 2026-12-14 | Palantir | Full Stack Software Engineer - Sovereign AI Platform | New York, NY | full-time | [link](https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c) |
-| ◐ 2026-12-14 | Snapchat | Embedded Software Engineer, Wireless Cellular, Level 5 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Wireless-Cellular--Level-5_R0047765-1) |
-| ◐ 🆕 2026-12-14 | Warner Bros Games | Advanced Software Engineer | UT Salt Lake City 175 East 400 South | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/UT-Salt-Lake-City-175-East-400-South/Advanced-Software-Engineer_R000110245) |
 | ◐ 2026-12-14 | Apple | AR/VR Software Engineer - Capture, Vision Products Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699408) |
 | ◐ 2026-12-14 | Apple | File Systems Software Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699591) |
 | ◐ 2026-12-14 | Apple | Finance Software Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699584) |
+| ◐ 2026-11-22 | Snapchat | Software Engineer, C++, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--C----Level-4_R0046977-1) |
+| ◐ 2026-11-22 | Snapchat | Software Engineer, C++, Level 5 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--C----Level-5_R0047035-1) |
 | ◐ 2026-12-12 | Twilio | Software Engineer (L2) | Remote - US | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8476924) |
-| ◐ 2026-11-21 | Snapchat | Software Engineer, C++, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--C----Level-4_R0046977-1) |
-| ◐ 2026-11-21 | Snapchat | Software Engineer, C++, Level 5 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--C----Level-5_R0047035-1) |
 | ◐ 2026-12-17 | Anduril | Mission Software Engineer, C++ | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326074007?gh_jid=5326074007) |
+| ◐ 2026-12-11 | Affirm | Analytics Lead, Full Stack (Merchant Pricing) | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8223054003) |
 | ◐ 2026-12-11 | Roblox | Software Engineer, Identity and Access Management | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) |
 | ◐ 2026-12-11 | MongoDB | Software Engineer, Cluster Scalability | British Columbia; Ontario; United States | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8416855) |
-| ◐ 2026-12-11 | Affirm | Analytics Lead, Full Stack (Merchant Pricing) | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8223054003) |
 | ◐ 2026-12-11 | OpenAI | Software Engineer, Workplace Systems | Mountain View | full-time | [link](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) |
 | ◐ 2026-12-11 | Apple | Software Engineer - Storage Substrate | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200691280) |
 | ◐ 2026-12-11 | Apple | Software Engineer, Streaming Media Ecosystem Tech | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699352) |
@@ -1801,31 +1767,28 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-10 | Apple | Software Engineer, Enterprise Technology Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200647370) |
 | ◐ 2026-12-10 | Apple | Software Engineer (Platform Software Engineer),  G&A Solutions Engineering (GSE) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200693547) |
 | ◐ 2026-12-18 | GitLab | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) |
-| ◐ 2026-12-09 | MongoDB | Software Engineer 3, Billing Platform | New York City | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8435729) |
 | ◐ 2026-12-09 | Robinhood | Software Engineer | Bellevue, WA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412) |
 | ◐ 2026-12-09 | Robinhood | Software Engineer  | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139) |
 | ◐ 2026-12-09 | Robinhood | Software Engineer  | Bellevue, WA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242) |
 | ◐ 2026-12-09 | Robinhood | Software Engineer, Credit Cards & Banking Platform | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src=&gh_jid=8469448) |
+| ◐ 2026-12-09 | MongoDB | Software Engineer 3, Billing Platform | New York City | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8435729) |
 | ◐ 2026-12-09 | Snowflake | Senio Software Engineer | US-CA-Menlo Park | full-time | [link](https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14) |
+| ◐ 2026-12-08 | Snapchat | Software Engineer, Audio, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Audio--Level-4_R0047695-1) |
 | ◐ 2026-12-08 | Apple | Cellular RF Systems Architect - Transceiver and Front-End Architecture | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698555) |
-| ◐ 2026-12-08 | Apple | Software Engineer, OS and System Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200683813) |
-| ◐ 2026-12-08 | Apple | Software Engineer (Framework Solutions), AI & Data Platforms (AiDP) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200680196) |
-| ◐ 2026-12-08 | Apple | Software Engineer - Core OS Telemetry, CoreOS  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200664148) |
 | ◐ 2026-12-07 | Plaid | Software Engineer - Security Engineering | Seattle Office | full-time | [link](https://jobs.ashbyhq.com/plaid/f214bf6c-2008-4eab-8943-03f5d03088c2) |
 | ◐ 2026-12-07 | Notion | Software Engineer, Infrastructure Security | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d) |
 | ◐ 2026-12-07 | Snowflake | Software Engineer - Cortex Tools | US-CA-Menlo Park | full-time | [link](https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83) |
-| ◐ 2026-12-07 | Snapchat | Software Engineer, Audio, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Audio--Level-4_R0047695-1) |
 | ◐ 2026-12-05 | DoorDash | Software Engineer, Compute | San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) |
+| ◐ 2026-12-05 | Snapchat | Embedded Software Engineer, Camera, Level 3 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) |
+| ◐ 2026-12-04 | Twitch | Software Engineer I, Ads | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
+| ◐ 2026-12-04 | Chime | Software Engineer, Deposits & Insights | San Francisco, CA, USA | full-time | [link](https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002) |
+| ◐ 2026-12-04 | Affirm | Software Engineer I, Backend | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| ◐ 2026-12-04 | Coinbase | Software Engineer | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733) |
 | ◐ 2026-12-04 | Stripe | Frontend Engineer, Payments & Risk | N/A | full-time | [link](https://stripe.com/jobs/search?gh_jid=8289422) |
 | ◐ 2026-12-04 | Anthropic | Security Software Engineer, Claude Code | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
-| ◐ 2026-12-04 | Twitch | Software Engineer I, Ads | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8971865002) |
-| ◐ 2026-12-04 | Coinbase | Software Engineer | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733) |
-| ◐ 2026-12-04 | Affirm | Software Engineer I, Backend | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| ◐ 2026-12-04 | Chime | Software Engineer, Deposits & Insights | San Francisco, CA, USA | full-time | [link](https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002) |
 | ◐ 2026-12-04 | Supabase | Software Engineer, Observability - Logging (Japan, Singapore) | Remote, APAC | full-time | [link](https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723) |
 | ◐ 2026-12-04 | OpenAI | Software Engineer, Safety Data Flywheel | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa) |
 | ◐ 2026-12-04 | OpenAI | Full-Stack Software Engineer, Child Safety Tools & Systems | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d7dfc19d-e508-4522-91fa-e31c3b612a47) |
-| ◐ 2026-12-04 | Snapchat | Embedded Software Engineer, Camera, Level 3 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) |
 | ◐ 2026-12-04 | Google | Software Engineer, Monetization Engineering, DeepMind | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/140817599481946822) |
 | ◐ 2026-12-03 | Plaid | Tech Lead Software Engineer, Unified Link | San Francisco HQ | full-time | [link](https://jobs.ashbyhq.com/plaid/c8c9f90e-1a7d-4efc-930d-c0f716523bad) |
 | ◐ 2026-12-03 | Notion | Software Engineer, Trust & Safety | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0) |
@@ -1833,30 +1796,32 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-02 | Reddit | Full-Stack Software Engineer, Signals | Remote - United States | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
 | ◐ 2026-12-02 | OpenAI | Frontend Software Engineer, Dots | New York City | full-time | [link](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
 | ◐ 2026-12-02 | OpenAI | Software Engineer, Workload Validation | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703) |
-| ◐ 2026-12-10 | SpaceX | Software Engineer, C++ - Top Secret Clearance  | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002) |
+| ◐ 🆕 2026-12-21 | Peloton | Security Software Engineer, Application Security | New York, New York | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399979) |
+| ◐ 🆕 2026-12-21 | Waymo | Software Engineer, Motion Control | Mountain View, CA, USA | full-time | [link](https://careers.withwaymo.com/jobs?gh_jid=8504748) |
+| ◐ 🆕 2026-12-21 | Anduril | Software Engineer  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333446007?gh_jid=5333446007) |
 | ◐ 2026-12-01 | Robinhood | Software Engineer, Developer Infrastructure  | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091) |
 | ◐ 2026-12-01 | Affirm | Software Engineer II, Fullstack (Zero to One Labs) | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8207833003) |
 | ◐ 2026-12-01 | Supabase | Software Engineer - Pipelines | Remote, Global | full-time | [link](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
+| ◐ 2026-12-10 | SpaceX | Software Engineer, C++ - Top Secret Clearance  | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002) |
 | ◐ 2026-11-30 | Vercel | Security Software Engineer, Detection & Response | Remote - United States | full-time | [link](https://job-boards.greenhouse.io/vercel/jobs/6273062004) |
 | ◐ 2026-11-30 | Snowflake | Software Engineer — Engineering Systems, Continuous Integration | US-WA-Bellevue | full-time | [link](https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594) |
 | ◐ 2026-11-30 | OpenAI | Software Engineer, Businesses on ChatGPT | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479) |
-| ◐ 🆕 2026-12-21 | Cloudflare | Systems Reliability Engineer (SRE), Edge | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821) |
-| ◐ 🆕 2026-12-21 | Cohere | Product Security Engineer, North Security | Toronto | full-time | [link](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2) |
+| ◐ 2026-12-21 | Cloudflare | Systems Reliability Engineer (SRE), Edge | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821) |
+| ◐ 2026-12-21 | Cohere | Product Security Engineer, North Security | Toronto | full-time | [link](https://jobs.ashbyhq.com/cohere/9b596ab8-0df4-41aa-85da-e07578c082b2) |
+| ◐ 🆕 2026-12-21 | Apple | Video Apps Performance Test Engineer, Creativity Apps | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702298) |
 | ◐ 2026-11-25 | Robinhood | Software Engineer, Web, Government Products | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577) |
-| ◐ 2026-11-25 | NBCUniversal (DreamWorks) | Software Engineer (Atlassian Platform Support) | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000163743261) |
 | ◐ 2026-11-24 | Robinhood | Software Engineer, Full Stack, Government Products | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591) |
 | ◐ 2026-11-24 | OpenAI | Software Engineer, Full Stack — ChatGPT Voice | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
 | ◐ 2026-11-24 | OpenAI | Software Engineer, Backend — ChatGPT Voice | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a) |
 | ◐ 2026-11-24 | OpenAI | Software Engineer, Space Foundations — Real-Time Systems | Seattle | full-time | [link](https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866) |
 | ◐ 2026-11-24 | OpenAI | Software Engineer, Space Foundations — Search & Databases | Seattle | full-time | [link](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) |
-| ◐ 2026-11-23 | Anthropic | Software Engineer, Model-to-Product Behavior Engineering | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5487188008) |
 | ◐ 2026-11-23 | Roblox | Software Engineer, Data Tooling | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8395051?gh_jid=8395051) |
-| ◐ 2026-12-18 | Block (Square) | Software Engineer, Cloud Infrastructure — Platform Foundations | New York, NY, United States of America | full-time | [link](http://block.xyz/careers/jobs/5516018008?gh_jid=5516018008) |
+| ◐ 2026-11-23 | Anthropic | Software Engineer, Model-to-Product Behavior Engineering | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5487188008) |
+| ◐ 2026-11-22 | Snapchat | Embedded Software Engineer, Power, Level 5 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Power--Level-5_R0047128-2) |
 | ◐ 2026-12-18 | Block (Square) | Software Engineer, Cloud Infrastructure — Platform Foundations | Bay Area, CA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5514415008?gh_jid=5514415008) |
+| ◐ 2026-12-18 | Block (Square) | Software Engineer, Cloud Infrastructure — Platform Foundations | New York, NY, United States of America | full-time | [link](http://block.xyz/careers/jobs/5516018008?gh_jid=5516018008) |
 | ◐ 2026-12-18 | Mercor | Backend Software Engineer, Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d) |
 | ◐ 2026-12-18 | Lambda Labs | Software Engineer – Identity & Access Management | Bellevue Office | full-time | [link](https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a) |
-| ◐ 2026-12-04 | SpaceX | Software Engineer, Network (C++) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967464002?gh_jid=8967464002) |
-| ◐ 2026-11-21 | Snapchat | Embedded Software Engineer, Power, Level 5 | San Diego, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Power--Level-5_R0047128-2) |
 | ◐ 2026-12-19 | Apple | Machine Learning Systems Engineer – Video Computer Vision | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701400) |
 | ◐ 2026-12-19 | Apple | Software Development Engineer - iOS for Keyboard | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701727) |
 | ◐ 2026-12-19 | Apple | Software Development Engineer - Cellular (Instrument Engineering) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200692246) |
@@ -1866,26 +1831,27 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-17 | SpaceX | Software Engineer (Falcon) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002) |
 | ◐ 2026-12-17 | SpaceX | Software Engineer, Human Data | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986955002?gh_jid=8986955002) |
 | ◐ 2026-12-17 | SpaceX | Software Engineer (Starshield SI) | Washington, DC | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002) |
-| ◐ 2026-12-18 | Anthropic | Site Lead, Data Center Security Operations | Lubbock, Texas | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5514023008) |
-| ◐ 2026-12-18 | Nintendo | Assoc Engineer (NTD) | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4557423009) |
-| ◐ 2026-12-18 | Nintendo | Engineer, Cloud Infrastructure (NTD) | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4559351009) |
-| ◐ 2026-12-18 | Nintendo | Engineer, Security (NTD) | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4560328009) |
-| ◐ 2026-12-18 | OpenAI | Sustaining Test Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5) |
-| ◐ 2026-12-18 | Apple | Secure Systems Engineer - Platform Architecture | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701108) |
-| ◐ 2026-12-18 | Apple | Software Development Engineer Test - Customer Systems  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700043) |
 | ◐ 2026-12-16 | Mercor | Software Engineer, Frontier Data Products  | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728) |
 | ◐ 2026-12-16 | SpaceX | Full Stack Analyst, Marketing | Bellevue, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989110002?gh_jid=8989110002) |
 | ◐ 2026-12-16 | SpaceX | Full Stack Analyst, Marketing | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002) |
 | ◐ 2026-12-16 | SpaceX | Full Stack Analyst, Marketing | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002) |
 | ◐ 2026-12-16 | SpaceX | Full Stack Analyst, Marketing | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002) |
+| ◐ 2026-12-18 | Nintendo | Assoc Engineer (NTD) | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4557423009) |
+| ◐ 2026-12-18 | Nintendo | Engineer, Cloud Infrastructure (NTD) | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4559351009) |
+| ◐ 2026-12-18 | Nintendo | Engineer, Security (NTD) | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4560328009) |
+| ◐ 2026-12-18 | Anthropic | Site Lead, Data Center Security Operations | Lubbock, Texas | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5514023008) |
+| ◐ 2026-12-18 | OpenAI | Sustaining Test Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5) |
+| ◐ 2026-12-18 | Apple | Secure Systems Engineer - Platform Architecture | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701108) |
+| ◐ 2026-12-18 | Apple | Software Development Engineer Test - Customer Systems  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700043) |
 | ◐ 2026-11-30 | SpaceX | Software Engineer, Kernels/CUDA (C++) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002) |
 | ◐ 2026-11-30 | SpaceX | Software Engineer, Kernels/CUDA (C++) | Seattle, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002) |
 | ◐ 2026-11-30 | SpaceX | Software Engineer, Network (C++) | Seattle, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002) |
-| ◐ 2026-11-30 | SpaceX | Software Engineer, Training/Inference (C++) | Seattle, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002) |
+| ◐ 2026-11-30 | SpaceX | Software Engineer, Network (C++) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002) |
 | ◐ 2026-11-30 | SpaceX | Software Engineer, Training/Inference (C++) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002) |
-| ◐ 2026-12-15 | Anduril | Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007) |
-| ◐ 2026-12-15 | SpaceX | Full Stack Software Engineer (CI/CD) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987261002?gh_jid=8987261002) |
-| ◐ 2026-12-15 | SpaceX | Software Engineer, Ground Network Systems (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8985662002?gh_jid=8985662002) |
+| ◐ 2026-11-30 | SpaceX | Software Engineer, Training/Inference (C++) | Seattle, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002) |
+|  2026-12-15 | Anduril | Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007) |
+|  2026-12-15 | SpaceX | Full Stack Software Engineer (CI/CD) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987261002?gh_jid=8987261002) |
+|  2026-12-15 | SpaceX | Software Engineer, Ground Network Systems (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8985662002?gh_jid=8985662002) |
 |  2026-12-17 | Anthropic | OT Security Engineer, Physical Security and Building Systems | Remote-Friendly (Travel Required), United States | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5513121008) |
 |  2026-12-17 | Anthropic | Security Engineer - Threat Intel | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5513924008) |
 |  2026-12-17 | OpenAI | Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC | New York City | full-time | [link](https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904) |
@@ -1900,15 +1866,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-14 | Anduril | Software Engineer, Rust  | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007) |
 |  2026-12-16 | Cloudflare | Partner Engineer, Middle East & Turkey | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8487096?gh_jid=8487096) |
 |  2026-12-16 | DoorDash | Corporate Infrastructure Engineer lll | Austin, TX; Baltimore, MD; Chicago, IL; Denver, CO; Hartford, CT; New Haven, CT; Philadelphia, PA; Miami, FL; Atlanta, GA; Tempe, AZ  | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8494049) |
-|  2026-12-16 | Google | Web Solutions Engineer, gUP Distribution Technology | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/107244308280550086) |
 |  2026-12-16 | Apple | Machine Translation Quality Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200694940) |
 |  2026-12-16 | Apple | Modem System Test Engineer - Wireless Technologies and Ecosystems | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699942) |
-|  2026-11-25 | SpaceX | Software Engineer, C++ (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) |
 |  2026-11-25 | SpaceX | Software Engineer, C++ (Starlink) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002) |
-|  2026-12-15 | Databricks | Forward Deployed Engineer | Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) |
+|  2026-11-25 | SpaceX | Software Engineer, C++ (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002) |
 |  2026-12-15 | Discord | QA Automation Engineer, Oracle ERP | San Francisco Bay Area or Remote (U.S.) | full-time | [link](https://job-boards.greenhouse.io/discord/jobs/8987422002) |
 |  2026-12-15 | Reddit | Backend Engineer III, User Safety | Remote - United States | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8263445) |
 |  2026-12-15 | Reddit | Machine Learning Platform Engineer | Remote - United States | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8486997) |
+|  2026-12-15 | Databricks | Forward Deployed Engineer | Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) |
 |  2026-12-15 | Supabase | API Engineer  | Remote, AMER | full-time | [link](https://jobs.ashbyhq.com/supabase/620bcab3-787c-4ffe-bd37-5d45e209925e) |
 |  2026-12-15 | Cohere | Forward Deployed Engineer, Agentic Platform | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9) |
 |  2026-12-15 | OpenAI | Founding Data Scientist Lead, Forward Deployed Engineering | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c) |
@@ -1920,12 +1885,12 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-15 | Apple | Systems Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699636) |
 |  2026-12-15 | Apple | Screening & Integration Engineer, Watch Software, Sensing & Connectivity  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200670523) |
 |  2026-12-15 | Apple | Network Engineer, Infrastructure Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697255) |
-|  2026-12-14 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE) | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
 |  2026-12-14 | Robinhood | Android Engineer, Crypto Core Trading | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) |
 |  2026-12-14 | Robinhood | Android Engineer II, Government Products | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8486131?t=gh_src=&gh_jid=8486131) |
 |  2026-12-14 | Robinhood | Android Engineer II, Money Experience | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477799?t=gh_src=&gh_jid=8477799) |
 |  2026-12-14 | Robinhood | Android Engineer II, Social | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477801?t=gh_src=&gh_jid=8477801) |
 |  2026-12-14 | Robinhood | iOS Engineer II, Government Products | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477846?t=gh_src=&gh_jid=8477846) |
+|  2026-12-14 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE) | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
 |  2026-12-14 | DoorDash | Manufacturing Test Engineer - Dot | Oakland, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8485149) |
 |  2026-12-14 | Supabase | SecOps Engineer (New Zealand/Australia/Japan) | Remote, APAC | full-time | [link](https://jobs.ashbyhq.com/supabase/92ed13d7-60f9-47e4-b952-bceae9f74230) |
 |  2026-12-14 | ElevenLabs | Safety Engineer (Backend Leaning) | United Kingdom | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) |
@@ -1936,7 +1901,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-14 | Apple | Embedded Systems Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698884) |
 |  2026-12-14 | Apple | Embedded Firmware Engineer - Image Signal Processor (ISP) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699388) |
 |  2026-12-11 | Block (Square) | Software Engineer, Bank Rails | Bay Area, CA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008) |
-|  2026-12-11 | Block (Square) | Software Engineer, Bank Rails | Seattle, WA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008) |
+|  2026-12-11 | Block (Square) | Software Engineer, Bank Rails | Seattle, WA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008) |
 |  2026-12-11 | Anduril | Field Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323709007?gh_jid=5323709007) |
 |  2026-12-11 | Anduril | Rust Software Engineer, Secure Communications | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007) |
 |  2026-12-10 | Anduril | Robotics Software Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323745007?gh_jid=5323745007) |
@@ -1945,9 +1910,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-10 | Anduril | Software Engineer, Robotics Tracking and Fusion | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007) |
 |  2026-12-10 | Anduril | Software Engineer, Robotics Tracking and Fusion | Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007) |
 |  2026-12-09 | Lambda Labs | Software Engineer - Fleet Orchestration Data Platform | San Francisco Office (Fremont St) | full-time | [link](https://jobs.ashbyhq.com/Lambda/1cdab162-9107-4a6a-9b06-4294b7e684cd) |
-|  2026-12-11 | Cloudflare | Systems Engineer | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8472062?gh_jid=8472062) |
 |  2026-12-11 | Coinbase | Security Engineer, Infrastructure | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961) |
-|  🆕 2026-12-11 | Google | Strategic Partner Development Lead, Android, Telco (Fixed-Term Contract) | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/126494510615012038) |
+|  2026-12-11 | Cloudflare | Systems Engineer | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8472062?gh_jid=8472062) |
 |  2026-12-11 | Apple | Software Developer, AI Development Workflows | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699339) |
 |  2026-12-11 | Apple | Software Quality Engineer, Retail Engineering, IS&T | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698292) |
 |  2026-12-11 | Apple | Back End Engineer (MSO) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699327) |
@@ -1975,20 +1939,18 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | Apple | Multimodal Sensing & Algorithms Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698223) |
 |  2026-12-09 | Apple | Hardware Systems Engineer, Multi-Physics (iPhone System Technologies) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698627) |
 |  2026-12-09 | Apple | Software Development Engineer - Test | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200688638) |
+|  2026-12-08 | GitLab | Intermediate Backend Engineer | Remote, Canada; Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
 |  2026-12-08 | Stripe | Android Engineer, Terminal, US | San Francisco, Seattle | full-time | [link](https://stripe.com/jobs/search?gh_jid=8465328) |
 |  2026-12-08 | Anthropic | Hardware Systems Engineer, Signal Integrity | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5505954008) |
 |  2026-12-08 | Anthropic | Structural Engineer, Data Center Infrastructure | Remote-Friendly (Travel Required), United States | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5499889008) |
 |  2026-12-08 | Databricks | AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus) | Maryland; Virginia; Washington, D.C. | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002) |
-|  2026-12-08 | GitLab | Intermediate Backend Engineer | Remote, Canada; Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
 |  2026-12-08 | Palantir | Support Engineer | Miami, FL | full-time | [link](https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a) |
 |  2026-12-08 | Palantir | Support Engineer | Washington, D.C. | full-time | [link](https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634) |
 |  2026-12-08 | Apple | Tools and Automation Engineer, Vision Products Software | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698286) |
 |  2026-12-08 | Apple | Camera and Photos - QA Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698347) |
 |  2026-12-08 | Apple | Software Development Engineer - Frameworks, Wireless Technologies & Ecosystems | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697776) |
-|  2026-12-08 | Apple | iPhone Hardware Test Engineer – iPhone System EE Team | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698511) |
-|  2026-12-08 | Apple | Software Development Engineer – Apps, Enterprise Technology Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697800) |
-|  2026-12-07 | Anthropic | Product Engineer, Finetuning  | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) |
 |  2026-12-07 | PlayStation (SIE) | Site Reliability Engineer II | United States, Aliso Viejo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281693004) |
+|  2026-12-07 | Anthropic | Product Engineer, Finetuning  | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) |
 |  2026-12-07 | DoorDash | Firmware Engineer | Oakland, CA; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8457382) |
 |  2026-12-03 | SpaceX | Software Engineer, Consumer Subscriptions | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971811002?gh_jid=8971811002) |
 |  2026-12-02 | Anduril | Mission Software Engineer, Intelligence Systems | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312030007?gh_jid=5312030007) |
@@ -1998,6 +1960,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-02 | SpaceX | Software Engineer (Starlink Enterprise Products) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8968037002?gh_jid=8968037002) |
 |  2026-12-02 | SpaceX | Software Engineer (Starlink High-Throughput Networking) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8968048002?gh_jid=8968048002) |
 |  2026-12-02 | SpaceX | Software Engineer (Starlink Transit) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002) |
+|  🆕 2026-12-21 | Anthropic | Community Platform & Analytics Architect | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5517700008) |
+|  🆕 2026-12-21 | NBCUniversal (DreamWorks) | Multi Platform Producer - Telemundo Colorado | Centennial, COLORADO | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000168316571) |
+|  2026-12-21 | Apple | US-Technical Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702313) |
 |  2026-12-01 | Anduril | Mission Systems Software Engineer, Clearance Eligible | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007) |
 |  2026-12-01 | SpaceX | Flight Software Engineer (Starlink Mobile)  | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002) |
 |  2026-12-01 | SpaceX | GNC Software Engineer (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967666002?gh_jid=8967666002) |
@@ -2019,22 +1984,26 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | SpaceX | Software Engineer, Observability (Supercompute)  | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962672002?gh_jid=8962672002) |
 |  2026-11-30 | SpaceX | Software Engineer, Platform Security | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946195002?gh_jid=8946195002) |
 |  2026-11-30 | SpaceX | Software Engineer, Super Intelligence | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002) |
-|  2026-11-30 | SpaceX | Wireless Software Engineer (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002) |
 |  2026-11-30 | SpaceX | Wireless Software Engineer (Starlink) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002) |
+|  2026-11-30 | SpaceX | Wireless Software Engineer (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002) |
 |  2026-12-04 | Anthropic | Offensive Hardware Security Engineer, Platform Security | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5501536008) |
 |  2026-12-04 | Anthropic | Red Team Engineer, Safeguards | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5501564008) |
 |  2026-12-04 | Databricks | Specialist Solutions Architect - Data Engineering (Digital Native Business) | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002) |
 |  2026-12-04 | OpenAI | Forward Deployed Engineer (FDE), Legal-SF | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/832094fd-4d89-4fe4-bc18-9ba88d347a18) |
-|  2026-12-03 | Cloudflare | Zero Day Engineer | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199) |
 |  2026-12-03 | Coinbase | Cyber Defense & Response Engineer | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388) |
+|  2026-12-03 | Cloudflare | Zero Day Engineer | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199) |
 |  2026-12-03 | OpenAI | Technical Curriculum Developer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19) |
 |  2026-12-03 | NBCUniversal (DreamWorks) | Application Engineer | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164917629) |
 |  2026-12-02 | Stripe | Network Engineer | San Francisco | full-time | [link](https://stripe.com/jobs/search?gh_jid=8407673) |
 |  2026-12-02 | Cloudflare | Network Engineer | In-Office | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607) |
 |  2026-12-02 | OpenAI | Forward Deployed Engineer (FDE) - AI Infra - SF | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/7472e486-0aa6-4f9d-86da-2105a42b2dce) |
-|  🆕 2026-12-21 | Normal Computing | Solutions Engineer, AI Infrastructure | Mountain View, CA | full-time | [link](https://jobs.ashbyhq.com/NormalComputing/c1974eda-ca4c-4b59-b04d-dd493385cce7) |
+|  2026-12-21 | Normal Computing | Solutions Engineer, AI Infrastructure | Mountain View, CA | full-time | [link](https://jobs.ashbyhq.com/NormalComputing/c1974eda-ca4c-4b59-b04d-dd493385cce7) |
+|  🆕 2026-12-21 | Baseten | Security Engineer, Infrastructure Security | Remote | full-time | [link](https://jobs.ashbyhq.com/baseten/3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2) |
+|  🆕 2026-12-21 | Baseten | Security Engineer, Product Security | Remote | full-time | [link](https://jobs.ashbyhq.com/baseten/bb927ddf-d648-4c19-b230-9461d137b01a) |
+|  🆕 2026-12-21 | Baseten | Security Engineer, Detection and Response | Remote | full-time | [link](https://jobs.ashbyhq.com/baseten/8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f) |
 |  2026-12-21 | SpaceX | Data Infrastructure Operations Specialist II (Starlink) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8995309002?gh_jid=8995309002) |
-|  🆕 2026-12-21 | SpaceX | Security Engineer (Identity and Access Management) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002) |
+|  🆕 2026-12-21 | SpaceX | Development Test Engineer (Starshield) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8996123002?gh_jid=8996123002) |
+|  2026-12-21 | SpaceX | Security Engineer (Identity and Access Management) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002) |
 |  2026-12-01 | Cloudflare | Community Engineer, AI & Developer Experience | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8406907?gh_jid=8406907) |
 |  2026-11-26 | Speak | Software Engineer - Security | San Francisco | full-time | [link](https://jobs.ashbyhq.com/speak/72f49e30-a0bc-4081-bcfe-16bdd7181ccc) |
 |  2026-11-26 | Speak | Software Engineer - Activation | San Francisco | full-time | [link](https://jobs.ashbyhq.com/speak/48c5fa3d-d335-4efa-8b3b-2a0d5f30c70a) |
@@ -2044,79 +2013,72 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-25 | SpaceX | Software Engineer, Flight Software (Starship) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8963078002?gh_jid=8963078002) |
 |  2026-11-25 | SpaceX | Software Engineer, High Performance Computing (Starlink)    | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002) |
 |  2026-11-25 | SpaceX | Software Engineer, High Performance Computing (Starlink)    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002) |
-|  2026-11-25 | SpaceX | Software Engineer, Low Latency Computing (Starlink)    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002) |
 |  2026-11-25 | SpaceX | Software Engineer, Low Latency Computing (Starlink)    | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002) |
-|  2026-11-25 | SpaceX | Software Engineer, Starlink Network | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
+|  2026-11-25 | SpaceX | Software Engineer, Low Latency Computing (Starlink)    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002) |
 |  2026-11-25 | SpaceX | Software Engineer, Starlink Network | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002) |
+|  2026-11-25 | SpaceX | Software Engineer, Starlink Network | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002) |
 |  2026-11-30 | Cloudflare | Systems Engineer - CI | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8418051?gh_jid=8418051) |
 |  2026-11-30 | DoorDash | Digital & Embedded Electrical Engineer - Dot | Oakland, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8430699) |
-|  2026-11-30 | Google | Electrical Manufacturing Engineer, Platforms Infrastructure Engineering | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/132159392089809606) |
-|  2026-11-24 | Anduril | Software Engineer - Command and Control A600 | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5287086007?gh_jid=5287086007) |
 |  2026-11-24 | Baseten | Software Engineer - Core Platform (Agent Infra) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c) |
-|  2026-12-18 | Stripe | Specialist Solutions Architect, Payments (OCS) | USA | full-time | [link](https://stripe.com/jobs/search?gh_jid=8465988) |
-|  2026-12-18 | Anthropic | Infrastructure Capex Accounting | San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510545008) |
-|  2026-12-18 | Anthropic | Infrastructure Supply Chain Accounting | San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510700008) |
-|  2026-12-18 | Databricks | Solutions Architect - Financial Services (Insurance) | Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C. | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002) |
-|  2026-12-18 | Cloudflare | Technical Accounting Analyst (Infrastructure) | In-Office | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8485088?gh_jid=8485088) |
-|  2026-12-18 | Crystal Dynamics | Development QA II  | Remote/Flexible - United States | full-time | [link](https://job-boards.greenhouse.io/crystaldynamics/jobs/4765933005) |
-|  2026-12-18 | Apple | Apple Ads - Platform Operations Business Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698239) |
-|  2026-12-18 | Apple | US-Technical Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697491) |
-|  2026-12-18 | Apple | Platform Supply Planner, Cloud Infrastructure Business Operations | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701342) |
+|  2026-11-24 | Anduril | Software Engineer - Command and Control A600 | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5287086007?gh_jid=5287086007) |
 |  2026-11-23 | Speak | Software Engineer - Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/speak/c53b34f1-01d8-4cff-ae74-73c4d6706d6a) |
 |  2026-11-23 | Decagon | Software Engineer, Developer Platform | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/491d67c4-b877-4ddc-895a-496eed6777ed) |
 |  2026-11-23 | Decagon | Software Engineer, Cloud Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/87d6c46a-365c-4d97-98ca-de7e29b6cf72) |
 |  2026-11-23 | SpaceX | Software Engineer, Ground Network (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) |
-|  2026-12-17 | GitLab | Solutions Architect - PubSec | Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
-|  2026-12-17 | Perplexity | Technical Partnerships Lead | San Francisco | full-time | [link](https://jobs.ashbyhq.com/Perplexity/c31bb807-030d-4e17-af7b-c9b03950a820) |
-|  2026-12-17 | CD Projekt Red | QA Lead | Boston, MA | full-time | [link](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167770059) |
-|  2026-12-17 | OpenAI | Deployment Lead, Cyber | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/1feb4383-2671-43f1-8ab6-6b06e63104ef) |
+|  2026-12-18 | Crystal Dynamics | Development QA II  | Remote/Flexible - United States | full-time | [link](https://job-boards.greenhouse.io/crystaldynamics/jobs/4765933005) |
+|  2026-12-18 | Stripe | Specialist Solutions Architect, Payments (OCS) | USA | full-time | [link](https://stripe.com/jobs/search?gh_jid=8465988) |
+|  2026-12-18 | Cloudflare | Technical Accounting Analyst (Infrastructure) | In-Office | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8485088?gh_jid=8485088) |
+|  2026-12-18 | Anthropic | Infrastructure Capex Accounting | San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510545008) |
+|  2026-12-18 | Anthropic | Infrastructure Supply Chain Accounting | San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510700008) |
+|  2026-12-18 | Databricks | Solutions Architect - Financial Services (Insurance) | Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C. | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002) |
+|  2026-12-18 | Apple | Apple Ads - Platform Operations Business Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698239) |
+|  2026-12-18 | Apple | Platform Supply Planner, Cloud Infrastructure Business Operations | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701342) |
 |  2026-11-26 | Supabase | Platform Engineer - Database  | Remote, EMEA | full-time | [link](https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9) |
-|  2026-11-25 | Anthropic | Area Lead, Data Center Security Operations (NORAM - North East) | Buffalo, NY; Rochester, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5491501008) |
+|  2026-12-17 | GitLab | Solutions Architect - PubSec | Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8988862002) |
+|  2026-12-17 | CD Projekt Red | QA Lead | Boston, MA | full-time | [link](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167770059) |
+|  2026-12-17 | Perplexity | Technical Partnerships Lead | San Francisco | full-time | [link](https://jobs.ashbyhq.com/Perplexity/c31bb807-030d-4e17-af7b-c9b03950a820) |
+|  2026-12-17 | OpenAI | Deployment Lead, Cyber | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/1feb4383-2671-43f1-8ab6-6b06e63104ef) |
 |  2026-11-25 | Cloudflare | Network Engineer | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) |
+|  2026-11-25 | Anthropic | Area Lead, Data Center Security Operations (NORAM - North East) | Buffalo, NY; Rochester, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5491501008) |
 |  2026-11-25 | Supabase | Engineering Productivity Engineer | Remote, Global | full-time | [link](https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5) |
 |  2026-11-25 | Supabase | Product Security Engineer | Remote, Global | full-time | [link](https://jobs.ashbyhq.com/supabase/62ad3b86-3a18-435a-ab29-dc62b77154e5) |
 |  2026-11-25 | OpenAI | Solutions Engineer, Ads Solutions - NYC | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/eb3b695e-6c60-4875-b8bc-8f4d5d8a9bbb) |
+|  2026-11-23 | Dropbox | Security Engineer, Offensive Security | Remote - US: Select locations | full-time | [link](https://jobs.dropbox.com/listing/8328568?gh_jid=8328568) |
+|  2026-11-23 | GitLab | Intermediate Security Engineer, Security Incident Response Team (SIRT) | Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8950027002) |
+|  2026-11-23 | PlayStation (SIE) | Software Development Engineer in Test II | United States, San Diego, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004) |
+|  2026-11-23 | PlayStation (SIE) | Software Development Engineer in Test II | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004) |
+|  2026-11-23 | NBCUniversal (DreamWorks) | CDN Engineer | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000163269479) |
 |  2026-12-16 | Apple | AIML Resident - Cellular Software AIML | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700440) |
 |  2026-12-16 | Apple | Technology Expense Management (TEM) Analyst, Infrastructure Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697990) |
 |  2026-12-16 | Apple | Associate Platform Specialist, Apple Ads | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200689535) |
-|  2026-11-23 | GitLab | Intermediate Security Engineer, Security Incident Response Team (SIRT) | Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8950027002) |
-|  2026-11-23 | Dropbox | Security Engineer, Offensive Security | Remote - US: Select locations | full-time | [link](https://jobs.dropbox.com/listing/8328568?gh_jid=8328568) |
-|  2026-11-23 | PlayStation (SIE) | Software Development Engineer in Test II | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004) |
-|  2026-11-23 | PlayStation (SIE) | Software Development Engineer in Test II | United States, San Diego, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004) |
-|  2026-11-23 | NBCUniversal (DreamWorks) | CDN Engineer | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000163269479) |
+|  2026-11-22 | Snapchat | Quality Engineer, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Quality-Engineer--Level-4_R0047306-1) |
 |  2026-12-18 | Modal | Lead, Platform Engineer | New York | full-time | [link](https://jobs.ashbyhq.com/modal/60632beb-2b6d-4c21-a7aa-2905c6b42fc0) |
 |  2026-12-18 | Modal | GTM Engineer - AE Velocity | San Francisco | full-time | [link](https://jobs.ashbyhq.com/modal/670abc68-f1a0-415e-ac90-8bd477746d9b) |
 |  2026-12-18 | SpaceX | Plumber - Level 4/5 (Mobile Construction) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8993192002?gh_jid=8993192002) |
 |  2026-12-18 | SpaceX | Plumber, Mobile Construction | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8993188002?gh_jid=8993188002) |
-|  2026-11-21 | Snapchat | Quality Engineer, Level 4 | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Quality-Engineer--Level-4_R0047306-1) |
-|  🆕 2026-11-21 | Warner Bros Games | Advanced Systems Engineer (Broadcast & Live Production) | GA Atlanta 1050 Techwood Drive NW | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/GA-Atlanta-1050-Techwood-Drive-NW/Advanced-Systems-Engineer--Broadcast---Live-Production-_R000107632) |
-|  🆕 2026-11-21 | Warner Bros Games | Systems Engineer III - Live Production | DC Washington 820 1st Street NE | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/Sr-BIT-Engineer_R000107383) |
 |  2026-12-15 | Stripe | Specialist Solutions Architect, Money Management  | NYC, SF, Chi, Remote | full-time | [link](https://stripe.com/jobs/search?gh_jid=8467496) |
 |  2026-12-15 | Apple | Power Delivery Architect, Platform Architecture | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200684246) |
 |  2026-12-17 | Gusto | Client Platform Engineer | Denver, CO - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8193619) |
-|  2026-12-17 | Box | Scaled Solutions Engineer | Chicago, Illinois, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8463102) |
-|  2026-12-17 | Box | Scaled Solutions Engineer | San Francisco, CA, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8463090) |
-|  2026-12-17 | Box | Scaled Solutions Engineer  | New York, NY, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8463092) |
 |  2026-12-17 | Block (Square) | Security Engineer | Salt Lake City, UT, United States of America | full-time | [link](http://block.xyz/careers/jobs/5503646008?gh_jid=5503646008) |
-|  2026-12-17 | Anduril | Associate Systems Security Engineer, Program Protection | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007) |
-|  2026-12-17 | Anduril | Manufacturing Test Engineer - Product & Integration Test | Quonset, Rhode Island, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326941007?gh_jid=5326941007) |
 |  2026-12-17 | Mercor | Security Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/c942145f-bfbb-4f25-8358-8e05426c18d4) |
 |  2026-12-17 | Mercor | Security Engineer | New York City | full-time | [link](https://jobs.ashbyhq.com/mercor/b8db5180-ea16-432b-a27c-35cf9554cb05) |
+|  2026-12-17 | Anduril | Associate Systems Security Engineer, Program Protection | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007) |
+|  2026-12-17 | Anduril | Manufacturing Test Engineer - Product & Integration Test | Quonset, Rhode Island, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326941007?gh_jid=5326941007) |
 |  2026-12-17 | SpaceX | Combo Welder, Mobile Construction - Multiple Shifts | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8991488002?gh_jid=8991488002) |
 |  2026-12-17 | SpaceX | Electrical Engineer, Infrastructure (Palo Alto) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989861002?gh_jid=8989861002) |
 |  2026-12-17 | SpaceX | Heavy Equipment Operator, Mobile Construction  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987544002?gh_jid=8987544002) |
 |  2026-12-14 | OpenAI | Support Systems Architect | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b) |
-|  2026-12-16 | Verkada | Enterprise Solutions Engineer, Muni | Los Angeles, CA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5329463007) |
 |  2026-12-16 | Box | Associate Solutions Engineer | New York, NY, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8486389) |
-|  2026-12-16 | Anduril | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328926007?gh_jid=5328926007) |
-|  2026-12-16 | Anduril | Site Reliability Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328927007?gh_jid=5328927007) |
+|  2026-12-16 | Verkada | Enterprise Solutions Engineer, Muni | Los Angeles, CA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5329463007) |
 |  2026-12-16 | Writer | AI deployment engineer (Central) | Chicago, IL | full-time | [link](https://jobs.ashbyhq.com/WRITER/2236b10d-5bd1-4968-89b9-9a1c3d17857a) |
 |  2026-12-16 | Writer | AI deployment engineer (West) | San Francisco, CA | full-time | [link](https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5) |
 |  2026-12-16 | Writer | Support engineer (US) | New York City, NY | full-time | [link](https://jobs.ashbyhq.com/WRITER/cfcac353-08d5-4f0b-b9b9-50cf03570556) |
 |  2026-12-16 | Cognition | Outcomes Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/80f239cc-7d3f-4764-959b-990aa6c11d0b) |
+|  2026-12-16 | Anduril | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328926007?gh_jid=5328926007) |
+|  2026-12-16 | Anduril | Site Reliability Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328927007?gh_jid=5328927007) |
+|  2026-12-16 | SpaceX | Marketing Systems Engineer | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989086002?gh_jid=8989086002) |
 |  2026-12-16 | SpaceX | Marketing Systems Engineer | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989085002?gh_jid=8989085002) |
 |  2026-12-16 | SpaceX | Marketing Systems Engineer | Bellevue, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989089002?gh_jid=8989089002) |
-|  2026-12-16 | SpaceX | Marketing Systems Engineer | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989086002?gh_jid=8989086002) |
 |  2026-12-16 | SpaceX | Marketing Systems Engineer | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8983531002?gh_jid=8983531002) |
 |  2026-12-16 | SpaceX | Software Security Engineer, Access Control and Secrets (Starlink)  | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989833002?gh_jid=8989833002) |
 |  2026-12-16 | SpaceX | Software Security Engineer, Access Control and Secrets (Starlink)  | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989836002?gh_jid=8989836002) |
@@ -2126,6 +2088,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-15 | SpaceX | Electrician, Mobile Construction | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987171002?gh_jid=8987171002) |
 |  2026-12-15 | SpaceX | Electromagnetic Effects Test Engineer (Space Environments) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987366002?gh_jid=8987366002) |
 |  2026-12-15 | SpaceX | Foreman, Mobile Construction | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987177002?gh_jid=8987177002) |
+|  2026-12-15 | SpaceX | Hardware Test Engineer (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975383002?gh_jid=8975383002) |
 |  2026-12-15 | SpaceX | Instrumentation & Controls Technician, Mobile Construction  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987236002?gh_jid=8987236002) |
 |  2026-12-15 | SpaceX | Ironworker, Mobile Construction  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987260002?gh_jid=8987260002) |
 |  2026-12-15 | SpaceX | Millwright (Gas/Steam Turbines), Mobile Construction  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987253002?gh_jid=8987253002) |
@@ -2135,25 +2098,22 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-15 | SpaceX | Supervisor, Mobile Construction  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987242002?gh_jid=8987242002) |
 |  2026-12-15 | SpaceX | Technician, Mobile Construction  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987251002?gh_jid=8987251002) |
 |  2026-12-14 | LaunchDarkly | Demo Engineer | Remote - US Central | full-time | [link](https://job-boards.greenhouse.io/launchdarkly/jobs/8234657003) |
-|  2026-12-14 | Anduril | Algorithm Developer, Tracking Systems | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5326144007?gh_jid=5326144007) |
-|  2026-12-14 | Anduril | Computer Vision Engineer, Space Special Programs | Chantilly, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5320698007?gh_jid=5320698007) |
 |  2026-12-14 | Decagon | Internal Tools and Automation Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/c319f356-1671-4655-b7c1-cbef66a3d9d0) |
+|  2026-12-14 | Anduril | Computer Vision Engineer, Space Special Programs | Chantilly, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5320698007?gh_jid=5320698007) |
 |  2026-12-14 | SpaceX | Test Engineer, Integration (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986172002?gh_jid=8986172002) |
 |  2026-12-11 | MongoDB | Solutions Architect | Austin | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8464412) |
 |  2026-12-11 | MongoDB | Solutions Architect | Boston | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8469970) |
-|  2026-12-10 | Databricks | Solutions Architect - Digital Native  | Northeast - United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8717334002) |
 |  2026-12-10 | GitLab | Professional Services Technical Architect - KSA | Remote, KSA | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8967026002) |
 |  2026-12-10 | Apple | Embedded QA Engineering Lead - Camera,  ISP FW & Driver | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699072) |
 |  2026-12-10 | Apple | Supply Demand Planner, Infrastructure Services | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200695382) |
 |  2026-12-09 | DoorDash | Strategic Account Development Executive - Platform Innovation | Chicago, IL; New York, NY; San Diego, CA; Los Angeles, CA; San Francisco, CA; Sacramento, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8465245) |
-|  2026-12-08 | Databricks | Solutions Architect - Public Sector (SLED) | Austin, Texas; Maryland; Philadelphia, Pennsylvania; Virginia; Washington, D.C. | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002) |
 |  2026-12-08 | Chime | Technical Implementation Specialist, Systems Engagements Team | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | full-time | [link](https://boards.greenhouse.io/chime/jobs/8967437002?gh_jid=8967437002) |
+|  2026-12-08 | Databricks | Solutions Architect - Public Sector (SLED) | Austin, Texas; Maryland; Philadelphia, Pennsylvania; Virginia; Washington, D.C. | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002) |
 |  2026-12-08 | Ramp | Solutions Consultant, Stack | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/a28ae194-7b53-40b6-be8d-bd2c63859465) |
 |  2026-12-11 | SpaceX | Avionics Build Reliability Engineer (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975519002?gh_jid=8975519002) |
-|  2026-12-07 | Anthropic | Sales & Use Tax Lead, Infrastructure | Remote-Friendly (Travel Required), United States; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503134008) |
 |  2026-12-07 | Twilio | Architect, Software Engineering | Remote - US | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8448058) |
+|  2026-12-07 | Anthropic | Sales & Use Tax Lead, Infrastructure | Remote-Friendly (Travel Required), United States; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503134008) |
 |  2026-12-07 | MongoDB | Associate Solutions Architect | Boston | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8443438) |
-|  2026-12-07 | Google | Google Maps Traffic Integrity Engineering Analyst | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/127969041607205574) |
 |  2026-12-10 | Anduril | Manufacturing Test Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323525007?gh_jid=5323525007) |
 |  2026-12-10 | Anduril | Manufacturing Test Engineer, Connected Warfare | Santa Ana, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323531007?gh_jid=5323531007) |
 |  2026-12-10 | SpaceX | Construction Technician, Mobile Construction | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981714002?gh_jid=8981714002) |
@@ -2162,12 +2122,12 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-10 | SpaceX | Integration & Test Engineer (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8970096002?gh_jid=8970096002) |
 |  2026-12-10 | SpaceX | Pipefitter, Mobile Construction | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981705002?gh_jid=8981705002) |
 |  2026-12-10 | SpaceX | Reliability Engineer (Starlink/Akoustis) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967685002?gh_jid=8967685002) |
-|  2026-12-09 | Anduril | Flight Test Engineer - Advanced Effects | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322319007?gh_jid=5322319007) |
-|  2026-12-09 | Anduril | Integration and Test Engineer, Iron Bird | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5302478007?gh_jid=5302478007) |
-|  2026-12-09 | Anduril | Site Reliability Engineer - Deployed, Connected Warfare | Honolulu, Hawaii, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007) |
-|  2026-12-09 | Anduril | Site Reliability Engineer - Deployed, Connected Warfare | Colorado Springs, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321775007?gh_jid=5321775007) |
 |  2026-12-09 | Baseten | Docs Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e) |
 |  2026-12-09 | Cognition | Solutions Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/b4896944-4a0b-42d2-828f-8ac365745a8f) |
+|  2026-12-09 | Anduril | Flight Test Engineer - Advanced Effects | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322319007?gh_jid=5322319007) |
+|  2026-12-09 | Anduril | Integration and Test Engineer, Iron Bird | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5302478007?gh_jid=5302478007) |
+|  2026-12-09 | Anduril | Site Reliability Engineer - Deployed, Connected Warfare | Colorado Springs, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321775007?gh_jid=5321775007) |
+|  2026-12-09 | Anduril | Site Reliability Engineer - Deployed, Connected Warfare | Honolulu, Hawaii, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007) |
 |  2026-12-09 | SpaceX | Construction Superintendent, Mobile Construction | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8978411002?gh_jid=8978411002) |
 |  2026-12-09 | SpaceX | Datacenter Reliability Engineer | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966861002?gh_jid=8966861002) |
 |  2026-12-09 | SpaceX | Hardware Reliability Engineer (Starship Avionics) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980036002?gh_jid=8980036002) |
@@ -2178,40 +2138,42 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | SpaceX | Pipefitter, Mobile Construction | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8977348002?gh_jid=8977348002) |
 |  2026-12-08 | SpaceX | Security Engineer (Application Security) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8972637002?gh_jid=8972637002) |
 |  2026-12-08 | SpaceX | Security Engineer (Platform Security) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8972642002?gh_jid=8972642002) |
-|  2026-12-04 | Databricks | Deployment Strategist - AMER Industries | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002) |
 |  2026-12-04 | PlayStation (SIE) | Compliance Tester | United States, San Diego, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6268198004) |
-|  2026-12-07 | Waymo | Systems Engineer, Motion Safety | Mountain View, CA, US | full-time | [link](https://careers.withwaymo.com/jobs?gh_jid=8458106) |
+|  2026-12-04 | Databricks | Deployment Strategist - AMER Industries | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002) |
+|  2026-12-03 | PlayStation (SIE) | SDET Contractor | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6266935004) |
+|  2026-12-03 | Databricks | Solutions Architect - Agencies  | New York City, New York | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002) |
+|  2026-12-03 | Supabase | Detection & Response Lead | Remote, Global | full-time | [link](https://jobs.ashbyhq.com/supabase/b6a9e6ac-ec33-4cc6-9942-14626b80e0a2) |
 |  2026-12-07 | Glean | Strategic Solutions Engineer, East | Remote - US | full-time | [link](https://job-boards.greenhouse.io/gleanwork/jobs/4761392005) |
-|  2026-12-07 | Anduril | Quality Enterprise Systems Engineer, Global Quality Data | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317622007?gh_jid=5317622007) |
+|  2026-12-07 | Waymo | Systems Engineer, Motion Safety | Mountain View, CA, US | full-time | [link](https://careers.withwaymo.com/jobs?gh_jid=8458106) |
 |  2026-12-07 | Vanta | Knowledge Engineer, Customer Education | Remote U.S. | full-time | [link](https://jobs.ashbyhq.com/vanta/9e485a44-b0f8-4733-ab9a-1fc46a58c90e) |
+|  2026-12-07 | Anduril | Quality Enterprise Systems Engineer, Global Quality Data | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317622007?gh_jid=5317622007) |
 |  2026-12-07 | SpaceX | Integration & Test Engineer (Falcon) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974629002?gh_jid=8974629002) |
 |  2026-12-07 | SpaceX | Network Operations Engineer (Starlink Mobile) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002) |
 |  2026-12-07 | SpaceX | Quality Systems Engineer  | Woodinville, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8973368002?gh_jid=8973368002) |
-|  2026-12-03 | Databricks | Solutions Architect - Agencies  | New York City, New York | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002) |
-|  2026-12-03 | PlayStation (SIE) | SDET Contractor | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6266935004) |
-|  2026-12-03 | Supabase | Detection & Response Lead | Remote, Global | full-time | [link](https://jobs.ashbyhq.com/supabase/b6a9e6ac-ec33-4cc6-9942-14626b80e0a2) |
 |  2026-12-02 | GitLab | Solutions Architect | Remote | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8943104002) |
-|  2026-12-02 | PlayStation (SIE) | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, San Diego, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004) |
 |  2026-12-02 | PlayStation (SIE) | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, Austin, TX | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6279002004) |
+|  2026-12-02 | PlayStation (SIE) | Software Eng II, Platform Core Solutions (Shared Frameworks & Services) | United States, San Diego, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004) |
 |  2026-12-02 | Replit | Cloud Marketplace Lead | Foster City, CA | full-time | [link](https://jobs.ashbyhq.com/replit/8dd168e2-fba0-4e59-be11-f441ede2aca3) |
+|  🆕 2026-12-21 | Box | Partner Solutions Architect, Insurance Vertical | Chicago, Illinois, United States, New York, NY, United States, Redwood City, CA, United States, San Francisco, CA, United States, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8506355) |
+|  🆕 2026-12-21 | Box | Technical Consultant | New York, NY, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8505653) |
 |  2026-12-05 | Anduril | Fluids Systems Engineer, Space | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5236389007?gh_jid=5236389007) |
 |  2026-12-05 | Anduril | Fluids Systems Engineer, Space Emerging Talent | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317205007?gh_jid=5317205007) |
+|  2026-12-04 | Baseten | Fleet Operations Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/96cde354-585d-4e6b-87c6-ba8ce86c7a8c) |
+|  2026-12-04 | Baseten | Systems Engineer - Fleet Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) |
 |  2026-12-04 | Anduril | Digital Tools Engineer, Manufacturing | Ashville, Ohio, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317557007?gh_jid=5317557007) |
 |  2026-12-04 | Anduril | Digital Tools Engineer, Manufacturing | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317555007?gh_jid=5317555007) |
 |  2026-12-04 | Anduril | Systems Engineer, Advanced Concepts | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311807007?gh_jid=5311807007) |
 |  2026-12-04 | Anduril | Technical Operations Engineer, Air Defense (FDE) (Maritime) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316583007?gh_jid=5316583007) |
-|  2026-12-04 | Baseten | Fleet Operations Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/96cde354-585d-4e6b-87c6-ba8ce86c7a8c) |
-|  2026-12-04 | Baseten | Systems Engineer - Fleet Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) |
 |  2026-12-03 | Anduril | Flight Test Engineer, Rotorcraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316453007?gh_jid=5316453007) |
 |  2026-12-03 | SpaceX | IT Network Engineer | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969479002?gh_jid=8969479002) |
 |  2026-12-02 | Glean | Strategic Solutions Engineer, West | Remote - US | full-time | [link](https://job-boards.greenhouse.io/gleanwork/jobs/4759908005) |
-|  2026-12-02 | Anduril | Power System Test Engineer, Expeditionary Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5314651007?gh_jid=5314651007) |
 |  2026-12-02 | Cerebras | Security Engineer, AI Native Development | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd) |
+|  2026-12-02 | Anduril | Power System Test Engineer, Expeditionary Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5314651007?gh_jid=5314651007) |
 |  2026-12-02 | SpaceX | Site Reliability Engineer, Kubernetes  | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002) |
 |  2026-12-02 | SpaceX |  Software Security Engineer, Identity and Access (Starlink)  | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969418002?gh_jid=8969418002) |
 |  2026-12-02 | SpaceX | Software Security Engineer, Identity and Access (Starlink)  | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969430002?gh_jid=8969430002) |
-|  2026-12-02 | SpaceX | Software Security Engineer, Infrastructure (Starlink)  | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002) |
 |  2026-12-02 | SpaceX | Software Security Engineer, Infrastructure (Starlink)  | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969453002?gh_jid=8969453002) |
+|  2026-12-02 | SpaceX | Software Security Engineer, Infrastructure (Starlink)  | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002) |
 |  2026-12-02 | SpaceX | Test Engineer (Starshield) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969339002?gh_jid=8969339002) |
 |  2026-12-01 | Anduril | Actuation and Fluid Power Systems Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311770007?gh_jid=5311770007) |
 |  2026-12-01 | Anduril | Electrical Test Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312978007?gh_jid=5312978007) |
@@ -2221,59 +2183,58 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-01 | Anduril | System Integration & Test Engineer, Radar Systems | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313278007?gh_jid=5313278007) |
 |  2026-12-01 | Anduril | Technical Operations Engineer | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312725007?gh_jid=5312725007) |
 |  2026-12-01 | Anduril | Technical Operations Engineer, Middle East | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312712007?gh_jid=5312712007) |
-|  2026-11-25 | Stripe | Solutions Architect, Enterprise, UK  | N/A | full-time | [link](https://stripe.com/jobs/search?gh_jid=8336697) |
 |  2026-11-25 | Brex | Embedded Implementation Consultant | New York, New York, United States | full-time | [link](https://www.brex.com/careers/8958834002?gh_jid=8958834002) |
+|  2026-11-25 | Stripe | Solutions Architect, Enterprise, UK  | N/A | full-time | [link](https://stripe.com/jobs/search?gh_jid=8336697) |
 |  2026-11-25 | Ramp | Solutions Consultant / Commercial | Remote (US) | full-time | [link](https://jobs.ashbyhq.com/ramp/220e674a-fc70-439f-bacf-687553ca59c9) |
 |  2026-11-30 | Anduril | Forward Deployed Engineer, Production Technology | Raleigh, North Carolina, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309459007?gh_jid=5309459007) |
+|  2026-11-30 | SpaceX | Application Security Engineer, X Money | Washington, DC | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002) |
+|  2026-11-30 | SpaceX | Application Security Engineer, X Money | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957003002?gh_jid=8957003002) |
 |  2026-11-30 | SpaceX | Application Security Engineer, X Money | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002) |
 |  2026-11-30 | SpaceX | Application Security Engineer, X Money | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957005002?gh_jid=8957005002) |
-|  2026-11-30 | SpaceX | Application Security Engineer, X Money | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957003002?gh_jid=8957003002) |
-|  2026-11-30 | SpaceX | Application Security Engineer, X Money | Washington, DC | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002) |
 |  2026-11-30 | SpaceX | Electrical Engineer, Data Center Infrastructure  | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962581002?gh_jid=8962581002) |
 |  2026-11-30 | SpaceX | Electrical Reliability Engineer, Data Center Infrastructure | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962584002?gh_jid=8962584002) |
 |  2026-11-30 | SpaceX | Hardware Reliability Engineer | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962625002?gh_jid=8962625002) |
 |  2026-11-30 | SpaceX | Infrastructure Engineer (Starlink) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966177002?gh_jid=8966177002) |
-|  2026-11-30 | SpaceX | Infrastructure Engineer (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002) |
 |  2026-11-30 | SpaceX | Infrastructure Engineer (Starlink) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002) |
+|  2026-11-30 | SpaceX | Infrastructure Engineer (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002) |
+|  2026-11-30 | SpaceX | Infrastructure Security Engineer, Bare Metal & Platform | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946185002?gh_jid=8946185002) |
 |  2026-11-30 | SpaceX | Infrastructure Security Engineer, Bare Metal & Platform | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8956991002?gh_jid=8956991002) |
 |  2026-11-30 | SpaceX | Infrastructure Security Engineer, Bare Metal & Platform | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8956989002?gh_jid=8956989002) |
-|  2026-11-30 | SpaceX | Infrastructure Security Engineer, Bare Metal & Platform | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946185002?gh_jid=8946185002) |
 |  2026-11-30 | SpaceX | Infrastructure Security Engineer, Bare Metal & Platform | Seattle, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002) |
 |  2026-11-30 | SpaceX | IT Systems Engineer | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946218002?gh_jid=8946218002) |
-|  2026-11-30 | SpaceX | Mobile Android Engineer | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002) |
 |  2026-11-30 | SpaceX | Mobile Android Engineer | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002) |
-|  2026-11-30 | SpaceX | Mobile iOS Engineer | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002) |
+|  2026-11-30 | SpaceX | Mobile Android Engineer | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002) |
 |  2026-11-30 | SpaceX | Mobile iOS Engineer | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002) |
+|  2026-11-30 | SpaceX | Mobile iOS Engineer | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002) |
 |  2026-11-30 | SpaceX | Power Systems Engineer, Data Center Infrastructure | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962583002?gh_jid=8962583002) |
 |  2026-11-30 | SpaceX | Reliability Engineer, Data Center Infrastructure | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962644002?gh_jid=8962644002) |
-|  2026-11-30 | SpaceX | Security Engineer, Kubernetes | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946200002?gh_jid=8946200002) |
 |  2026-11-30 | SpaceX | Security Engineer, Kubernetes | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957280002?gh_jid=8957280002) |
-|  2026-11-30 | SpaceX | Security Engineer, Kubernetes | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002) |
 |  2026-11-30 | SpaceX | Security Engineer, Kubernetes | Washington, DC | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002) |
+|  2026-11-30 | SpaceX | Security Engineer, Kubernetes | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002) |
+|  2026-11-30 | SpaceX | Security Engineer, Kubernetes | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946200002?gh_jid=8946200002) |
 |  2026-11-30 | SpaceX | Site Reliability Engineer, Observability (Starlink) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002) |
-|  2026-11-30 | SpaceX | Site Reliability Engineer, Observability (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959038002?gh_jid=8959038002) |
 |  2026-11-30 | SpaceX | Site Reliability Engineer, Observability (Starlink) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002) |
+|  2026-11-30 | SpaceX | Site Reliability Engineer, Observability (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959038002?gh_jid=8959038002) |
 |  2026-11-30 | SpaceX | Site Reliability Engineer, Observability (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002) |
-|  2026-11-30 | SpaceX | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002) |
 |  2026-11-30 | SpaceX | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002) |
-|  2026-11-23 | Databricks | Solutions Architect - Financial Services (Insurance) | Illinois; Massachusetts; New Jersey; New York | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002) |
+|  2026-11-30 | SpaceX | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002) |
 |  2026-11-23 | Together AI | Partner Solutions Architect | San Francisco | full-time | [link](https://job-boards.greenhouse.io/togetherai/jobs/5305527007) |
-|  2026-11-29 | SpaceX | Forward Deployed Engineer | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002) |
+|  2026-11-23 | Databricks | Solutions Architect - Financial Services (Insurance) | Illinois; Massachusetts; New Jersey; New York | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002) |
 |  2026-11-29 | SpaceX | Forward Deployed Engineer | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002) |
+|  2026-11-29 | SpaceX | Forward Deployed Engineer | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002) |
 |  2026-11-29 | SpaceX | Forward Deployed Engineer - Public Sector | Washington, DC | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002) |
-|  2026-11-21 | Together AI | Solutions Architect, East | New York, NY | full-time | [link](https://job-boards.greenhouse.io/togetherai/jobs/5300712007) |
 |  2026-11-25 | Samsara | Solutions Integration Engineer II | Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX | full-time | [link](https://www.samsara.com/company/careers/roles/8412267?gh_jid=8412267) |
-|  2026-11-25 | Anduril | Systems Engineer, Quality | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5291271007?gh_jid=5291271007) |
-|  2026-11-25 | Anduril | Systems Engineer, Space Imaging | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007) |
-|  2026-11-25 | Anduril | Systems Engineer, Space Imaging | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007) |
 |  2026-11-25 | Modal | Customer Engineer | New York | full-time | [link](https://jobs.ashbyhq.com/modal/44b57790-528e-4f97-8613-03564316be8a) |
+|  2026-11-25 | Anduril | Systems Engineer, Quality | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5291271007?gh_jid=5291271007) |
+|  2026-11-25 | Anduril | Systems Engineer, Space Imaging | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007) |
+|  2026-11-25 | Anduril | Systems Engineer, Space Imaging | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007) |
 |  2026-11-25 | SpaceX | Flight Reliability Engineer, System Safety (Starship)  | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961646002?gh_jid=8961646002) |
 |  2026-11-25 | SpaceX | Network Software Integration Engineer (Starlink)    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962680002?gh_jid=8962680002) |
 |  2026-11-24 | Box | Associate Value Engineer  | San Francisco, CA, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8407182) |
+|  2026-11-24 | Mercor | Production Engineer, Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383) |
+|  2026-11-24 | Baseten | Site Reliability / Cloud Platform Engineer (Agent Infra) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1) |
 |  2026-11-24 | Anduril | Autonomous Test Engineer - Advanced Effects | Dallas, Texas, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308954007?gh_jid=5308954007) |
 |  2026-11-24 | Anduril | Technical Operations Engineer - Barracuda | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5298680007?gh_jid=5298680007) |
-|  2026-11-24 | Baseten | Site Reliability / Cloud Platform Engineer (Agent Infra) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1) |
-|  2026-11-24 | Mercor | Production Engineer, Infrastructure | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383) |
 |  2026-11-24 | SpaceX | Network Security Engineer | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959589002?gh_jid=8959589002) |
 |  2026-11-24 | SpaceX | Network Security Engineer | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959563002?gh_jid=8959563002) |
 |  2026-11-24 | SpaceX | Security Engineer (Detection Engineering) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959556002?gh_jid=8959556002) |
@@ -2281,10 +2242,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-23 | Peloton | Security Engineer, Incident Response | New York, New York | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399961) |
 |  2026-11-23 | Sardine | Web SDK Engineer | United States | full-time | [link](https://jobs.ashbyhq.com/sardine/192008b1-8041-441c-9182-ef90e03531af) |
 |  2026-11-23 | Sardine | Mobile SDK Engineer | United States | full-time | [link](https://jobs.ashbyhq.com/sardine/608df249-9777-4149-8fd2-5e3130c760a4) |
-|  2026-11-23 | Anduril | Hardware Reliability Engineer, Battlespace Awareness | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5307295007?gh_jid=5307295007) |
 |  2026-11-23 | Modal | Security Field Engineer | New York | full-time | [link](https://jobs.ashbyhq.com/modal/3c5c84c6-141d-44d2-8f33-8eaaf067c774) |
-|  2026-11-21 | SpaceX | Electrical Systems Engineer (Falcon & Dragon) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957866002?gh_jid=8957866002) |
-|  2026-11-21 | SpaceX | Electrical Systems Engineer (Special Programs) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957867002?gh_jid=8957867002) |
+|  2026-11-23 | Anduril | Hardware Reliability Engineer, Battlespace Awareness | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5307295007?gh_jid=5307295007) |
 |  2026-12-15 | Gusto | GTM Platform Builder - GTM Systems & Tooling | Denver, CO - Hybrid; San Francisco, CA - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8473728) |
 |  2026-12-14 | SpaceX | Procurement Specialist, Infrastructure (Supercomputer) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986212002?gh_jid=8986212002) |
 |  2026-12-11 | Waymo | Penetration Tester | Mountain View, CA, USA | full-time | [link](https://careers.withwaymo.com/jobs?gh_jid=8415403) |
@@ -2300,23 +2259,21 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-23 | Anduril | Test & Evaluation Systems Integrator - Mission Autonomy | San Clemente, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5302709007?gh_jid=5302709007) |
 |  2026-11-23 | SpaceX | IT Network Infrastructure Technician | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959118002?gh_jid=8959118002) |
 
-## Data / AI / ML (1006 recent)
+## Data / AI / ML (993 recent)
 
 | Posted | Company | Role | Location | Level · Term | Apply |
 |---|---|---|---|---|---|
-| ◐ 🆕 2026-12-21 | Microsoft | Research Intern - Algorithms for Inference Acceleration | United States, California, Mountain View | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200072032) |
+| ◐ 🆕 2026-12-21 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | intern | [link](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
+| ◐ 🆕 2026-12-21 | Microsoft | Research Intern - Algorithms for Inference Acceleration | United States | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557141678) |
 | ◐ 2026-12-17 | Tesla | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | intern | [link](https://www.tesla.com/careers/search/job/293242) |
-| ◐ 🆕 2026-12-18 | Microsoft | Research Intern - AI Systems Architecture & Codesign | United States, California, Mountain View | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200071875) |
 | ◐ 2026-12-18 | Microsoft | Research Intern - AI Systems Architecture & Codesign | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557140508) |
 | ◐ 2026-12-15 | Tesla | Software Engineer Intern - SI Infrastructure | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/293013) |
-| ◐ 2026-12-17 | Roblox | [2027] Analytics Data Product Intern | San Mateo, CA, United States | intern | [link](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
 | ◐ 2026-12-17 | Netflix | Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027 | Los Gatos, California, United States of America | intern | [link](https://explore.jobs.netflix.net/careers/job/790320171999) |
+| ◐ 2026-12-17 | Roblox | [2027] Analytics Data Product Intern | San Mateo, CA, United States | intern | [link](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
 | ◐ 2026-12-17 | Amazon | Data Scientist Intern | Seattle, WA | intern | [link](https://amazon.jobs/en/jobs/10631567/data-scientist) |
 | ◐ 2026-12-17 | Meta | Research Scientist Intern - Multimodal Sensor Foundation Models | Burlingame, CA | intern | [link](https://www.metacareers.com/jobs/1559676779328422) |
 | ◐ 2026-12-16 | Instacart | Data Science PhD Intern | United States - Remote | intern | [link](https://instacart.careers/job/?gh_jid=8488275) |
 | ◐ 2026-12-16 | Amazon | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Boston, MA | intern | [link](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
-| ◐ 🆕 2026-12-16 | Microsoft | Research Intern - Efficient AI | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200071502) |
-| ◐ 🆕 2026-12-16 | Microsoft | Security Research: Internship Opportunities, SPEAR Team | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200069865) |
 | ◐ 2026-12-16 | Microsoft | Research Intern - Efficient AI | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557139312) |
 | ◐ 2026-12-16 | Amazon | NLP Engineer Intern - Artificial General Intelligence | Boston, MA | intern | [link](https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
 | ◐ 2026-12-16 | NVIDIA | PhD Research Intern - Agentic Cybersecurity | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797) |
@@ -2324,22 +2281,17 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-16 | Intel | AI/LLM Engineering PhD Intern | Hillsboro, OR | intern | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233) |
 | ◐ 2026-12-15 | Instacart | Machine Learning Engineer, PhD Intern | United States - Remote | intern | [link](https://instacart.careers/job/?gh_jid=8487902) |
 | ◐ 2026-12-15 | Instacart | Machine Learning PhD Intern, Economics | United States - Remote | intern | [link](https://instacart.careers/job/?gh_jid=8487972) |
-| ◐ 🆕 2026-12-15 | Microsoft | Research Intern - AI GPU Optimization for Inference | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200071344) |
 | ◐ 2026-12-15 | Meta | Research Science Intern - Optimization and ML | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/1209043004893414) |
 | ◐ 2026-12-15 | Meta | Research Scientist Intern - Physical Foundational Model | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/2220426085498247) |
 | ◐ 2026-12-15 | Microsoft | Research Intern - AI GPU Optimization for Inference | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557138831) |
 | ◐ 2026-12-15 | Meta | Research Intern - Machine Perception for Input and Interaction | Sunnyvale, CA | intern | [link](https://www.metacareers.com/jobs/2621256928341063) |
 | ◐ 2026-12-15 | Intel | Agentic AI Graduate Intern - Data Science & Analytics | Hillsboro, OR | intern | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Agentic-AI---Data-Science---Analytics--Graduate-Intern-_JR0290044) |
 | ◐ 2026-12-15 | NVIDIA | Applied Physics ML Research Intern - Summer 2027 | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) |
-| ◐ 🆕 2026-12-14 | Microsoft | Research Intern - Data Accelerator Pathfinding | United States, Oregon, Hillsboro | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200071087) |
-| ◐ 🆕 2026-12-11 | Microsoft | Research Intern - OneDrive and SharePoint | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200070980) |
 | ◐ 2026-12-11 | TikTok | Machine Learning Engineer Intern - TikTok Privacy and Security | San Jose, CA | intern | [link](https://lifeattiktok.com/search/7717552744619428101) |
 | ◐ 2026-12-11 | Meta | Research Scientist Intern - Machine Perception for Input and Interaction | Burlingame, CA | intern | [link](https://www.metacareers.com/jobs/1129574636745960) |
 | ◐ 2026-12-11 | Microsoft | Research Intern - OneDrive - SharePoint | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557136624) |
 | ◐ 2026-12-08 | Samsung | Generative AI Software Engineer Intern | San Jose, CA | intern | [link](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
 | ◐ 2026-12-08 | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ | intern | [link](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) |
-| ◐ 🆕 2026-12-10 | Microsoft | Research Intern - Quantum Error Correction | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200070649) |
-| ◐ 🆕 2026-12-10 | Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | United States, California, Mountain View | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200070769) |
 | ◐ 2026-12-10 | Microsoft | Research Intern - Quantum Error Correction | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557132215) |
 | ◐ 2026-12-10 | Microsoft | Research Intern - Compiler and Runtime Optimization of LLM Inference | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557132582) |
 | ◐ 2026-12-10 | NVIDIA | Research Intern - AI Agent Evaluation and Generation | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) |
@@ -2347,49 +2299,55 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-09 | Meta | Research Scientist Intern - Eye Tracking and Health - PhD | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/2406739783423460) |
 | ◐ 2026-12-09 | Meta | Research Scientist Intern - Exocentric-to-Egocentric Video Generation - PhD | Burlingame, CA | intern | [link](https://www.metacareers.com/jobs/1700962954937243) |
 | ◐ 2026-12-08 | MongoDB | 2027 - AI and People Transformation Intern, NYC | New York City | intern | [link](https://www.mongodb.com/careers/job/?gh_jid=8462940) |
-| ◐ 🆕 2026-12-08 | Activision Blizzard King | Activision 2027 Summer Internships - Physical Health & Safety Data Analytics | Irvine - Blizzard - Blizzard Way | intern | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Irvine---Blizzard---Blizzard-Way/Activision-2027-Summer-Internships---Physical-Health---Safety-Data-Analytics_R028468) |
+| ◐ 2026-12-08 | Snapchat | Research Intern 2027 | Bellevue, Washington | intern | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
 | ◐ 2026-12-08 | Intel | Data Science and Analytics Graduate Intern | Hillsboro, OR | intern | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Data-Science-and-Analytics-Graduate-Intern-New-2027_JR0287857) |
 | ◐ 2026-12-08 | NVIDIA | Research Intern - Monai-Physio | Durham, NC | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436) |
 | ◐ 2026-12-04 | Bloom Energy | MLOps Software Engineer Intern | San Jose, CA | intern | [link](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612) |
 | ◐ 2026-12-04 | Honeywell | Full Stack Data Engineer Co-op | Atlanta, GA | intern | [link](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) |
-| ◐ 2026-12-07 | Snapchat | Research Intern 2027 | Bellevue, Washington | intern | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
-| ◐ 2026-12-07 | Meta | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | intern | [link](https://www.metacareers.com/jobs/1788979895518004) |
 | ◐ 2026-12-03 | Solidigm | AI Software Engineer Intern | Longmont, CO | intern | [link](https://jobs.smartrecruiters.com/Solidigm/744000165085689) |
 | ◐ 2026-11-30 | Solidigm | AI Software Engineer Intern | San Jose, CA | intern | [link](https://jobs.smartrecruiters.com/Solidigm/744000164417609) |
-| ◐ 🆕 2026-12-04 | Microsoft | Research Intern - AI System Architecture Modeling and Performance | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200070031) |
 | ◐ 2026-12-04 | Intel | Research PhD Intern - AI Systems | Hillsboro, OR | intern | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305) |
-| ◐ 🆕 2026-12-03 | Microsoft | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200069869) |
-| ◐ 🆕 2026-12-03 | Microsoft | Research Intern - Cryptography | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200069858) |
-| ◐ 2026-12-03 | Microsoft | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557114605) |
-| ◐ 2026-12-03 | NVIDIA | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933) |
-|  🆕 2026-12-02 | Microsoft | Research Intern - Crypto Agility for Hardware Root of Trust | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200069521) |
+|  2026-12-03 | Microsoft | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557114605) |
+|  2026-12-03 | NVIDIA | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933) |
 |  2026-12-02 | Atlassian | Financial Data Analyst Intern | SF | intern | [link](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job) |
-|  🆕 2026-12-21 | Applied Research Associates | Data Science Intern | Alexandria, VA | intern | [link](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
-|  🆕 2026-12-21 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | intern | [link](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
-|  🆕 2026-12-21 | Motional | Research Engineering Intern - Behaviors | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) |
-|  🆕 2026-12-21 | General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | intern | [link](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) |
-|  🆕 2026-12-01 | Microsoft | Research Intern - Mind Gliders | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200069365) |
-|  🆕 2026-12-01 | Microsoft | Data Science: PhD Internship Opportunities - Redmond | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200052449) |
+|  2026-12-21 | Applied Research Associates | Data Science Intern | Alexandria, VA | intern | [link](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
+|  2026-12-21 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | intern | [link](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
+|  2026-12-21 | Motional | Research Engineering Intern - Behaviors | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8238532003#/8238532003) |
+|  2026-12-21 | General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | intern | [link](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) |
+|  🆕 2026-12-21 | SportsMed Physical Therapy | Data & Reporting Analyst Intern | Glen Rock, NJ | intern | [link](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply) |
+|  🆕 2026-12-21 | Henry Ford Health | College Intern Data Analytics | Troy, MI | intern | [link](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686) |
+|  🆕 2026-12-21 | Motional | Research Engineer Intern - PhD, Infrastructure | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8240747003#/8240747003) |
+|  🆕 2026-12-21 | Motional | Research Engineering Intern - Actions, Motion Planning | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8240164003#/8240164003) |
+|  🆕 2026-12-21 | The Wonderful Company | CSR Intern - Health and Wellness Data and Analytics | Shafter, CA | intern | [link](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968) |
+|  🆕 2026-12-21 | GEICO | AI Applied Research & Machine Learning Intern | Palo Alto, CA | intern | [link](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025) |
+|  🆕 2026-12-21 | Port Authority NY NJ | Business & Data Analytics Intern | NYC | intern | [link](https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false) |
+|  🆕 2026-12-21 | Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | intern | [link](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
+|  🆕 2026-12-21 | Nissan | Customer Loyalty Data Analytics Intern | Franklin, TN | intern | [link](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) |
+|  🆕 2026-12-21 | Motional | Research Engineer Intern - Infrastructure, ML Evaluation | Boston, MA | intern | [link](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) |
+|  🆕 2026-12-21 | Corbion | Data Lab Intern | Lenexa, KS | intern | [link](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) |
+|  🆕 2026-12-21 | Synopsys | AI for Power and Ground Design Intern | Sunnyvale, CA | intern | [link](https://synopsys.avature.net/careers/JobDetail/20154) |
+|  🆕 2026-12-21 | Tapestry | AI PhD Resident - Grid Planning & Expansion | Mountain View, CA | intern | [link](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994308002) |
+|  🆕 2026-12-21 | Echo Neurotechnologies | Machine Learning Intern | SF | intern | [link](https://job-boards.greenhouse.io/echo/jobs/4552580009) |
+|  🆕 2026-12-21 | Ryder System | AI Intern | Florida | intern | [link](https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323) |
+|  🆕 2026-12-21 | Samsung | Sales Data Analyst Intern | Plano, TX | intern | [link](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
+|  🆕 2026-12-21 | Acuity | Data & Business Analyst Intern | Atlanta, GA | intern | [link](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) |
 |  2026-12-01 | Meta | Research Scientist Intern - Multimodal Agentic Post-Training | Menlo Park, CA | intern | [link](https://www.metacareers.com/jobs/4748097332169551) |
 |  2026-12-01 | Meta | Research Scientist Intern - Applied Perception Science | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/1416472113892601) |
 |  2026-12-01 | Microsoft | Research Intern - Mind Gliders | Cambridge, MA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557109739) |
-|  2026-11-30 | Datadog | Research Science Intern (PhD) | New York, New York, USA | intern | [link](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
 |  2026-11-30 | Netflix | Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027 | Los Gatos, California, United States of America | intern | [link](https://explore.jobs.netflix.net/careers/job/790319819644) |
 |  2026-11-30 | Netflix | Machine Learning/AI Scientist Intern (PhD), Summer 2027 | Los Gatos, California, United States of America | intern | [link](https://explore.jobs.netflix.net/careers/job/790319819645) |
+|  2026-11-30 | Datadog | Research Science Intern (PhD) | New York, New York, USA | intern | [link](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
 |  2026-11-30 | Meta | Research Scientist Intern - AI Core Machine Learning | NYC | intern | [link](https://www.metacareers.com/jobs/2725531314532977) |
 |  2026-11-29 | Meta | Research Scientist Intern - PyTorch On-Device - PhD | Menlo Park, CA | intern | [link](https://www.metacareers.com/jobs/1446699654285629) |
 |  2026-11-23 | Contoro | Robotics Software Engineer Intern - Autonomy - Automation | Austin, TX | intern | [link](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434/application?embed=true) |
-|  🆕 2026-12-17 | Microsoft | Applied Science: PhD Internship Opportunities - Multiple Locations | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200053343) |
+|  2026-11-26 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557097217) |
+|  2026-11-26 | TikTok | Machine Learning Engineer Intern - PhD | Seattle, WA | intern | [link](https://lifeattiktok.com/search/7712192759532357893) |
 |  2026-12-19 | Redwood Research | Empirical Research Intern | Berkeley, CA | intern | [link](https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true) |
 |  2026-12-19 | Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA | intern | [link](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
 |  2026-12-19 | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/293527) |
-|  2026-11-26 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557097217) |
-|  2026-11-26 | TikTok | Machine Learning Engineer Intern - PhD | Seattle, WA | intern | [link](https://lifeattiktok.com/search/7712192759532357893) |
-|  🆕 2026-11-25 | Microsoft | Research Intern - CXL Memory | United States, California, Mountain View | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200068734) |
-|  🆕 2026-11-25 | Microsoft | Research Intern - Memory Pathfinding | United States, California, Mountain View | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200068737) |
-|  🆕 2026-11-25 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200068907) |
-|  2026-12-16 | Meta | Robotics Intern | Menlo Park, CA | intern | [link](https://www.metacareers.com/jobs/1019098644606906) |
 |  2026-11-23 | Meta | Research Scientist Intern - Spatial-temporal Consistent 4D Generation | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/2357948038329505) |
+|  2026-12-16 | Meta | Robotics Intern | Menlo Park, CA | intern | [link](https://www.metacareers.com/jobs/1019098644606906) |
+|  2026-11-22 | Snapchat | 2027 Generative Media Research Intern | Los Angeles, California | intern | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179) |
 |  2026-12-18 | Pika | Growth Analytics Intern, Applied AI | Palo Alto HQ | intern | [link](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) |
 |  2026-12-18 | Corsair | Data Scientist Intern | Milpitas, CA | intern | [link](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) |
 |  2026-12-18 | Barracuda Networks | Marketing Data Intern | Campbell, CA | intern | [link](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false) |
@@ -2415,7 +2373,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | Tesla | Computer Vision Engineer Intern - Cell Qualification | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/293236) |
 |  2026-12-18 | American Family Insurance Group | Enterprise Data Intern - Enablement, Service & Support | Madison, WI | intern | [link](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1) |
 |  2026-12-18 | Santander | Data & Analytics Intern | Boston, MA | intern | [link](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
-|  2026-11-21 | Snapchat | 2027 Generative Media Research Intern | Los Angeles, California | intern | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179) |
 |  2026-12-17 | University of Phoenix | Data Engineer Intern | Remote in USA | intern | [link](https://uop.avature.net/careers/JobDetail/26122) |
 |  2026-12-17 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI | intern | [link](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
 |  2026-12-17 | Paccar | Data Analyst Intern | McKinney, TX | intern | [link](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
@@ -2432,6 +2389,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-17 | Dominion Energy | Data Platform Engineer Intern | Richmond, VA | intern | [link](https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors) |
 |  2026-12-17 | Honeywell | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC | intern | [link](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200) |
 |  2026-12-17 | Hitachi | Industrial VLM & Knowledge AI Intern | Novi, MI | intern | [link](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118) |
+|  🆕 2026-12-17 | WEG | Application Engineer Intern | Duluth, GA | intern | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106) |
 |  2026-12-14 | HoYoverse | Pretraining Infrastructure Researcher Intern | Mountain View, CA | intern | [link](https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true) |
 |  2026-12-14 | Mistral AI | Applied Scientist Intern | Palo Alto, CA | intern | [link](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e/application?embed=true) |
 |  2026-12-16 | WPS Health Solutions | Data Analyst Intern | Madison, WI | intern | [link](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
@@ -2504,7 +2462,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-14 | Commonwealth of Massachusetts | GIS Data Analyst Co-op | Boston, MA | intern | [link](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TQ) |
 |  2026-12-14 | Snap | Machine Learning Engineer Intern | LA | intern | [link](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) |
 |  2026-12-13 | Connelly Partners | Data & Analytics Intern | Boston, MA | intern | [link](https://connellypartners.bamboohr.com/careers/223/) |
+|  🆕 2026-12-13 | United Imaging Healthcare | AI Engineer Intern | Bellevue, WA | intern | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450) |
 |  2026-12-10 | Amazon | Applied Scientist Intern | Seattle, WA | intern | [link](https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting) |
+|  🆕 2026-12-12 | Pennon | Data Analytics Intern | Harrisburg, PA | intern | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683) |
 |  2026-12-08 | Amazon | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev | Seattle, WA | intern | [link](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) |
 |  2026-12-11 | BioMarin | Data Management Science Intern | Remote in USA | intern | [link](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
 |  2026-12-11 | Komatsu | Data Science Intern | Warrendale, PA | intern | [link](https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors) |
@@ -2582,7 +2542,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | Redapt | Artificial Intelligence Intern - AI | Las Vegas, NV | intern | [link](https://job-boards.greenhouse.io/redapt/jobs/5507059008) |
 |  2026-12-09 | Mass General Brigham | Digital Research AI Co-op | Somerville, MA | intern | [link](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Digital-Research-AI-Co-op_RQ4083676) |
 |  2026-12-09 | Propio Language Services | Data Analytics Intern | Overland Park, KS | intern | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158) |
-|  2026-12-08 | Waymo | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, California | intern | [link](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
+| 🔥 🆕 2026-12-08 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Mountain View, California | intern | [link](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 |  2026-12-08 | Woven | Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion | Palo Alto, CA | intern | [link](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply) |
 |  2026-12-08 | Axcelis Technologies | Data Scientist Co-op | Beverly, MA | intern | [link](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184) |
 |  2026-12-08 | National Life | Data Science Intern - Summer 2027 | Montpelier, VT | intern | [link](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
@@ -2600,20 +2560,13 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | Lilly USA | AI PhD Discovery Data Science Intern - AI&R PhD Discovery Data Science Internship | Indianapolis, IN | intern | [link](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761) |
 |  2026-12-07 | Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | intern | [link](https://careers.withwaymo.com/jobs?gh_jid=8458009) |
 |  2026-12-07 | KLA | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA | intern | [link](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389) |
-|  2026-12-07 | State of North Carolina | Recovery Court Data Support Intern | North Carolina | intern | [link](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Recovery-Court-Data-Support_JR-129901) |
-|  2026-12-07 | State of North Carolina | Groundwater Quality Data & Visualization Intern | Raleigh, NC | intern | [link](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) |
 |  2026-12-07 | State of North Carolina | Economic Research Intern | North Carolina | intern | [link](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894) |
 |  2026-12-07 | Robert Bosch Venture Capital | AI for Embedded System Intern | Pittsburgh, PA | intern | [link](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) |
 |  2026-12-07 | Intuitive Surgical | Computer Vision Engineer Intern | Sunnyvale, CA | intern | [link](https://jobs.smartrecruiters.com/Intuitive/744000165830379) |
-|  2026-12-07 | STV | Data Analyst Intern | SF | intern | [link](https://stvinc.wd5.myworkdayjobs.com/stv/job/Montgomery-Street-San-Francisco-California/Data-Analyst-Intern---Spring-2027_JR6607-1) |
-|  2026-12-07 | PNC Financial Services | Data, Modeling, and Analytics Intern - Modeling | Tysons, VA | intern | [link](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) |
 |  2026-12-07 | iCapital Network | Data Governance Intern - Engineering and Analytics | NYC | intern | [link](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) |
 |  2026-12-07 | XPENG Motors | Research Scientist Intern - Multiple Teams | Santa Clara, CA | intern | [link](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) |
 |  2026-12-07 | AeroVironment | Data Analytics and GenAI Intern | Albuquerque, NM | intern | [link](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
 |  2026-12-07 | AeroVironment | Data Analytics and Generative AI Intern | Simi Valley, CA | intern | [link](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
-|  2026-12-07 | GRVTY | AI Scientist Intern | Cambridge, MA | intern | [link](https://job-boards.greenhouse.io/grvty/jobs/4538647009) |
-|  2026-12-07 | ASML | Data Engineer Co-op Intern | San Diego, CA | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239) |
-|  2026-12-07 | Northrop Grumman | AI and Data Analyst Intern | Falls Church, VA | intern | [link](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
 |  2026-12-07 | Underwriters Laboratories | Data Science Intern | Remote in USA | intern | [link](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) |
 |  2026-12-07 | Bristol Myers Squibb | Spatial Omics Data Platform & AI Agents Intern | Cambridge, MA | intern | [link](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335) |
 |  2026-12-07 | CNX Resources | AI Intern | Canonsburg, PA | intern | [link](https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630) |
@@ -2621,12 +2574,17 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-07 | Lilly USA | Advanced Intelligence PhD Agentic AI for Manufacturing Intern | Indianapolis, IN | intern | [link](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Agentic-AI-for-Manufacturing-Internship_R-116772) |
 |  2026-12-07 | Lilly USA | Embodied AI Engineer Intern - Advanced Intelligence - Real-World Manufacturing | Indianapolis, IN | intern | [link](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Embodied-AI-for-Real-World-Manufacturing-Internship_R-116771) |
 |  2026-12-07 | Snap | Research Intern | Bellevue, WA | intern | [link](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Research-Intern---UMAP-2027_H127RI) |
-|  🆕 2026-12-21 | Marsh | Government Health Consulting Financial Intern | Seattle, WA | intern | [link](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
-|  🆕 2026-12-21 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | intern | [link](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 |  2026-12-06 | Solventum | Data Science Intern | Eagan, MN | intern | [link](https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929) |
 |  2026-12-06 | RTX | Statistics & Data Analytics Intern | East Hartford, CT | intern | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) |
-|  🆕 2026-12-01 | Microsoft | Applied Science: PhD Internship Opportunities, Turing | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200064449) |
-| 🔥 🆕 2026-12-01 | Microsoft | Applied Scientist: Internship Opportunities, Turing | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200064446) |
+|  2026-12-21 | Marsh | Government Health Consulting Financial Intern | Seattle, WA | intern | [link](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
+|  2026-12-21 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | intern | [link](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
+|  🆕 2026-12-21 | Centific | Technical Intern - Masters or PhD | Remote in USA | intern | [link](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD-_JR108563-1) |
+|  🆕 2026-12-21 | Kelvion | People Analytics Intern | Catoosa, OK | intern | [link](https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949) |
+|  🆕 2026-12-21 | Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | intern | [link](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) |
+|  🆕 2026-12-21 | Insulet | Product Analytics Intern | Texas | intern | [link](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) |
+|  🆕 2026-12-21 | Western Midstream | Operations Intern | Longmont, CO | intern | [link](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
+|  🆕 2026-12-21 | Nuro | Scenario Reconstruction Intern | Mountain View, CA | intern | [link](https://nuro.ai/careersitem?gh_jid=8470431) |
+|  🆕 2026-12-21 | Self-Help Credit Union | Clean Energy Impact Intern | Durham, NC | intern | [link](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595) |
 |  2026-12-05 | TerraPower | Operations Technical Data Intern | Everett, WA | intern | [link](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 |  2026-12-05 | Preference Model | Research Fellow - Alignment & Safety | SF | intern | [link](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true) |
 |  2026-12-05 | Seven Research | Machine Learning Engineer Intern | NYC | intern | [link](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
@@ -2635,13 +2593,11 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-04 | McKinstry | AI Intern | Seattle, WA | intern | [link](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
 |  2026-12-04 | Jones Lang LaSalle | Data Analytics Intern | Atlanta, GA | intern | [link](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
 |  2026-12-04 | Bloom Nutrition | Influencer Marketing Data Analyst Intern | Austin, TX | intern | [link](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429) |
-|  2026-12-04 | North Carolina's Electric Cooperatives | Data Analyst Intern | Raleigh, NC | intern | [link](https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354) |
 |  2026-12-04 | RaceTrac | Data Governance Intern | Atlanta, GA | intern | [link](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 |  2026-12-04 | Parsons | Data Science Intern | Huntsville, AL | intern | [link](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) |
 |  2026-12-04 | Bloom Energy | Data Science Intern - Edge AI / Model Optimization - Master's/PhD | San Jose, CA | intern | [link](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614) |
 |  2026-12-04 | General Motors | AI Acceleration Engineering Intern | Warren, MI | intern | [link](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048) |
 |  2026-12-04 | Code Metal | Research Intern - Formal Methods | Boston, MA | intern | [link](https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad/application?embed=true) |
-|  2026-12-04 | Lazard | Data Governance Intern | NYC | intern | [link](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
 |  2026-12-04 | Tactile Medical | Data Analytics Intern - Enablement | Minneapolis, MN | intern | [link](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
 |  2026-12-04 | USAFacts | Graduate Research and Data Analyst Intern | Bellevue, WA | intern | [link](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) |
 |  2026-12-04 | Honeywell | Data Science Engineer PhD Co-op | Atlanta, GA | intern | [link](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328) |
@@ -2655,10 +2611,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI | intern | [link](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1) |
 |  2026-12-03 | Mill | Data Infrastructure Intern - Spring 2027 | San Bruno, CA | intern | [link](https://job-boards.greenhouse.io/mill/jobs/4760480005) |
 |  2026-12-03 | Life Time | Machine Learning Intern | United States | intern | [link](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181) |
-|  2026-12-03 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | intern | [link](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
-|  2026-12-03 | General Dynamics Information Technology | Technical Writer / Data Analytics Analyst Intern | Bossier City, LA | intern | [link](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) |
 |  2026-12-03 | Arkansas Blue Cross | Data Engineer Intern | Little Rock, AR | intern | [link](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) |
-|  2026-12-03 | Cambridge Associates | Data Science & AI Engineer Intern | Boston, MA | intern | [link](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) |
 |  2026-12-03 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | intern | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) |
 |  2026-12-03 | Hewlett Packard Enterprise | Research Associate Intern | Milpitas, CA | intern | [link](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930) |
 |  2026-12-03 | Alexander Group | Associate Commercial Data Scientist Intern | NYC | intern | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194) |
@@ -2686,7 +2639,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-01 | W.W. Grainger | Applied Machine Learning Intern - Applied Machine Learning | Chicago, IL | intern | [link](https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors) |
 |  2026-12-01 | Moloco | Machine Learning Engineer Intern | Seattle, WA | intern | [link](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 |  2026-12-01 | W.W. Grainger | Data Science Intern | Lake Forest, IL | intern | [link](https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors) |
-|  2026-12-01 | State of Wisconsin Investment Board | Data Scientist Intern | Madison, WI | intern | [link](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) |
 |  2026-12-01 | Shamrock Foods Company | Data Analytics Engineer Intern | Phoenix, AZ | intern | [link](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
 |  2026-12-01 | Texas Instruments | Machine Learning Research Engineer Intern - Kilby Labs | Dallas, TX | intern | [link](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328) |
 |  2026-12-01 | Toyota Research Institute | Research Scientist Intern - Human-Scale Mobility | Los Altos, CA | intern | [link](https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply) |
@@ -2758,6 +2710,15 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-24 | Camping World | AI Intern | Chicago, IL | intern | [link](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088) |
 |  2026-11-24 | HighTower Advisors | Enterprise Data Governance and Operations Intern | Chicago, IL | intern | [link](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |
 |  2026-11-24 | ASRC Federal | Business Systems Development & Data Integration Intern | Aberdeen Proving Ground, MD | intern | [link](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059) |
+|  2026-11-23 | JP Morgan Chase | Applied AI Intern - HR CDAO | NYC | intern | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) |
+|  2026-11-23 | Capital Technology Group | Data Engineering and Data Science Intern | Silver Spring, MD | intern | [link](https://boards.greenhouse.io/capitaltg/jobs/5307074007) |
+|  2026-11-23 | Samsung Research America | PhD Intern - AI Research | Mountain View, CA | intern | [link](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955762002) |
+|  2026-11-23 | The Toro Company | Data Science Intern | Bloomington, MN | intern | [link](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932) |
+|  2026-11-23 | Analog Devices | Robot Learning Engineer Intern | San Jose, CA | intern | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543) |
+|  2026-11-23 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern | Indianapolis, IN | intern | [link](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
+|  2026-11-23 | Servco | Summer Intern - Vehicle Data | Honolulu, HI | intern | [link](https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Vehicle-Data_R4085) |
+|  2026-11-23 | National Laboratory of the Rockies | Graduate Student Intern - Commercial Vehicle Logistics and Data Science | Golden, CO | intern | [link](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649) |
+|  2026-11-23 | Samsung | Data Engineer Intern | Plano, TX | intern | [link](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374) |
 |  2026-12-16 | Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN | intern | [link](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
 |  2026-12-16 | PHI Air Medical | Safety (HSEQ) Intern | Phoenix, AZ | intern | [link](https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619) |
 |  2026-12-16 | Roche | Digital Pathology Intern | Santa Clara, CA | intern | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718) |
@@ -2770,16 +2731,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-16 | Port Authority NY NJ | Summer Intern - Strategic Analysis & Forecasting | NYC | intern | [link](https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false) |
 |  2026-12-16 | Johnson & Johnson | Postdoctoral Scientist Post Doc Intern - Real-World Evidence | Cambridge, MA | intern | [link](https://jj.wd5.myworkdayjobs.com/JJ/job/Cambridge-Massachusetts-United-States-of-America/Post-Doc--Real-World-Evidence_R-114867-1) |
 |  2026-12-16 | Ohiohealth | Customer Insights Intern | Ohio | intern | [link](https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438) |
-|  2026-11-23 | JP Morgan Chase | Applied AI Intern - HR CDAO | NYC | intern | [link](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) |
-|  2026-11-23 | Capital Technology Group | Data Engineering and Data Science Intern | Silver Spring, MD | intern | [link](https://boards.greenhouse.io/capitaltg/jobs/5307074007) |
-|  2026-11-23 | Samsung Research America | PhD Intern - AI Research | Mountain View, CA | intern | [link](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955762002) |
-|  2026-11-23 | The Toro Company | Data Science Intern | Bloomington, MN | intern | [link](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932) |
-|  2026-11-23 | Analog Devices | Robot Learning Engineer Intern | San Jose, CA | intern | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543) |
-|  2026-11-23 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern | Indianapolis, IN | intern | [link](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
-|  2026-11-23 | Servco | Summer Intern - Vehicle Data | Honolulu, HI | intern | [link](https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Vehicle-Data_R4085) |
-|  2026-11-23 | National Laboratory of the Rockies | Graduate Student Intern - Commercial Vehicle Logistics and Data Science | Golden, CO | intern | [link](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649) |
-|  2026-11-23 | Samsung | Data Engineer Intern | Plano, TX | intern | [link](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374) |
-|  2026-11-21 | Kentucky Science and Technology Corporation | Data Management Intern | Lexington, KY | intern | [link](https://thekentuckyscienceandtechnologycorporation.applytojob.com/apply/ISJX57K0S9/Data-Management-Intern) |
 |  2026-12-15 | WSP | GIS Intern | Lakewood, CO | intern | [link](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961) |
 |  2026-12-15 | WSP | Advanced Energy Intern | Clifton Park, NY | intern | [link](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952) |
 |  2026-12-15 | M&T Bank | Corporate Summer Internship Program - Mortgage Servicing Analytics Intern | Amherst, NY | intern | [link](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) |
@@ -2841,13 +2792,10 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | Amgen | R&D Business Insights & Performance Intern | Remote in USA | intern | [link](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375) |
 |  2026-12-08 | Philo Labs | Member of Technical Staff Intern | SF | intern | [link](https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true) |
 |  2026-12-08 | Paccar | Product & Market Intelligence Intern | Renton, WA | intern | [link](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors) |
-|  2026-12-07 | RAVE Aerospace | Engineering Analytics Intern | Brea, CA | intern | [link](https://apply.workable.com/raveaerospace/j/181611F66A/apply) |
 |  2026-12-07 | Vertex Pharmaceuticals | Statistical Programming Intern - Statistical Programming | Boston, MA | intern | [link](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411) |
 |  2026-12-07 | AbbVie | RDQA External Partner Oversight Intern | North Chicago, IL | intern | [link](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
-|  2026-12-07 | State of North Carolina | Environmental Science Intern | North Carolina | intern | [link](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) |
 |  2026-12-07 | State of North Carolina | Geographic Information System Intern | North Carolina | intern | [link](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706) |
 |  2026-12-07 | State of North Carolina | Geographic Information System Technician Intern | North Carolina | intern | [link](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
-|  2026-12-07 | Maersk | Insights & Analytics Intern | Santa Fe Springs, CA | intern | [link](https://maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969-2) |
 |  2026-12-07 | Bland & Associates | Accounting & MIS Intern | Omaha, NE | intern | [link](https://blandandassociates.bamboohr.com/careers/86/) |
 |  2026-12-07 | Bristol Myers Squibb | Deep Learning & Foundation Models for Drug Discovery Intern | Cambridge, MA | intern | [link](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297) |
 |  2026-12-07 | ArchWell Health | Medical Economics Intern | Nashville, TN | intern | [link](https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30583) |
@@ -2911,12 +2859,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-23 | Servco | Summer Intern - Digital Solutions | Honolulu, HI | intern | [link](https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Digital-Solutions_R4075) |
 |  2026-11-23 | ASRC Federal | Knowledge Management Intern | Aberdeen Proving Ground, MD | intern | [link](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982) |
 | ◐ 2026-11-30 | NVIDIA | Deep Learning Software Engineer New Grad - Inference and Model Optimization | Remote in USA | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) |
+| ◐ 🆕 2026-12-21 | NVIDIA | Postdoctoral Researcher New Grad - Quantum Simulation and AI Research | Austin, TX | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089) |
 | ◐ 2026-12-18 | Good Apple | Data Analyst | NYC | new-grad | [link](https://goodapple.applytojob.com/apply/Z8TdorkT0r/Data-Analyst) |
 | ◐ 2026-12-18 | NVIDIA | Developer Technology Engineer New Grad - AI | Salt Lake City, UT | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | ◐ 2026-12-17 | Mistral AI | AI Scientist - Recursive Self-Improvement | Palo Alto, CA | new-grad | [link](https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d/application?embed=true) |
 | ◐ 2026-12-17 | TikTok | Research Engineer Graduate - Privacy Innovation Lab | San Jose, CA | new-grad | [link](https://lifeattiktok.com/search/7720069798315804933) |
 | ◐ 2026-12-16 | NVIDIA | Research Scientist - Robotics Research | Seattle, WA | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792) |
 | ◐ 2026-12-16 | NVIDIA | Research Scientist - LLM and Foundation Model | Santa Clara, CA | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
+| ◐ 2026-12-16 | Adobe | Research Scientist New Grad | San Jose, CA | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | ◐ 2026-12-15 | Roblox | [2027] Machine Learning Engineer, Early Career | San Mateo, CA, United States | new-grad | [link](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | ◐ 2026-12-15 | Adobe | 2027 University Graduate - Research Scientist/Engineer | San Jose, CA | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173593) |
 | ◐ 2026-12-15 | NVIDIA | Research Scientist New Grad - Autonomous Systems and Physical AI Research | Canada | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1) |
@@ -2924,21 +2874,23 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-10 | Roblox | [2027] Data Scientist - PhD Early Career - Economy | San Mateo, CA, United States | new-grad | [link](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) |
 | ◐ 2026-12-09 | Qualcomm | Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering | Santa Clara, CA | new-grad | [link](https://qualcomm.eightfold.ai/careers/job/446720702341) |
 | ◐ 2026-12-08 | ByteDance | Research Scientist New Grad - Multiple Teams | San Jose, CA | new-grad | [link](https://jobs.bytedance.com/en/position/7716613823698241797/detail) |
-| ◐ 2026-12-07 | Adobe | Research Scientist New Grad | San Jose, CA | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587) |
-| ◐ 2026-12-07 | Adobe | Research Scientist/Engineer | Seattle, WA | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) |
+|  2026-12-07 | Adobe | Research Scientist/Engineer | Seattle, WA | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) |
 |  2026-12-03 | Monarch Quantum | Robotics Software Engineer | San Diego, CA | new-grad | [link](https://apply.workable.com/monarch-quantum/j/A4277C493D/apply) |
 |  2026-11-30 | Chewy | Software Engineer 2 | Boston, MA | new-grad | [link](https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-II_R31648-1) |
+|  🆕 2026-12-22 | Verisk | Data Analyst - Commercial Property Insurance Programs | Jersey City, NJ | new-grad | [link](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278) |
 |  2026-12-02 | Amazon | Member of Technical Staff - Frontier AI & Robotics | United States | new-grad | [link](https://amazon.jobs/en/jobs/10618478/member-of-technical-staff-frontier-ai-robotics-far) |
 |  2026-12-02 | Adobe | Machine Learning Engineer New Grad | San Jose, CA | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575) |
 |  2026-12-02 | Adobe | Research Scientist/Engineer New Grad | SF | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600) |
 |  2026-12-02 | Adobe | Research Scientist/Engineer New Grad | San Jose, CA | new-grad | [link](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) |
-|  🆕 2026-12-21 | State of Georgia | Data Engineer 1 | Atlanta, GA | new-grad | [link](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) |
-|  🆕 2026-12-21 | Trane Technologies | Accelerated Development Program - AI & Analytics | Davidson, NC | new-grad | [link](https://careers.tranetechnologies.com/global/en/job/JR-7594) |
-|  🆕 2026-12-21 | Elliott Davis | Associate Data Engineer | Nashville, TN | new-grad | [link](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
-|  🆕 2026-12-21 | Lilly USA | Associate Director – Digital/Data Lead | Houston, TX | new-grad | [link](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Houston-TX/Associate-Director---Digital-Data-Lead_R-117051) |
-|  🆕 2026-12-21 | Greenwood Village South | Data Engineering Associate | Des Moines, IA | new-grad | [link](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985) |
+|  2026-12-21 | State of Georgia | Data Engineer 1 | Atlanta, GA | new-grad | [link](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) |
+|  2026-12-21 | Trane Technologies | Accelerated Development Program - AI & Analytics | Davidson, NC | new-grad | [link](https://careers.tranetechnologies.com/global/en/job/JR-7594) |
+|  2026-12-21 | Elliott Davis | Associate Data Engineer | Nashville, TN | new-grad | [link](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
+|  2026-12-21 | Lilly USA | Associate Director – Digital/Data Lead | Houston, TX | new-grad | [link](https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Houston-TX/Associate-Director---Digital-Data-Lead_R-117051) |
+|  2026-12-21 | Greenwood Village South | Data Engineering Associate | Des Moines, IA | new-grad | [link](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985) |
+|  🆕 2026-12-21 | PURIS | Business Intelligence Developer | Minneapolis, MN | new-grad | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
+|  🆕 2026-12-21 | CapTech Consulting | Data Engineering Associate Consultant | Philadelphia, PA | new-grad | [link](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097) |
+|  🆕 2026-12-21 | Churchill Downs | Junior Data Analyst | Louisville, KY | new-grad | [link](https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors) |
 |  2026-12-01 | TikTok | Data Scientist Graduate - Product | San Jose, CA | new-grad | [link](https://lifeattiktok.com/search/7714180602812221701) |
-|  2026-11-25 | XPENG Motors | Software Engineer New Grad - Computing Platform | Santa Clara, CA | new-grad | [link](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) |
 |  2026-12-20 | Gartner | Associate Data Analyst | Stamford, CT | new-grad | [link](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838) |
 |  2026-12-20 | FirstEnergy | Data Analyst 1/2 - Supply Chain Analytics | Akron, OH | new-grad | [link](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286) |
 |  2026-12-20 | Actively AI | Applied Research Engineer New Grad | NYC | new-grad | [link](http://www.actively.ai/careers?gh_jid=5516477008) |
@@ -2951,7 +2903,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | WME Express | Vehicle Robotics Data Collection Operator | San Carlos, CA | new-grad | [link](https://wmeexpress.applytojob.com/apply/fzKr1yQAwb/Vehicle-Data-Collection-Operator) |
 |  2026-12-18 | Fortegra | Junior Data Analyst | Jacksonville, FL | new-grad | [link](https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b) |
 |  2026-12-18 | The Home Depot | Data Engineer 2 | Atlanta, GA | new-grad | [link](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437) |
-|  🆕 2026-12-18 | Palisade Research | Research Associate | Berkeley, CA | new-grad | [link](https://jobs.ashbyhq.com/palisade-research/6fb3f2f3-8975-4d85-ba5e-0255a8eededf/application?embed=true) |
+|  2026-12-18 | Palisade Research | Research Associate | Berkeley, CA | new-grad | [link](https://jobs.ashbyhq.com/palisade-research/6fb3f2f3-8975-4d85-ba5e-0255a8eededf/application?embed=true) |
 |  2026-12-17 | NationsBenefits | Data Engineer 1 | Plantation, FL | new-grad | [link](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) |
 |  2026-12-17 | ABC Fitness | Data Conversion Analyst | Remote in USA | new-grad | [link](https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696) |
 |  2026-12-17 | Genentech | Machine Learning Scientist - Frontier Research, AI for Drug Discovery | NYC | new-grad | [link](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) |
@@ -2964,6 +2916,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-17 | Triumph Labs | Data Engineer | SF | new-grad | [link](https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true) |
 |  2026-12-17 | UCSF | Research Data Analyst | SF | new-grad | [link](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12360) |
 |  2026-12-17 | Auto-Owners Insurance | Business Intelligence Developer | Lansing, MI | new-grad | [link](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099) |
+|  2026-12-17 | Tyson Foods | Data Engineer 1 | Springdale, AR | new-grad | [link](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358) |
 |  2026-12-17 | Goaly | AI Infra Engineer New Grad | Palo Alto, CA | new-grad | [link](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true) |
 |  2026-12-17 | Wawa | Associate Data Engineer | United States | new-grad | [link](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072) |
 |  2026-12-16 | Analytical Mechanics Associates | Data Analyst | Indiana | new-grad | [link](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Remote---Indiana/Data-Analyst_R-100886) |
@@ -3028,19 +2981,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | Koch Industries | Business Data Analyst | Wichita, KS | new-grad | [link](https://koch.avature.net/en_US/careers/JobDetail/198926) |
 |  2026-12-08 | Mass General Brigham | Data Analyst 1 | Boston, MA | new-grad | [link](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Boston-MA/Data-Analyst-I_RQ4086770-1) |
 |  2026-12-08 | Procter & Gamble | Hair Care Technical Methods Data Engineer | Mason, OH | new-grad | [link](https://pg.wd5.myworkdayjobs.com/1000/job/MASON-BUS-AND-INNOVATION-CTR/Hair-Care-Technical-Methods-Data-Engineer--PhD_R000162440) |
-|  2026-12-07 | Bank of Montreal | Data Analyst New Grad | Chicago, IL | new-grad | [link](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083) |
-|  2026-12-07 | MassMutual Ascend | AI Engineer | Boston, MA | new-grad | [link](https://massmutual.wd1.myworkdayjobs.com/MMCareers/job/Springfield-MA/AI-Engineer-Associate_R20724) |
-|  2026-12-07 | WSP | Data Scientist - Data Science | SF | new-grad | [link](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100692) |
-|  2026-12-07 | Centene | Context Data Analyst 1 | Pennsylvania | new-grad | [link](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1) |
-|  2026-12-07 | Trilon Group | Data Specialist | Baton Rouge, LA | new-grad | [link](https://trilongroup.pinpointhq.com/en/postings/44a74917-03ed-4a47-9c40-8b8a41b4f83b?ats=pinpointhq) |
 |  2026-12-07 | Armstrong World Industries | Junior Data Analyst | Lancaster, PA | new-grad | [link](https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors) |
 |  2026-12-07 | AstraZeneca | Research and Development Graduate Programme - R&D - Data Sciences & AI | Cambridge, MA | new-grad | [link](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958) |
-|  2026-12-07 | Machina Cognita Technologies | Junior Machine Learning Engineer | Carlsbad, CA | new-grad | [link](https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true) |
 |  2026-12-07 | Deluxe | Associate Data Engineer | Atlanta, GA | new-grad | [link](https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD) |
-|  2026-12-07 | Ascension | Data Quality Analyst | Wichita, KS | new-grad | [link](https://jobs.ascension.org/us/en/job/34021) |
 |  2026-12-07 | Southern Company | Data Analyst - Transmission Data Analytics | Birmingham, AL | new-grad | [link](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23087) |
-|  🆕 2026-12-21 | Eversource Energy | Associate Analyst - Project Controls, Risk Management | Hooksett, NH | new-grad | [link](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010) |
 |  2026-12-06 | GlobalFoundries | Systems Engineer | Richardson, TX | new-grad | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084) |
+|  2026-12-21 | Eversource Energy | Associate Analyst - Project Controls, Risk Management | Hooksett, NH | new-grad | [link](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hooksett-NH/Associate-Analyst--Project-Controls--Risk-Management--Hybrid-Schedule-_R-033010) |
+|  🆕 2026-12-21 | Omnicom Group | Digital Analytics Associate | NYC | new-grad | [link](https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Associate--Analytics_R20776) |
+|  🆕 2026-12-21 | Westinghouse Electric Company | Chemistry Technician - Nuclear | Wadsworth, TX | new-grad | [link](https://careers.westinghousenuclear.com/WECTEC_Staffing/job/Wadsworth-Chemistry-Technician-TX-77483/1460539100/?ats=successfactors) |
 |  2026-12-05 | Abaka AI | Researcher - AI for Science | Mountain View, CA | new-grad | [link](https://jobs.ashbyhq.com/abaka.ai/b98c5e70-8dc8-4879-8400-08f629b107c5/application?embed=true) |
 |  2026-12-04 | Flagship Pioneering | AI Research Scientist | Cambridge, MA | new-grad | [link](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002) |
 |  2026-12-04 | University of Chicago | Data Science Associate | Chicago, IL | new-grad | [link](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901) |
@@ -3063,6 +3011,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-02 | Air | Data Engineer | Pittsburgh, PA | new-grad | [link](https://job-boards.greenhouse.io/air/jobs/4531343009) |
 |  2026-12-02 | Marcus Thomas | Associate Data Engineer | Cleveland, OH | new-grad | [link](https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92) |
 |  2026-12-02 | SpaceX | AI Tutor – Maltese | Remote in USA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8946178002) |
+|  🆕 2026-12-02 | JSL Technologies | Sustainment Data Science & Analysis Support | San Diego, CA | new-grad | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702232) |
 |  2026-12-01 | ITC Federal | Data Scientist | Springfield, VA | new-grad | [link](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false) |
 |  2026-12-01 | Booz Allen | Data Scientist Junior | Quantico, VA | new-grad | [link](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560) |
 |  2026-12-01 | Cone Health | Data Analyst HeartCare | Greensboro, NC | new-grad | [link](https://conehealth.wd12.myworkdayjobs.com/cone_health-careers/job/Professional-Fee-Billing/Cone-Health-HeartCare-Data-Analyst_JR157595-1) |
@@ -3078,15 +3027,15 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | Inferact | Member of Technical Staff - Post-Training Infrastructure | SF | new-grad | [link](https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true) |
 |  2026-12-18 | Axios | Revenue Analyst | Washington, DC | new-grad | [link](https://job-boards.greenhouse.io/axios/jobs/8502237) |
 |  2026-11-28 | Cushman & Wakefield | Research Associate - Multiple Teams | Indianapolis, IN | new-grad | [link](https://cw.wd1.myworkdayjobs.com/external/job/Denver-Colorado-USA/Research-Associate---Data-Centers--Alternatives---Practice-Groups_R336908) |
+|  2026-11-26 | Scout AI | AI Engineer New Grad - AI/ML and Agent Harnessing | Sunnyvale, CA | new-grad | [link](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true) |
+|  2026-11-26 | Welo Global | Data Collection Operator | Santa Clara, CA | new-grad | [link](https://jobs.lever.co/weloglobal/275c499e-b870-4465-91ed-1c852eae564c/apply) |
+|  2026-11-26 | CameraMatics | AI Graduate | Austin, TX | new-grad | [link](https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor) |
 |  2026-12-17 | Omnicom Group | Analyst | NYC | new-grad | [link](https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Analyst--Weber-Analytics_R18780) |
 |  2026-12-17 | HUB | Business Intelligence Associate | Wilmington, MA | new-grad | [link](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Wilmington-MA/Business-Intelligence-Associate_R0040113) |
 |  2026-12-17 | Northwestern Medicine | Analytics Support Analyst | Chicago, IL | new-grad | [link](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167763459) |
 |  2026-12-17 | RBC Bearings | Business Intelligence Analyst | Tucson, AZ | new-grad | [link](https://recruiting.ultipro.com/rol1001rbcai/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=f0126fd9-1ce3-477d-af18-c4022f6bc475) |
 |  2026-12-17 | Altium Packaging | Information Analyst 1 | Atlanta, GA | new-grad | [link](https://ccc.wd5.myworkdayjobs.com/ccc_External/job/Atlanta-GA/information-Analyst-I_R22163) |
 |  2026-12-17 | Kraft Heinz | Plant Digital Technician | Jacksonville, FL | new-grad | [link](https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers_BC/job/Jacksonville-FL/Plant-Digital-Technician_R-109546) |
-|  2026-11-26 | Scout AI | AI Engineer New Grad - AI/ML and Agent Harnessing | Sunnyvale, CA | new-grad | [link](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true) |
-|  2026-11-26 | Welo Global | Data Collection Operator | Santa Clara, CA | new-grad | [link](https://jobs.lever.co/weloglobal/275c499e-b870-4465-91ed-1c852eae564c/apply) |
-|  2026-11-26 | CameraMatics | AI Graduate | Austin, TX | new-grad | [link](https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site?ats=teamtailor) |
 |  2026-11-25 | DeciBio Consulting | Life Science Data Analyst | London, UK | new-grad | [link](https://www.decibio.com/careers/open-positions?gh_jid=8961111002) |
 |  2026-11-25 | Weekday AI | AI Data Contributor | Remote in USA | new-grad | [link](https://apply.workable.com/weekday-1/j/FE232C4F67/apply) |
 |  2026-11-25 | Lila Sciences | ML Scientist - Retrieval & RAG for Scientific Literature | Cambridge, MA | new-grad | [link](https://job-boards.greenhouse.io/lilasciences/jobs/4477299009) |
@@ -3094,8 +3043,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-24 | X Development | AI/ML Engineer & Applied Researcher - Early Stage Projects | Mountain View, CA | new-grad | [link](https://x.company/careers/8959513002?gh_jid=8959513002) |
 |  2026-11-24 | Datalab USA | Production Programmer – Entry Level SQL Developer | Germantown, MD | new-grad | [link](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply) |
 |  2026-11-24 | Kiss Products | Category Data Analyst | Port Washington, NY | new-grad | [link](https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Category-Data-Analyst_R4425) |
-|  2026-12-16 | Booz Allen | Intelligence Specialist | McLean, VA | new-grad | [link](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Intelligence-Specialist_R0255435) |
-|  2026-12-16 | Clemson University | Business Intelligence Analyst | Clemson, SC | new-grad | [link](https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Business-Intelligence-Analyst_JR-11208) |
 |  2026-11-23 | ID Plans | Field Data Specialist | Boston, MA | new-grad | [link](https://idplans1.bamboohr.com/careers/312/) |
 |  2026-11-23 | Enterprise Holdings | Data Scientist 1 | St. Louis, MO | new-grad | [link](https://us-erac.icims.com/jobs/595973/job?mobile=true&needsRedirect=false) |
 |  2026-11-23 | Caesars Entertainment | Enterprise Data Services Analyst 1 | Las Vegas, NV | new-grad | [link](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/92189) |
@@ -3103,7 +3050,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-23 | Resurgent Capital Services | Data Scientist 1 | Greenville, SC | new-grad | [link](https://resurgent.wd1.myworkdayjobs.com/resurgent/job/SC---Greenville/Data-Scientist-I_R0001377) |
 |  2026-11-23 | CACI | AI/ML Engineer | Aurora, CO | new-grad | [link](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineer_335293) |
 |  2026-11-23 | ASRC Federal | Associate Research Analyst - Supporting U.S. Space Force | Colorado Springs, CO | new-grad | [link](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32015) |
-|  2026-11-21 | Tesla | Data Collection Operator - Optimus | Lathrop, CA | new-grad | [link](https://www.tesla.com/careers/search/job/266837) |
+|  2026-12-16 | Booz Allen | Intelligence Specialist | McLean, VA | new-grad | [link](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Intelligence-Specialist_R0255435) |
+|  2026-12-16 | Clemson University | Business Intelligence Analyst | Clemson, SC | new-grad | [link](https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Business-Intelligence-Analyst_JR-11208) |
 |  2026-12-15 | Henry Ford Health | Business Intelligence Analyst | Detroit, MI | new-grad | [link](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017461086) |
 |  2026-12-15 | DaVita | Hospital Services Strategy and Operations Analyst | Denver, CO | new-grad | [link](https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033) |
 |  2026-12-14 | SciTec | Associate / Staff Systems Analyst | Aurora, CO | new-grad | [link](https://apply.workable.com/scitec/j/5BD21FA431/apply) |
@@ -3135,7 +3083,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | NV5 Global | GIS Technician | St. Petersburg, FL | new-grad | [link](https://uscareers-nv5jobs.icims.com/jobs/26660/job?mobile=true&needsRedirect=false) |
 |  2026-12-03 | KBP Brands | Associate Business System Analyst | Leawood, KS | new-grad | [link](https://kbpbrands.wd1.myworkdayjobs.com/Careers/job/Leawood-KS/Associate-Business-System-Analyst_R26_00987) |
 |  2026-12-02 | M&T Bank | Technology Development Program - Enterprise Resilience Services | Buffalo, NY | new-grad | [link](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Enterprise-Resilience-Services_R92529) |
-|  2026-11-30 | Stantec | Geospatial Analyst | Lexington, KY | new-grad | [link](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009027) |
 |  2026-11-30 | Lawrence Livermore National Laboratory (LLNL) | Geophysicist - Postdoctoral Researcher | Livermore, CA | new-grad | [link](https://jobs.smartrecruiters.com/LLNL/3743990017130539) |
 |  2026-11-24 | KLA | Import/Export Analyst | Phoenix, AZ | new-grad | [link](https://kla.wd1.myworkdayjobs.com/UR/job/Phoenix-AZ/Import-Export-Analyst_2643307) |
 |  2026-11-24 | ASRC Federal | Geospatial Technician 1 | Suitland-Silver Hill, MD | new-grad | [link](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32050) |
@@ -3148,14 +3095,18 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-23 | SynQor | Manufacturing Coordinator | Salem, NH | new-grad | [link](https://jobs.jobvite.com/synqor-careers/job/opKeAfwH?nl=1&nl=1&fr=false) |
 |  2026-11-23 | Urban Science | Analyst | Long Beach, CA | new-grad | [link](https://careers-urbanscience.icims.com/jobs/5237/job?mobile=true&needsRedirect=false) |
 |  2026-11-23 | National Laboratory of the Rockies | Postdoctoral Researcher - Privacy-Preserving Federated Learning and Super Intelligent Systems Security | Golden, CO | new-grad | [link](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Postdoctoral-Researcher---Privacy-Preserving-Federated-Learning-and-SI-Security_R14628) |
+| ◐ 🆕 2026-12-21 | Anthropic | Applied AI Architect, Healthcare & Life Sciences | Boston, MA; New York City, NY; San Francisco, CA / New York City, NY; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5345085008) |
+| ◐ 🆕 2026-12-21 | Anthropic | Applied AI Architect, Public Sector (National Laboratories) | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5515594008) |
+| ◐ 🆕 2026-12-21 | Apple | Data Scientist, Subscriptions, Marketing and Growth Analytics | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701817) |
+| ◐ 🆕 2026-12-21 | Apple | Machine Learning Engineer - Sensing & Connectivity | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702309) |
 | ◐ 2026-12-19 | Apple | Data Scientist,  Apple Wallet  Analytics | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701448) |
 | ◐ 2026-12-19 | Apple | Applied AI Engineer - Health | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701684) |
 | ◐ 2026-12-19 | Apple | Data Engineering Lead  — Video Engineering | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701796) |
 | ◐ 2026-12-19 | Apple | AIML Data Operations Team Lead | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699111) |
+| ◐ 2026-12-18 | Cloudflare | Data Scientist, Web Security | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455) |
 | ◐ 2026-12-18 | Anthropic | Applied AI Architect, Cyber Partnerships | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5515203008) |
 | ◐ 2026-12-18 | Anthropic | Associate Applied AI, Rotational Program | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
 | ◐ 2026-12-18 | Anthropic | Research Operations, Security Labs | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5514560008) |
-| ◐ 2026-12-18 | Cloudflare | Data Scientist, Web Security | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455) |
 | ◐ 2026-12-18 | OpenAI | Machine Learning Engineer, Growth | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917) |
 | ◐ 2026-12-18 | OpenAI | AI Support Engineer, Ads - San Francisco | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819) |
 | ◐ 2026-12-18 | OpenAI | Applied AI Delivery Lead (Spanish-Speaking) - San Francisco | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9) |
@@ -3167,11 +3118,11 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-17 | Notion | Applied AI Architect, Enterprise | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5) |
 |  2026-12-17 | Apple | AIML - Machine Learning Research | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200666843) |
 |  2026-12-17 | Apple | Power Integrity Engineer - Mac and Data Center | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700190) |
+|  2026-12-16 | Reddit | Learning Architect, AI Readiness | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8414951) |
+|  2026-12-16 | Lyft | Data Scientist, Algorithms - Integrity & Identity | San Francisco, CA | full-time | [link](https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002) |
 |  2026-12-16 | Anthropic | Corporate Finance & Strategy, Applied Research | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506181008) |
 |  2026-12-16 | Anthropic | Policy Development, Technical AI Governance | New York City, NY; San Francisco, CA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5499863008) |
 |  2026-12-16 | Anthropic | Research Scientist, Life Sciences (Infectious Disease) | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5512426008) |
-|  2026-12-16 | Reddit | Learning Architect, AI Readiness | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8414951) |
-|  2026-12-16 | Lyft | Data Scientist, Algorithms - Integrity & Identity | San Francisco, CA | full-time | [link](https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002) |
 |  2026-12-16 | OpenAI | Data Scientist, Capacity Analysis & Tooling | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca) |
 |  2026-12-16 | Apple | AIML Resident - Machine Learning Research | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700410) |
 |  2026-12-16 | Apple | AIML Resident - Proactive AI | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700423) |
@@ -3194,58 +3145,56 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-10 | OpenAI | Research Lead, Jailbreak Robustness | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/dab4b0b9-4405-462a-950e-d125746198d6) |
 |  2026-12-10 | Google | Regional Product Lead, Performance AI Solutions, Google Customer Solutions | New York, NY, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/115561671363044038) |
 |  2026-12-10 | Apple | AIML - Machine Learning Researcher, Mid-Training for Foundation Models | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699194) |
-|  2026-12-10 | Apple | Data Engineer, Apple Ads | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698920) |
 |  2026-12-09 | Anthropic | Area Lead, Data Center Security (Texas West) | Lubbock, Texas | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5499517008) |
 |  2026-12-09 | Notion | Research Engineer, Notion Labs | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da) |
 |  2026-12-09 | OpenAI | Research Engineer/Research Scientist-Post Training, Consumer Agents | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8) |
 |  2026-12-09 | Apple | AIML - Machine Learning Researcher, MLR | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200608388) |
 |  2026-12-09 | Apple | Machine Learning Engineer - Advanced Analytics, Sales & Ops Engineering | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698021) |
+|  2026-12-08 | Coinbase | Data Analytics Engineer | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) |
 |  2026-12-08 | Anthropic | Research Engineer / Scientist,  Pretraining Alignment | New York City, NY; San Francisco, CA / New York City, NY; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) |
 |  2026-12-08 | Anthropic | Technical Solutions Specialist, Data Operations  | New York City, NY; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5504612008) |
-|  2026-12-08 | Coinbase | Data Analytics Engineer | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) |
 |  2026-12-08 | Apple | Machine Learning Research Engineer, Vision- Language Models | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200628549) |
-|  2026-12-08 | Apple | Machine Learning Algorithm Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200689245) |
-|  2026-12-08 | Apple | Machine Learning Engineer - Proactive | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698377) |
+|  2026-12-07 | Cloudflare | Security Research Analyst, WAF Managed Rules | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8457916?gh_jid=8457916) |
 |  2026-12-07 | Anthropic | Area Lead, Data Center Security - (Texas East) | Dallas, TX | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5499504008) |
 |  2026-12-07 | Anthropic | Research Engineer, Visual Safety | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503602008) |
-|  2026-12-07 | Cloudflare | Security Research Analyst, WAF Managed Rules | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8457916?gh_jid=8457916) |
 |  2026-12-07 | Google | Product Lead, Applied AI, YouTube | San Bruno, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/142078284052472518) |
 |  2026-12-04 | OpenAI | Data Scientist, Experimentation Partnerships | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b) |
 |  2026-12-03 | Snowflake | AI Deployment Strategist  | US-CA-Menlo Park | full-time | [link](https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77) |
 |  2026-12-03 | OpenAI | Research Engineer / Research Scientist, Life Sciences | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80) |
 |  2026-12-02 | NBCUniversal (DreamWorks) | Lead, Data Engineering | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164889890) |
 |  2026-12-02 | Google | Data Center Metro Electrical Engineer | Amarillo, TX, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/134496335335170758) |
-|  🆕 2026-12-21 | Anduril | Factory Operations Center Chief - AI Decision Support | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5332900007?gh_jid=5332900007) |
-|  2026-12-01 | Anthropic | Lifecycle Marketing, Claude.ai Retention & Monetization | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498537008) |
+|  🆕 2026-12-21 | Peloton | Machine Learning Engineer, CV | New York, New York | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629) |
+|  2026-12-21 | Anduril | Factory Operations Center Chief - AI Decision Support | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5332900007?gh_jid=5332900007) |
+|  🆕 2026-12-21 | SpaceX | Power Electronics Research Engineer, Satellites (Starlink)  | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994230002?gh_jid=8994230002) |
 |  2026-12-01 | Twilio | Machine Learning Engineer 4 | Remote - US | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8405831) |
+|  2026-12-01 | Anthropic | Lifecycle Marketing, Claude.ai Retention & Monetization | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498537008) |
 |  2026-12-01 | DoorDash | Operations Research Scientist | Sunnyvale, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8430275) |
 |  2026-11-30 | NBCUniversal (DreamWorks) | Lead Data Scientist | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164358399) |
-|  2026-12-18 | Apple | Aesthetics Reasoning Scientist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200696310) |
 |  2026-11-29 | Together AI | GTM Data Analytics Engineer  | San Francisco | full-time | [link](https://job-boards.greenhouse.io/togetherai/jobs/5309022007) |
-|  2026-11-25 | Discord | Data Engineer | San Francisco Bay Area | full-time | [link](https://job-boards.greenhouse.io/discord/jobs/8942144002) |
+|  2026-12-18 | Apple | Aesthetics Reasoning Scientist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200696310) |
 |  2026-11-25 | Remedy | Data Analyst  | Summit, NJ / On-site | full-time | [link](https://job-boards.greenhouse.io/remedy/jobs/8963196002) |
-|  2026-11-24 | Anthropic | Life Sciences Operator, External Research | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5490502008) |
+|  2026-11-25 | Discord | Data Engineer | San Francisco Bay Area | full-time | [link](https://job-boards.greenhouse.io/discord/jobs/8942144002) |
 |  2026-11-24 | Twitch | Data Scientist, Discovery & Recommendations | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8953490002) |
+|  2026-11-24 | Anthropic | Life Sciences Operator, External Research | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5490502008) |
 |  2026-11-24 | Snowflake | Strategic Finance Analyst II - AI & Data Systems | US-CA-Menlo Park | full-time | [link](https://jobs.ashbyhq.com/snowflake/e8b43774-6ade-4c0a-ab68-9d92fc4ace7b) |
 |  2026-11-24 | OpenAI | Applied AI Engineer, Mid-Market Enterprise | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4) |
+|  2026-11-23 | Figma | Data Scientist, Marketing | San Francisco, CA • New York, NY • United States | full-time | [link](https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004) |
+|  2026-11-23 | Anthropic | Applied AI Architect, Technology Partnerships | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5491480008) |
+|  2026-11-23 | Ramp | AI Solutions Engineer | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/8efd3a0a-fc66-46e2-9415-bffba10e2919) |
+|  2026-11-23 | OpenAI | Strategic Sourcing Lead, Engineering & Research Technology | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/1dcee8e6-4543-4d01-bc0e-a230bd54b263) |
 |  2026-12-16 | Apple | AIML Resident - Applied Sensing & Health | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700419) |
 |  2026-12-16 | Apple | AIML Resident - Siri Speech | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700430) |
 |  2026-12-16 | Apple | AIML Resident - Multimodal Intelligence | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700448) |
 |  2026-12-16 | Apple | AIML Resident - Audio Algorithms | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700404) |
 |  2026-12-16 | Apple | AIML Resident - Machine Intelligence Neural Design (MIND) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700015) |
-|  2026-11-23 | Figma | Data Scientist, Marketing | San Francisco, CA • New York, NY • United States | full-time | [link](https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004) |
-|  2026-11-23 | Anthropic | Applied AI Architect, Technology Partnerships | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5491480008) |
-|  2026-11-23 | Ramp | AI Solutions Engineer | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/8efd3a0a-fc66-46e2-9415-bffba10e2919) |
-|  2026-11-23 | OpenAI | Strategic Sourcing Lead, Engineering & Research Technology | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/1dcee8e6-4543-4d01-bc0e-a230bd54b263) |
-|  2026-12-18 | Lambda Labs | Commissioning Lead - Data Centers | Remote, USA | full-time | [link](https://jobs.ashbyhq.com/Lambda/18ebb331-7f51-4711-a491-42eb15862e4c) |
 |  2026-11-22 | OpenAI | Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281) |
 |  2026-11-22 | OpenAI | Research Engineer/Research Scientist-Post Training, Proactivity | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa) |
 |  2026-11-22 | OpenAI | Research Engineer/Research Scientist- Post Training, Model Experience | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445) |
 |  2026-11-22 | OpenAI | Research Engineer / Research Scientist - Post Training, Memory | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b) |
 |  2026-11-22 | OpenAI | Research Engineer / Research Scientist, Human Flourishing | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef) |
 |  2026-11-22 | OpenAI | Research Engineer / Research Scientist, Health | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948) |
-|  2026-11-21 | Anthropic | Research Engineer / Research Scientist, Finetuning | San Francisco, CA / New York City, NY / Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5489567008) |
-|  2026-11-21 | Snapchat | Lead Business Intelligence Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Lead-Business-Intelligence-Engineer_R0047201-2) |
+|  2026-11-22 | Snapchat | Lead Business Intelligence Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Lead-Business-Intelligence-Engineer_R0047201-2) |
+|  2026-12-18 | Lambda Labs | Commissioning Lead - Data Centers | Remote, USA | full-time | [link](https://jobs.ashbyhq.com/Lambda/18ebb331-7f51-4711-a491-42eb15862e4c) |
 |  2026-12-16 | Cerebras | ML Algorithm Mapping and Performance Engineer, Core ML | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/fe581188-2bc1-4fce-856d-2df0936a7f56) |
 |  2026-12-16 | Lambda Labs | People Data & Insights Analyst | San Francisco Office (Second St) | full-time | [link](https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4) |
 |  2026-12-16 | Cognition | Data Center & Powered Land Sourcing Lead | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/6bff21a1-52a1-4748-b499-618938f30c9c) |
@@ -3270,8 +3219,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-10 | SpaceX | Operations Engineer II, Applied AI (Starlink Regulatory)  | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981935002?gh_jid=8981935002) |
 |  2026-12-10 | SpaceX | Operations Engineer II, Applied AI (Starlink Regulatory)  | Washington, DC | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981923002?gh_jid=8981923002) |
 |  2026-12-09 | Hasbro (WotC) | Analyst, Data Governance - Process & Supply Chain | Boston, Massachusetts, United States | full-time | [link](https://job-boards.greenhouse.io/hasbro/jobs/4528603009) |
-|  2026-12-09 | Anduril | Machine Learning Tracking Engineer | Broomfield, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007) |
 |  2026-12-09 | Anduril | Machine Learning Tracking Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007) |
+|  2026-12-09 | Anduril | Machine Learning Tracking Engineer | Broomfield, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007) |
 |  2026-12-08 | Fivetran | AI Technical Engineer | Denver, Colorado, United States, AMER; Oakland, California, United States, AMER; USA - Austin (dbt) | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8225825003) |
 |  2026-12-08 | Suno | Machine Learning Scientist | Boston | full-time | [link](https://jobs.ashbyhq.com/suno/f2f03ea8-18e1-460a-acae-4390ebe51771) |
 |  2026-12-08 | Decagon | Data Scientist, Analytics | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec) |
@@ -3279,14 +3228,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | SpaceX | Supervisor, IT Data Center (3rd Shift) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8977110002?gh_jid=8977110002) |
 |  2026-12-04 | Twitch | Applied Scientist II, Community | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/twitch/jobs/8971851002) |
 |  2026-12-04 | OpenAI | Strategic Intelligence Analyst, Model Behavior and Alignment | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18) |
+|  2026-12-03 | OpenAI | Applied Scientist, Life Sciences | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656) |
 |  2026-12-07 | Samsara | Partner Operations & Experience Lead - AI | Remote - DC; Remote - NJ; Remote - NYC; Remote - SF Bay Area; Remote - VA | full-time | [link](https://www.samsara.com/company/careers/roles/8456509?gh_jid=8456509) |
-|  2026-12-07 | Anduril | Machine Learning Research Scientist, Battlespace Awareness | Broomfield, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007) |
-|  2026-12-07 | Anduril | Machine Learning Research Scientist, Battlespace Awareness | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007) |
 |  2026-12-07 | Modal | Applied AI Architect | San Francisco | full-time | [link](https://jobs.ashbyhq.com/modal/f8e08f46-4617-4eff-b97f-c825a3914aaa) |
 |  2026-12-07 | Decagon | Research Engineer, Speech Models | San Francisco | full-time | [link](https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4) |
+|  2026-12-07 | Anduril | Machine Learning Research Scientist, Battlespace Awareness | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007) |
+|  2026-12-07 | Anduril | Machine Learning Research Scientist, Battlespace Awareness | Broomfield, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007) |
 |  2026-12-07 | SpaceX | Data Center Fiber Technician | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974885002?gh_jid=8974885002) |
 |  2026-12-07 | SpaceX | Data & Control Systems Technician (Starship Launch Hardware)  | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8944758002?gh_jid=8944758002) |
-|  2026-12-03 | OpenAI | Applied Scientist, Life Sciences | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656) |
 |  2026-12-01 | OpenAI | Researcher, Safety Training Evals | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/99d92063-fe22-45ba-a5a1-1cca05b9ab88) |
 |  2026-12-05 | SpaceX | Data Center Hardware Technician | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8973672002?gh_jid=8973672002) |
 |  2026-12-04 | Anduril | Production Analyst, Master Data  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317803007?gh_jid=5317803007) |
@@ -3304,14 +3253,11 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | SpaceX | Data Visualization Engineer | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946222002?gh_jid=8946222002) |
 |  2026-11-30 | SpaceX | Human Data Engineer | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946162002?gh_jid=8946162002) |
 |  2026-11-30 | SpaceX | Supervisor, Data Center Operations  | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962688002?gh_jid=8962688002) |
-|  2026-11-21 | OpenAI | Researcher, Safety Training - Frontier Risks and Robustness | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/0503a31f-5550-44e8-bec3-99b493532000) |
 |  2026-11-24 | Anduril | Data Analytics Lead, Corporate Planning & Operations | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308110007?gh_jid=5308110007) |
 |  2026-11-24 | Anduril | Radar Research Scientist | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308619007?gh_jid=5308619007) |
 |  2026-11-23 | Mercor | Product Lead, Enterprise AI  | San Francisco | full-time | [link](https://jobs.ashbyhq.com/mercor/37e45d1d-0905-4cf9-baed-e59af2a2087b) |
-|  2026-11-21 | Harvey | Creative AI Engineer | New York | full-time | [link](https://jobs.ashbyhq.com/harvey/a42047fc-fbd1-4e14-bf10-15207ae2d060) |
-|  2026-11-21 | Harvey | Creative AI Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/harvey/e46d48b8-57c7-401c-be33-f56774dc072d) |
 
-## Product (123 recent)
+## Product (126 recent)
 
 | Posted | Company | Role | Location | Level · Term | Apply |
 |---|---|---|---|---|---|
@@ -3320,6 +3266,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-11 | TikTok | AI Product Manager Intern | San Jose, CA | intern | [link](https://lifeattiktok.com/search/7717548092419442949) |
 | ⭐ 2026-12-08 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | ⭐ 2026-12-07 | NVIDIA | Product Management MBA Intern | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) |
+| 🔥⭐ 🆕 2026-12-21 | Santander | Digital Product Management Intern | Boston, MA | intern | [link](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
+| 🔥⭐ 🆕 2026-12-21 | T-Mobile | Product Manager Intern - AI Consumer Services | Bellevue, WA | intern | [link](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
 | ◐ 2026-11-25 | Docusign | Product Manager Intern | Seattle, WA | intern | [link](https://careers.docusign.com/jobs/32541?icims=1&lang=en-us) |
 | ◐ 2026-11-25 | Docusign | Product Manager Intern - Abuse Protection | Seattle, WA | intern | [link](https://careers.docusign.com/jobs/32212?icims=1&lang=en-us) |
 | ◐ 2026-11-25 | NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
@@ -3330,6 +3278,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-18 | Rubrik | Product Management Intern - Identity Resilience | Palo Alto, CA | intern | [link](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
 | ◐ 2026-12-18 | Santander | Digital Product Management & Transformation Intern | Miami, FL | intern | [link](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
 | ◐ 2026-12-17 | 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | intern | [link](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
+| ◐ 🆕 2026-12-17 | WEG | Product Management Intern | Duluth, GA | intern | [link](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) |
 | ◐ 2026-12-16 | Ulteig | Product Management Intern | San Diego, CA | intern | [link](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) |
 | ◐ 2026-12-16 | Trimble | Software Product Manager Intern | Westminster, CO | intern | [link](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) |
 | ◐ 2026-12-15 | GE Vernova | Product Management Leadership Program Intern | Schenectady, NY | intern | [link](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) |
@@ -3348,7 +3297,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-08 | RAVE Aerospace | Product Management Intern | Brea, CA | intern | [link](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) |
 | ◐ 2026-12-08 | T-Mobile | Product Owner Intern | Bellevue, WA | intern | [link](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605) |
 | ◐ 2026-12-08 | FieldPulse | AI Product Manager Intern | Dallas, TX | intern | [link](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
-| ◐ 2026-12-07 | Smartsheet | Product Management Intern - AI Experiences Team | Bellevue, WA | intern | [link](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
 | ◐ 2026-12-04 | Live Nation Entertainment | Product Management Intern - Festiverse - College Associate | NYC | intern | [link](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753) |
 | ◐ 2026-12-04 | iHeartMedia | Digital Product Management Intern | NYC | intern | [link](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) |
 | ◐ 2026-12-04 | Tanium | Product Management Intern | Durham, NC | intern | [link](https://job-boards.greenhouse.io/tanium/jobs/8181019) |
@@ -3356,6 +3304,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-03 | Lennox International | Product Management Intern | Columbia, SC | intern | [link](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
 | ◐ 2026-12-03 | TE Connectivity | Product Management Intern | Middletown, PA | intern | [link](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) |
 | ◐ 2026-12-02 | Arch Capital Group | Digital Product Management Intern | Greensboro, NC | intern | [link](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) |
+| ◐ 🆕 2026-12-01 | United Educators | Product Management Intern | Bethesda, MD | intern | [link](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) |
 | ◐ 2026-12-01 | Lennox International | Product Management Intern | Richardson, TX | intern | [link](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) |
 | ◐ 2026-12-01 | Trimble | Product Management Intern | Westminster, CO | intern | [link](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) |
 | ◐ 2026-12-01 | Veradigm | Product Management Intern | Raleigh, NC | intern | [link](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |
@@ -3374,7 +3323,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-17 | State Street | Product Intern - Data Intelligence | Boston, MA | intern | [link](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
 |  2026-12-11 | Amazon | Creative Assistant Intern, Prime Video & Amazon MGM Studios – Summer 2027 | Culver City, CA | intern | [link](https://www.amazon.jobs/en/jobs/10627301/creative-assistant-intern-prime-video-amazon-mgm-studios-summer-2027) |
 |  2026-12-12 | Tesla | Product Engineer Intern - Applications Engineering | Fremont, CA | intern | [link](https://www.tesla.com/careers/search/job/292724) |
-|  🆕 2026-12-21 | SharkNinja | Product Development Intern | Needham, MA | intern | [link](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
+|  2026-12-21 | SharkNinja | Product Development Intern | Needham, MA | intern | [link](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
+|  🆕 2026-12-21 | Henry Ford Health | Product Operations Intern - Government Products | Remote in USA | intern | [link](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
 |  2026-12-18 | Salesforce | Product & Program Management Intern | SF | intern | [link](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
 |  2026-11-25 | Total Quality Logistics | AI Product Intern | Cincinnati, OH | intern | [link](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) |
 |  2026-12-15 | Carnival Corporation | Ecommerce Product Intern | Fort Lauderdale, FL | intern | [link](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
@@ -3395,8 +3345,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | Philips | Upstream Marketing MBA Intern | San Diego, CA | intern | [link](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) |
 |  2026-11-25 | OpenSesame | Product Intern | Remote in USA | intern | [link](https://boards.greenhouse.io/opensesame/jobs/8418204) |
 |  2026-11-23 | HighTower Advisors | Advisor Products and Enablement Intern | Chicago, IL | intern | [link](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294) |
-| ◐ 🆕 2026-12-21 | ION Group | Product Management Analyst - Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply) |
-| ◐ 🆕 2026-12-21 | ION Group | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply) |
+| ◐ 2026-12-21 | ION Group | Product Management Analyst - Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply) |
+| ◐ 2026-12-21 | ION Group | Product Management Quantitative Analyst - 2027 Leadership Development Program | Uniondale, NY | new-grad | [link](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply) |
 | ◐ 2026-12-18 | Fifth Third Bank | Digital Product Owner Associate | Cincinnati, OH | new-grad | [link](https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Digital-Product-Owner-Associate_R76087) |
 | ◐ 2026-12-17 | SciPlay | Associate Product Manager | Austin, TX | new-grad | [link](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871) |
 | ◐ 2026-12-17 | FieldPulse | Associate Product Manager | Dallas, TX | new-grad | [link](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) |
@@ -3428,10 +3378,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | Ramp | Lead Creative Producer, Product Launches | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/4ab7e941-5a47-45d5-8d7f-976d7d75389a) |
 |  2026-12-17 | Google | YouTube Product Strategy and Operations Lead, Creator | San Bruno, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/102521081205531334) |
 |  2026-12-16 | Google | Global Product Solutions Lead, Search Targeting, GPS, Search+ | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/121361625264333510) |
-|  2026-12-14 | Snapchat | Ad Product Quality Analyst I | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Ad-Product-Quality-Analyst-I_R0047453-1) |
+|  2026-12-15 | Snapchat | Ad Product Quality Analyst I | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Ad-Product-Quality-Analyst-I_R0047453-1) |
 |  2026-12-14 | Google | Global Product Solutions Lead, YouTube Creatives | San Francisco, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124638294469157574) |
 |  2026-12-11 | Coinbase | Specialist, Custody Product Operations | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722) |
-|  2026-12-09 | Scale AI | Product Operations Lead | San Francisco, CA; New York, NY | full-time | [link](https://job-boards.greenhouse.io/scaleai/jobs/4759780005) |
 |  2026-12-09 | NBCUniversal (DreamWorks) | Product Specialist | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000166307519) |
 |  2026-12-08 | OpenAI | GTM Strategy & Operations, Technical Success | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/95e2b31d-8b07-4b66-8e17-8204743447f2) |
 |  2026-12-04 | Stripe | Product Lead, Authorization Boost | New York, Seattle, San Francisco, US - Remote | full-time | [link](https://stripe.com/jobs/search?gh_jid=8447249) |
@@ -3446,6 +3395,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-17 | Jain Global | Commodities Quantitative Research Extern Intern | London, UK | intern | [link](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684) |
 |  2026-12-17 | Schonfeld | Quantitative Research Intern | Greenwich, CT | intern | [link](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) |
 |  2026-12-14 | Investment Company Institute | Statistical Research Intern | Washington, DC | intern | [link](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) |
+|  🆕 2026-12-21 | Santander | Risk Model Development Intern | Boston, MA | intern | [link](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) |
 |  2026-12-04 | Teza Technologies | Quantitative Research Intern | London, UK | intern | [link](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) |
 |  2026-12-01 | The Hartford | Model & AI Risk Management Intern | Hartford, CT | intern | [link](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969) |
 |  2026-12-18 | Group 1001 | Quantitative Analysis Intern | Stamford, CT | intern | [link](https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1) |
@@ -3474,10 +3424,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-25 | Two Sigma | Quantitative Trader | NYC | new-grad | [link](https://twosigma.avature.net/careers/JobDetail/14440) |
 |  2026-11-24 | Houlihan Lokey | Financial Analyst - Corporate Valuation Advisory Services - Complex Securities | LA | new-grad | [link](https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/XMLNAME-2027-Financial-Analyst--Corporate-Valuation-Advisory-Services--Complex-Securities---Multiple-Locations_R3792) |
 |  2026-11-23 | M&T Bank | Management Development Program - Consumer Credit Risk Management | Buffalo, NY | new-grad | [link](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Consumer-Credit-Risk-Management--Buffalo--NY-_R92260) |
-|  🆕 2026-12-14 | Microsoft | Quantum Electrical Engineer | United States, Washington, Redmond | full-time | [link](https://jobs.careers.microsoft.com/global/en/job/200069715) |
 |  2026-12-03 | OpenAI | Risk Discovery Analyst, Agentic Risks | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015) |
 
-## Hardware (555 recent)
+## Hardware (552 recent)
 
 | Posted | Company | Role | Location | Level · Term | Apply |
 |---|---|---|---|---|---|
@@ -3485,6 +3434,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-17 | Analog Devices | RF Design Engineer Intern | Wilmington, MA | intern | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1) |
 | ⭐ 2026-12-08 | Tesla | Audio Electronic Design Engineer Intern | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/291563) |
 | ⭐ 2026-12-07 | Humanscale | Electrical Design Engineer Intern | NYC | intern | [link](https://careers-humanscale.icims.com/jobs/4525/job?mobile=true&needsRedirect=false) |
+| 🔥⭐ 🆕 2026-12-21 | Tesla | Embedded Software Engineer Intern | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/293546) |
+| 🔥⭐ 🆕 2026-12-21 | ASML | Software Engineer Intern | Wilton, CT | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
+| 🔥⭐ 🆕 2026-12-21 | Twenty-Six Defense | Embedded Software Engineer Intern | Roanoke, VA | intern | [link](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
 | ◐ 2026-12-02 | Tesla | Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/291570) |
 | ◐ 2026-12-01 | Tesla | Electrical Design Engineer Intern - Battery Electronics | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/291586) |
 | ◐ 2026-12-18 | Northrop Grumman | Embedded Software Engineer Intern | Buffalo, NY | intern | [link](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765) |
@@ -3516,18 +3468,18 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-08 | HRL Laboratories | GNC Embedded Software Engineer Intern Co-op | Malibu, CA | intern | [link](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4/apply) |
 | ◐ 2026-12-08 | Scout AI | Embedded Software Engineer Intern | Sunnyvale, CA | intern | [link](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true) |
 | ◐ 2026-12-07 | Crane Co. | Software Engineer Intern | Saddle Brook, NJ | intern | [link](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) |
-| ◐ 2026-12-07 | Zebra Technologies | Firmware / Software Engineer Intern | Lincolnshire, IL | intern | [link](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265) |
-| 🔥◐ 🆕 2026-12-09 | Microsoft | Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200070611) |
 | ◐ 2026-12-09 | Meta | Research Scientist Intern - Image Sensor Design and Characterization | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/2317716962106354) |
 | ◐ 2026-12-09 | Meta | Research Scientist Intern - Display Optics & Photonics | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/1816476056131136) |
 | ◐ 2026-12-09 | Meta | Research Scientist Intern - Optical System Researcher | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/1837238490757659) |
 | ◐ 2026-12-08 | Amazon | ASIC Engineer Intern | Cupertino, CA | intern | [link](https://amazon.jobs/en/jobs/10532796/asic-engineer) |
 | ◐ 2026-12-03 | Hyundai Motor Company | ADAS Software Engineer Intern | Superior Township, MI | intern | [link](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors) |
 | ◐ 2026-12-04 | Microsoft | Research Intern - AI System Architecture Modeling and Performance | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557115280) |
-| ◐ 2026-12-03 | Intel | Design Verification Engineer Intern | Santa Clara, CA | intern | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) |
-|  🆕 2026-12-02 | Microsoft | Research Intern - AI-Assisted Hardware Design and Security | United States, Washington, Redmond | intern | [link](https://jobs.careers.microsoft.com/global/en/job/200069517) |
+|  2026-12-03 | Intel | Design Verification Engineer Intern | Santa Clara, CA | intern | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) |
 |  2026-12-02 | Microsoft | Research Intern - AI-Assisted Hardware Design and Security | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557113289) |
 |  2026-12-02 | Microsoft | Research Intern - Crypto Agility for Hardware Root of Trust | Redmond, WA | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557113294) |
+|  🆕 2026-12-21 | General Motors | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | intern | [link](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
+|  🆕 2026-12-21 | Baxter International | Research and Development Intern - Embedded Software | Round Lake, IL | intern | [link](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) |
+|  🆕 2026-12-21 | AMETEK | Electrical Engineer Intern - Power Electronics | San Diego, CA | intern | [link](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
 |  2026-11-25 | Apex | Flight Software Engineer Intern | LA | intern | [link](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3/application?embed=true) |
 |  2026-11-30 | Meta | Research Scientist Intern - Optical Metrology | Redmond, WA | intern | [link](https://www.metacareers.com/jobs/1454731929468335) |
 |  2026-11-30 | NVIDIA | Hardware Applications Engineer Intern - Physical AI | Santa Clara, CA | intern | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
@@ -3538,7 +3490,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | Lux Aeterna | Electrical Engineer Intern | Denver, CO | intern | [link](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) |
 |  2026-12-18 | Northrop Grumman | Hardware Electronics Engineer Intern | Buffalo, NY | intern | [link](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) |
 |  2026-12-18 | Tesla | Software Integration Engineer Intern | Palo Alto, CA | intern | [link](https://www.tesla.com/careers/search/job/292366) |
-|  2026-11-21 | Microsoft | Research Intern - AI System Architecture Modeling and Performance | Hillsboro, OR | intern | [link](https://apply.careers.microsoft.com/careers/job/1970393557077583) |
 |  2026-12-17 | Boston Dynamics | Systems Test Engineer Intern | Waltham, MA | intern | [link](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543) |
 |  2026-12-17 | Extant Aerospace | Test Engineer Intern | Melbourne, FL | intern | [link](https://extantaero.bamboohr.com/careers/206/) |
 |  2026-12-17 | Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | intern | [link](https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern) |
@@ -3565,6 +3516,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-11 | Ralliant | Silicon Photonics Engineer Intern | Beaverton, OR | intern | [link](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
 |  2026-12-11 | Ralliant | Quantum Sensing Engineer Intern - Summer 2027 | Beaverton, OR | intern | [link](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) |
 |  2026-12-11 | Passive Logic | Embedded Systems Engineer Intern - Wireless Product | Holladay, UT | intern | [link](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor) |
+|  2026-12-11 | Torch Technologies | Electrical Engineer Intern | Huntsville, AL | intern | [link](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2285) |
 |  2026-12-11 | Atoms | Electrical Engineer Intern | SF | intern | [link](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002) |
 |  2026-12-11 | Nokia | Optical Sensing Hardware Developer Co-op | New Providence, NJ | intern | [link](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
 |  2026-12-11 | Base Power | Hardware Engineer Intern | San Carlos, CA | intern | [link](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true) |
@@ -3580,7 +3532,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | KLA | System Engineer Intern | Milpitas, CA | intern | [link](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/System-Engineering-Intern_2642445-1) |
 |  2026-12-09 | Crane Co. | Test Engineer Intern | Lynnwood, WA | intern | [link](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) |
 |  2026-12-09 | Danaher | Hardware Engineer Intern | Irvine, CA | intern | [link](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349) |
-|  2026-12-08 | Synopsys | R&D Intern - AI-Driven FPGA | Sunnyvale, CA | intern | [link](https://synopsys.avature.net/careers/JobDetail/20005) |
 |  2026-12-08 | Banner Engineering | Electrical Engineer Intern | Plymouth, MN | intern | [link](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2) |
 |  2026-12-08 | Western Digital | HDD Test Engineer Intern | San Jose, CA | intern | [link](https://jobs.smartrecruiters.com/WesternDigital/744000166076864) |
 |  2026-12-08 | Boston Dynamics | Compute Electrical Engineer Co-op | Waltham, MA | intern | [link](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
@@ -3595,10 +3546,13 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-07 | Austin Sensing Company | R&D Special Projects Engineer Intern | Austin, TX | intern | [link](https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application?embed=true) |
 |  2026-12-07 | Austin Sensing Company | Electrical Engineer Intern | Austin, TX | intern | [link](https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application?embed=true) |
 |  2026-12-07 | Textron | Electrical Engineer 1 Intern | Hunt Valley, Cockeysville, MD | intern | [link](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346597) |
-|  2026-12-07 | Thermo Fisher Scientific | Research & Development Co-op - FIB Technologies Group | Hillsboro, OR | intern | [link](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Co-op--Research---Development_R-01366598-1) |
-|  2026-12-07 | Torch Technologies | Electrical Engineer Intern | Huntsville, AL | intern | [link](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2254-1) |
 |  2026-12-07 | Boston Dynamics | Platform Electrical Engineer Co-op | Waltham, MA | intern | [link](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) |
-|  🆕 2026-12-21 | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | intern | [link](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
+|  2026-12-21 | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | intern | [link](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
+|  🆕 2026-12-21 | Baxter International | Embedded Software Intern - R&D | Raleigh, NC | intern | [link](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
+|  🆕 2026-12-21 | Baxter International | R&D Intern - Electrical Engineering | Round Lake, IL | intern | [link](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
+|  🆕 2026-12-21 | Microchip Technology | Engineering Intern - Product Validation | Chandler, AZ | intern | [link](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
+|  🆕 2026-12-21 | AMETEK | Integrated Production Services Design Intern | Pasadena, CA | intern | [link](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors) |
+|  🆕 2026-12-21 | Analog Devices | Systems Integration Engineering Intern | Wilmington, MA | intern | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445) |
 |  2026-12-05 | Skyworks | Test Engineer Intern | United States | intern | [link](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors) |
 |  2026-12-04 | Coherent | Electrical Engineer Intern | Fremont, CA | intern | [link](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423) |
 |  2026-12-04 | Tactile Medical | Digital Firmware Engineer Intern | Minneapolis, MN | intern | [link](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) |
@@ -3615,7 +3569,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-01 | ASML | Firmware Engineer Intern | San Jose, CA | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390) |
 |  2026-12-01 | Anduril | Optical Engineer Intern | Waltham, MA | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 |  2026-12-01 | Applied Materials | Quantum Technology Engineer Intern | Santa Clara, CA | intern | [link](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) |
-|  2026-12-01 | Cryptic Vector | Electrical Engineer Intern | Cincinnati, OH | intern | [link](https://job-boards.greenhouse.io/crypticvector/jobs/4529916009) |
 |  2026-11-30 | Lattice Semiconductor | Product Engineer Intern | Hillsboro, OR | intern | [link](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103602) |
 |  2026-11-30 | Trimble | Firmware Engineer Intern | Dayton, OH | intern | [link](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) |
 |  2026-11-30 | Trimble | Electrical Engineer Intern | Dayton, OH | intern | [link](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) |
@@ -3638,14 +3591,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-25 | SambaNova Systems | Post-Silicon Validation Engineer Intern | Austin, TX | intern | [link](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004) |
 |  2026-11-24 | SharkNinja | Firmware Engineer Intern - Advanced Development | Needham, MA | intern | [link](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006) |
 |  2026-11-24 | Pennsylvania State University | Electrical Engineer Intern | State College, PA | intern | [link](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512) |
-|  🆕 2026-11-24 | RTX | Systems Engineer Co-op - Summer/Fall 2027 | Cedar Rapids, IA | intern | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127) |
+|  2026-11-24 | RTX | Systems Engineer Co-op - Summer/Fall 2027 | Cedar Rapids, IA | intern | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127) |
 |  2026-11-24 | CHAOS Industries | Hardware Systems Engineer Intern | El Segundo, CA | intern | [link](https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007) |
-|  2026-12-16 | onsemi | Semiconductor Device Engineering Intern | Scottsdale, AZ | intern | [link](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) |
-|  2026-12-16 | Ambiq | Validation Intern | Austin, TX | intern | [link](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
-|  2026-12-16 | Renesas Electronics | Design Verification Intern | Duluth, GA | intern | [link](https://jobs.smartrecruiters.com/RenesasElectronics/744000167507959) |
 |  2026-11-23 | Legrand | Electrical Engineer Intern | Canonsburg, PA | intern | [link](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) |
 |  2026-11-23 | ASML | Electrical Engineer Intern | Wilton, CT | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102) |
 |  2026-11-23 | Marvell | AMS CAD Engineer Intern | Irvine, CA | intern | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571) |
+|  2026-12-16 | onsemi | Semiconductor Device Engineering Intern | Scottsdale, AZ | intern | [link](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) |
+|  2026-12-16 | Ambiq | Validation Intern | Austin, TX | intern | [link](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
+|  2026-12-16 | Renesas Electronics | Design Verification Intern | Duluth, GA | intern | [link](https://jobs.smartrecruiters.com/RenesasElectronics/744000167507959) |
 |  2026-12-15 | Skydio | Camera Systems Engineering Intern | San Mateo, CA | intern | [link](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) |
 |  2026-12-15 | Nokia | Photonic Test Co-op | NYC | intern | [link](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42685) |
 |  2026-12-15 | Infleqtion | Embedded Systems Intern - Hardware Acceleration for QEC | Madison, WI | intern | [link](https://apply.workable.com/coldquanta/j/588EF5FDD7/apply) |
@@ -3696,13 +3649,10 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-07 | Analog Devices | Test Engineering Intern | San Jose, CA | intern | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868) |
 |  2026-12-07 | Marvell | RTL Design Intern | Santa Clara, CA | intern | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1) |
 |  2026-12-07 | Marvell | Synthesis and STA Intern | Santa Clara, CA | intern | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005) |
-|  2026-12-07 | Renesas Electronics | Analog Design Intern | Duluth, GA | intern | [link](https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319) |
 |  2026-12-07 | Analog Devices | PCB Design Co-op | Chelmsford, MA | intern | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) |
 |  2026-12-07 | Robert Bosch Venture Capital | Scalable Firmware Update Systems Intern | Pittsburgh, PA | intern | [link](https://jobs.smartrecruiters.com/BoschGroup/744000165827644) |
 |  2026-12-07 | Firefly Aerospace | Software Engineering Intern | Cedar Park, TX | intern | [link](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) |
 |  2026-12-07 | Austin Sensing Company | Printed Circuit Board Engineering Intern | Austin, TX | intern | [link](https://jobs.ashbyhq.com/austinsensing/67d7327b-8808-4030-bfeb-e7760e397c1e/application?embed=true) |
-|  2026-12-07 | Micron Technology | Advanced Packaging TD Intern - Package Health | Boise, ID | intern | [link](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Advanced-Packaging-TD--Package-Health_JR119553) |
-|  2026-12-07 | Torch Technologies | Electrical Engineering Intern | Huntsville, AL | intern | [link](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255) |
 |  2026-12-07 | Draper | Systems Integration & Test Intern | Cambridge, MA | intern | [link](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
 |  2026-12-04 | ASML | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton, CT | intern | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) |
 |  2026-12-04 | KLA | Systems Engineering Intern | Milpitas, CA | intern | [link](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2) |
@@ -3734,10 +3684,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-24 | Skyworks | Firmware Co-op | United States | intern | [link](https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/?ats=successfactors) |
 |  2026-11-23 | L3Harris Technologies | Specialist, Integration/Test Engineering Intern | Greenville, TX | intern | [link](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) |
 |  2026-11-23 | Micron Technology | DRAM Product Engineering Intern | Manassas, VA | intern | [link](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/DRAM-PE-Intern_JR117440) |
-|  2026-11-21 | Etched | Signal Integrity and Power Integrity Intern | San Jose, CA | intern | [link](https://jobs.ashbyhq.com/etched/45639738-0414-43e2-a5e7-b4acc928d62d/application?embed=true) |
 | ⭐ 2026-12-11 | Intel | Physical Design Engineer | Santa Clara, CA | new-grad | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Physical-Design-Engineer_JR0289948) |
 | ⭐ 2026-12-10 | Qualcomm | Next-Gen High-Speed HBM - LPDDR Memory Controller ASIC Digital Design Engineer - ASIC Engineering | San Diego, CA | new-grad | [link](https://qualcomm.eightfold.ai/careers/job/446722476244) |
-| ⭐ 2026-12-07 | Intel | Silicon Packaging Design Engineer | Hillsboro, OR | new-grad | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Engineer_JR0289142) |
 | ⭐ 2026-12-16 | Arista Networks | Hardware Design Engineer - High Speed Networking | Nashua, NH | new-grad | [link](https://jobs.smartrecruiters.com/AristaNetworks/744000167532719) |
 | ⭐ 2026-12-15 | RTX | Electrical Design Engineer - Traffic Surveillance | Melbourne, FL | new-grad | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-313--1344-S-Babcock-St--BLDG-313/Electrical-Design-Engineer---Traffic-Surveillance--ONSITE-_01894686) |
 | ⭐ 2026-12-14 | Analog Devices | Analog Design Engineer | Colchester, VT | new-grad | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-VT-Colchester/Analog-Design-Engineering_R266807) |
@@ -3747,6 +3695,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-08 | Leidos | Early Career Electrical Design Engineer | Huntsville, AL | new-grad | [link](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Early-Career-Electrical-Design-Engineer_R-00198679) |
 | ◐ 2026-12-02 | Qualcomm | Software Engineer - Software Engineering | Santa Clara, CA | new-grad | [link](https://qualcomm.eightfold.ai/careers/job/446722449905) |
 | ◐ 2026-12-02 | RTX | Associate Software Engineer 1 - CDS - Engine System Software | East Hartford, CT | new-grad | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098) |
+| 🔥◐ 🆕 2026-12-21 | Intel | TD Memory Quality and Reliability Engineer | Santa Clara, CA | new-grad | [link](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/TD-memory-Quality-and-Reliability-Engineer_JR0290032) |
 | ◐ 2026-12-17 | Boston Engineering | Embedded Software Engineer | Waltham, MA | new-grad | [link](https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629) |
 | ◐ 2026-12-17 | Honeywell Aerospace | Software Engineer 1 | Clearwater, FL | new-grad | [link](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131499) |
 | ◐ 2026-12-16 | RTX | Embedded Software Engineer | Cedar Rapids, IA | new-grad | [link](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |
@@ -3775,7 +3724,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-08 | Quantum Space | Flight Software Engineer 1 | Rockville, MD | new-grad | [link](https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009) |
 | ◐ 2026-12-08 | Motorola Solutions | Entry Level Software Engineer | Chicago, IL | new-grad | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668) |
 | ◐ 2026-12-08 | Rocket Lab Corporation | Flight Software Engineer 1 | Littleton, CO | new-grad | [link](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
-| ◐ 2026-12-07 | General Motors | Software Engineer - AV Data Collection | Sunnyvale, CA | new-grad | [link](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1) |
 | ◐ 2026-12-10 | Amazon | Software Development Engineer - Robotics Manipulation and Automation | Seattle, WA | new-grad | [link](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) |
 | ◐ 2026-12-10 | NVIDIA | Research Scientist New Grad - Advanced Packaging | Santa Clara, CA | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378) |
 | ◐ 2026-12-08 | Amazon | Hardware Development Engineer LEO, Early Career 2027, Early Career - 2027 | Seattle, WA | new-grad | [link](https://www.amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027) |
@@ -3784,7 +3732,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ◐ 2026-12-04 | Snap | Embedded Software Engineer - Camera - Level 3 | San Diego, CA | new-grad | [link](https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694) |
 |  2026-12-01 | Amentum | Flight Software Engineer Intern - Software Engineering | Houston, TX | new-grad | [link](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/DOD-SkillBridge-Intern---Software-Engineering_R0176161) |
 |  2026-12-03 | Qualcomm | Engineer – Reliability - Reliability Development Engineering | San Diego, CA | new-grad | [link](https://qualcomm.eightfold.ai/careers/job/446722315862) |
-|  🆕 2026-12-21 | GlobalFoundries | New Product Development Test Engineer New Grad | Richardson, TX | new-grad | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141) |
+|  2026-12-21 | GlobalFoundries | New Product Development Test Engineer New Grad | Richardson, TX | new-grad | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604141) |
+|  🆕 2026-12-21 | Vicor | Associate Electrical Design Product Engineer | Andover, MA | new-grad | [link](https://careers.vicorpower.com/job/Andover-Associate-Electrical-Design-Product-Engineer-MA-01810/1457670700/?ats=successfactors) |
 |  2026-12-01 | NVIDIA | Verification and Validation Engineer | Austin, TX | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Verification-and-Validation-Engineer---New-College-Grad-2026_JR2030676) |
 |  2026-11-30 | NVIDIA | Optical Package Test Engineer New Grad | Santa Clara, CA | new-grad | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525) |
 |  2026-11-24 | Karman Industries | Embedded Software Engineer | LA | new-grad | [link](https://jobs.ashbyhq.com/Karman%20Industries/79d3076d-9b38-4bbd-b956-2bd4d33254d2/application?embed=true) |
@@ -3848,14 +3797,12 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | ASML | System Integration and Test Engineer | San Diego, CA | new-grad | [link](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/System-Integration-and-Test-Engineer_J-00360247) |
 |  2026-12-07 | L3Harris Technologies | Associate Integration & Test Engineer | Wilmington, MA | new-grad | [link](https://jobs.l3harris.com/job/Wilmington-Associate,-Integration-&-Test-Engineering-MA-01887/1456311600/?ats=successfactors) |
 |  2026-12-07 | TTM Technologies | Electrical Engineer 1 | Syracuse, NY | new-grad | [link](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineer-I_R19469) |
-|  2026-12-07 | Elevate Semiconductor | Product Engineer | San Diego, CA | new-grad | [link](https://apply.workable.com/elevate-semiconductor/j/B3BB5C4982/apply) |
-|  2026-12-07 | Hewlett Packard Enterprise | Early Career ASIC Design Verification Engineer | Bloomington, MN | new-grad | [link](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Early-Carrer-ASIC-Design-Verfication-Engineer_1218741-3) |
-|  2026-12-07 | Renesas Electronics | Electrical Engineer | Duluth, GA | new-grad | [link](https://jobs.smartrecruiters.com/RenesasElectronics/744000165823222) |
 |  2026-12-07 | Micron Technology | Product Architecture Engineer New Grad | San Jose, CA | new-grad | [link](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Engineer--Product-Architecture_JR117939) |
 |  2026-12-07 | SpaceX | Electrical Engineer New Grad - Starlink - Starmind | Bastrop, TX | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8930370002) |
 |  2026-12-07 | Diraq | Cryo-Lab Engineer | Chicago, IL | new-grad | [link](https://diraq-2022.careers.hibob.com/jobs/49e94227-6f4f-4d61-9156-08c97771eb29) |
 |  2026-12-07 | Astera Labs | Platform Software Diagnostics Engineer | San Jose, CA | new-grad | [link](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005) |
 |  2026-12-07 | Formlabs | R&D Reliability/Test Engineer – Entry Level | Somerville, MA | new-grad | [link](https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136) |
+|  🆕 2026-12-21 | SAIC | Engineering Technician | Middletown, RI | new-grad | [link](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620202) |
 |  2026-12-05 | Advanced Energy | Test Engineer 1 | Milpitas, CA | new-grad | [link](https://jobs.advanced-energy.com/job/Milpitas-Test-Engineer-I-CA-95035-7439/1456184200/?ats=successfactors) |
 |  2026-12-04 | Woods Hole Oceanographic Institution | Scientific Instrumentation Engineer | Woods Hole, Falmouth, MA | new-grad | [link](https://whoi.wd5.myworkdayjobs.com/WHOI-External/job/Onsite--Woods-Hole-MA/Scientific-Instrumentation-Engineer_JR100693) |
 |  2026-12-04 | Abbott | Electrical Engineer 1 - Neuromodulation | Plano, TX | new-grad | [link](https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Texas---Plano/Electrical-Engineer-I-Neuromodulation_31169127) |
@@ -3875,12 +3822,10 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | Ralliant | Associate Hardware Technician | Beaverton, OR | new-grad | [link](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11404) |
 |  2026-12-18 | Future Tech | Computer Repair Technician | Rancho Dominguez, Compton, CA | new-grad | [link](https://futuretechenterpriseinc.applytojob.com/apply/ZIfgYc5zww/Computer-Repair-Technician-Temporary) |
 |  2026-12-18 | Iron Mountain | Specialist | Brooksville, FL | new-grad | [link](https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs/job/US--FL--Brooksville--2005-Broad-St/Specialist-A_J0111114) |
-|  2026-11-29 | Micron Technology | Product Applications Engineer New Grad | San Jose, CA | new-grad | [link](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Applications-Engineer_JR118104-1) |
 |  2026-11-28 | Vishay Intertechnology | Layout Engineer | San Jose, CA | new-grad | [link](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/San-Jose-CA/Senior-Layout-Engineer-MOSFET_JR-14542) |
 |  2026-12-17 | Textron | Electronics Technician - Instrumentation Lab | Fort Worth, TX | new-grad | [link](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346904) |
 |  2026-11-25 | Mayo Clinic | Embedded Analog Electrical Engineer | Rochester, MN | new-grad | [link](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396397) |
 |  2026-12-16 | Qualitest | Device Operator | Redmond, WA | new-grad | [link](https://careers.quality-ai.com/job/Santa-Clara-Device-Operator-CA-95054/62424844/?ats=successfactors) |
-|  2026-11-21 | SpaceX | New Graduate Engineer - Electrical | Hawthorne, CA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8957873002) |
 |  2026-12-15 | Applied Materials | Engineering Technician | Austin, TX | new-grad | [link](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Engineering-Technician_R2633441) |
 |  2026-12-15 | Ultra Clean Holdings | Engineering Technician 1 | Hillsboro, OR | new-grad | [link](https://recruiting2.ultipro.com/ULT1005UCH/JobBoard/93be8725-1d6c-4162-aba5-e796cf8ea1b5/OpportunityDetail?opportunityId=f521d89d-ca31-41bf-97b5-1d6e89dbe15a) |
 |  2026-12-15 | Mirion Technologies | Hardware Staging Technician - Technician 3 | Carrollton, TX | new-grad | [link](https://jobs.dayforcehcm.com/en-US/mirion/CANDIDATEPORTAL/jobs/2492) |
@@ -3901,10 +3846,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | CTDI | Repair Technician | Haslet, TX | new-grad | [link](https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=413b1374-764b-4646-9b7e-7433e57889f7) |
 |  2026-12-08 | Super Micro Computer | System Repair and Test Technician | San Jose, CA | new-grad | [link](https://jobs.supermicro.com/job/San-Jose-System-Repair-and-Test-Technician-Cali/1456869800/?ats=successfactors) |
 |  2026-12-07 | Nidec | Associate Technician | St. Charles, IL | new-grad | [link](https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAIllinoisSt-Charles-IL/Associate-Technician_R0018864) |
-|  2026-12-07 | Cell Tech | Technician | Tampa, FL | new-grad | [link](https://celltech.bamboohr.com/careers/344/) |
 |  2026-12-07 | Electrosonic | AV Lab Technician | Seattle, WA | new-grad | [link](https://ats.rippling.com/electrosonic-careers/jobs/13c480e9-b9fb-4179-890c-748125e70601) |
 |  2026-12-07 | Spear AI | Junior Technician | Duluth, MN | new-grad | [link](https://jobs.ashbyhq.com/spear-ai/ff031229-baad-4c65-b733-3f49096ca7e4/application?embed=true) |
-|  2026-12-07 | Spear AI | Junior Technician | Falmouth, MA | new-grad | [link](https://jobs.ashbyhq.com/spear-ai/1fd4f649-e61a-4207-b8f7-086698f5b76b/application?embed=true) |
 |  2026-12-04 | Etched | Lab Operations | San Jose, CA | new-grad | [link](https://jobs.ashbyhq.com/etched/0cae576f-00aa-4e16-8838-d5b18382b2e8/application?embed=true) |
 |  2026-12-04 | Vailexa | Engineering Technician | Santa Clara, CA | new-grad | [link](https://job-boards.greenhouse.io/vailexa/jobs/4534481009) |
 |  2026-12-03 | Tesla | Equipment Technician - Assembly & Debug | St. Petersburg, FL | new-grad | [link](https://www.tesla.com/careers/search/job/289234) |
@@ -3913,7 +3856,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-02 | ViaSat | Engineering Technician | Tempe, AZ | new-grad | [link](https://careers.viasat.com/jobs/11238?icims=1&lang=en-us) |
 |  2026-11-30 | Bissell | Test Technician 1 - Electronics Integration and Testing | Grand Rapids, MI | new-grad | [link](https://careers.bissell.com/jobs/10655?icims=1&lang=en-us) |
 |  2026-11-30 | Tesla | Engineering Technician - Sensors | Palo Alto, CA | new-grad | [link](https://www.tesla.com/careers/search/job/291301) |
-|  2026-11-25 | Banner Engineering | Electrical Technician | Minneapolis, MN | new-grad | [link](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=38ca288e-0b85-42f0-98c9-1848af2572db) |
 |  2026-11-24 | CTDI | Repair Technician | Glenville, NY | new-grad | [link](https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=ea4d76c2-f086-46b8-85ed-08deff051bff) |
 |  2026-11-24 | CTDI | Assistant Technician | Charlestown, IN | new-grad | [link](https://recruiting.ultipro.com/COM1019CTDI1/JobBoard/ab728dae-48cf-43af-8869-6b591e5d9495/OpportunityDetail?opportunityId=21c5d540-8fba-4647-86a4-3da37a2be0ce) |
 |  2026-11-24 | CTG | Lab Technician | Morrisville, NC | new-grad | [link](https://careers.ctg.com/jobs/19554?icims=1&lang=en-us) |
@@ -3935,28 +3877,28 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 | ⭐ 2026-12-09 | Anthropic | Chip Physical Design Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506813008) |
 | ⭐ 2026-12-09 | OpenAI | RTL Design Engineer – Interconnect & Network Datapath | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/6cf91ff5-a811-435c-bf93-f3d958896599) |
 | ⭐ 2026-12-08 | Apple | Ergo Mechanical Product Design Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698010) |
-| ⭐ 2026-12-08 | Apple | ASIC Design Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698012) |
-| ⭐ 2026-12-08 | Apple | Haptics Product Design Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698494) |
 | ⭐ 2026-12-04 | Anthropic | Frontend Chip Design Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5500970008) |
 | ⭐ 2026-12-04 | OpenAI | Hardware Design Engineer, AI for Chip Design | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443) |
 | ⭐ 2026-12-01 | DoorDash | Harness / Interconnect Design Engineer (Flex) | Oakland, CA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8433824) |
 | ⭐ 2026-11-23 | Google | ASIC Design Engineer, Cloud TPU | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124040766807777990) |
-| ⭐ 2026-11-21 | Snapchat | PCB Design Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/PCB-Design-Engineer_R0045397-1) |
-| ⭐ 2026-12-15 | Google | Industrial Design CAD Sculptor, Devices and Services | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/88901005470507718) |
+| ⭐ 2026-11-22 | Snapchat | PCB Design Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/PCB-Design-Engineer_R0045397-1) |
+| ◐ 2026-12-15 | Google | Industrial Design CAD Sculptor, Devices and Services | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/88901005470507718) |
 | ◐ 2026-12-14 | Apple | Materials Engineer, Packaging Product Design | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200691003) |
 | ◐ 2026-12-14 | Apple | CAD Software Engineer, Silicon Design Infrastructure | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699588) |
 | ◐ 2026-12-16 | Anduril | PCB Design Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329419007?gh_jid=5329419007) |
 | ◐ 2026-12-14 | SpaceX | BAW Filter Design Engineer (Starlink/Akoustis) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967719002?gh_jid=8967719002) |
 | ◐ 2026-12-09 | Apple | Embedded Software Engineer - Thermal Management | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698588) |
 | ◐ 2026-12-11 | Cerebras | Lead RTL Design Engineer | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/e2beb9e5-4119-4d35-8ba8-811ef817e696) |
-| ◐ 🆕 2026-12-21 | Google | AI and Electronic Design Automation Research Engineer, DeepMind | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/92680349057721030) |
-| ◐ 🆕 2026-12-21 | Google | Data Center Mechanical Engineer, Execution Engineering NASA | San Francisco, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/83237743198380742) |
+| ◐ 🆕 2026-12-22 | Apple | RFIC Validation and Characterization Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701961) |
+| ◐ 🆕 2026-12-22 | Apple | Digital Mixed-Signal Modeling Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700972) |
 | ◐ 2026-12-02 | Anduril | Electrical Design Engineer, Expeditionary Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5314324007?gh_jid=5314324007) |
 | ◐ 2026-12-02 | SpaceX | RF Front-End Module Design Engineer (RFIC Engineering) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002) |
+| ◐ 2026-12-21 | Google | AI and Electronic Design Automation Research Engineer, DeepMind | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/92680349057721030) |
+| ◐ 2026-12-21 | Google | Data Center Mechanical Engineer, Execution Engineering NASA | San Francisco, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/83237743198380742) |
+| ◐ 🆕 2026-12-21 | Apple | SoC Power Binning and Post-Si Optimization Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702338) |
 | ◐ 2026-12-18 | Verkada | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
 | ◐ 2026-12-18 | Google | Lead CPU Design Verification Engineer, gCPU | Mountain View, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/98082284044722886) |
 | ◐ 2026-12-18 | Apple | Silicon Validation and Enablement Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701542) |
-| ◐ 2026-11-21 | SpaceX | Electrical Design Engineer (Starfall Avionics) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957885002?gh_jid=8957885002) |
 |  2026-12-16 | Apple | Manufacturing Quality Engineer (MQE) - Thermal | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699669) |
 |  2026-12-15 | Apple | Analog/Mixed-Signal ATE Test Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699879) |
 |  2026-12-14 | Apple | Silicon Validation Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699330) |
@@ -3975,13 +3917,16 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-04 | Google | Design Verification Engineer, Google Cloud | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/97027899638325958) |
 |  2026-12-02 | Google | Lead CPU Design Verification Engineer, Silicon | Austin, TX, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/102040401350664902) |
 |  2026-12-02 | Google | Data Center Metro Mechanical Engineer | Amarillo, TX, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124787372784001734) |
+|  2026-12-21 | Anduril | NX CAD Support Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5334019007?gh_jid=5334019007) |
+|  🆕 2026-12-21 | Anduril | Thermal Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323604007?gh_jid=5323604007) |
+|  2026-12-21 | SpaceX | Mechanical Engineer - Optical, Satellites (Starlink)    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961919002?gh_jid=8961919002) |
 |  2026-12-18 | Apple | Display Silicon Architect | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701382) |
-|  🆕 2026-11-25 | Google | Data Center Mechanical Engineer | Bridgeport, AL, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/74126907456529094) |
+|  2026-11-25 | Google | Data Center Mechanical Engineer | Bridgeport, AL, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/74126907456529094) |
 |  2026-11-23 | OpenAI | Optical Mechanical Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/0cbc1196-37ee-4c41-b02b-12653309a8f7) |
+|  2026-11-22 | Snapchat | Integrated Circuit Design Verification Engineer | Vancouver, WA - 805 Broadway | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Vancouver-WA---805-Broadway/Integrated-Circuit-Design-Verification-Engineer_R0046055) |
 |  2026-12-18 | Lambda Labs | Data Center Mechanical SME- Operations | Remote, USA | full-time | [link](https://jobs.ashbyhq.com/Lambda/b9f8ecef-5877-48a0-8e9b-fd8c7d65800b) |
 |  2026-12-18 | SpaceX | HVAC Technician, Mobile Construction  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8993203002?gh_jid=8993203002) |
 |  2026-12-18 | SpaceX | Materials Engineer, Metallurgy (Raptor) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8991160002?gh_jid=8991160002) |
-|  2026-11-21 | Snapchat | Integrated Circuit Design Verification Engineer | Vancouver, WA - 805 Broadway | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Vancouver-WA---805-Broadway/Integrated-Circuit-Design-Verification-Engineer_R0046055) |
 |  2026-12-15 | Google | CPU RTL Design Lead | Austin, TX, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/78149443903201990) |
 |  2026-12-17 | SpaceX | Mechanical Engineer, Infrastructure (Palo Alto) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987889002?gh_jid=8987889002) |
 |  2026-12-17 | SpaceX | Supplier Development Engineer, Mechanical (Starshield) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8990987002?gh_jid=8990987002) |
@@ -3997,21 +3942,22 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-11 | Anduril | Mechanical Engineer, Roadrunner | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5324370007?gh_jid=5324370007) |
 |  2026-12-11 | SpaceX | Materials Engineer, Welding (Starship) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980137002?gh_jid=8980137002) |
 |  2026-12-11 | SpaceX | Mechanical Engineer (Supercomputer) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8982836002?gh_jid=8982836002) |
-|  🆕 2026-12-07 | Warner Bros Games | Commercial HVAC Technician | GA Atlanta 1050 Techwood Drive NW | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/GA-Atlanta-1050-Techwood-Drive-NW/Commercial-HVAC-Technician_R000110152) |
 |  2026-12-10 | SpaceX | Mechanical Engineer, NDE (Blades and Vanes Foundry) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8979246002?gh_jid=8979246002) |
 |  2026-12-09 | SpaceX | Mechanical Engineer, Fluids Systems (Supercomputer) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980220002?gh_jid=8980220002) |
 |  2026-12-08 | SpaceX | Mechanical Engineer, Optomechanical & Networking (Starmind) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8976656002?gh_jid=8976656002) |
+|  2026-12-03 | Google | Physical Design Lead, ASIC | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/90272568916746950) |
 |  2026-12-07 | Anduril | Mechanical Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318908007?gh_jid=5318908007) |
 |  2026-12-07 | Anduril | Mechanical Engineer, Missiles | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318932007?gh_jid=5318932007) |
-|  2026-12-03 | Google | Physical Design Lead, ASIC | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/90272568916746950) |
-|  2026-12-04 | Anduril | Product Sourcing Engineer, Mechanical | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007) |
+|  🆕 2026-12-21 | SpaceX | CAD Specialist – Power & Infrastructure  | Southaven, MS | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994649002?gh_jid=8994649002) |
+|  🆕 2026-12-21 | SpaceX | CAD Specialist – Power & Infrastructure  | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994647002?gh_jid=8994647002) |
 |  2026-12-04 | Anduril | Product Sourcing Engineer, Mechanical | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303602007?gh_jid=5303602007) |
+|  2026-12-04 | Anduril | Product Sourcing Engineer, Mechanical | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317442007?gh_jid=5317442007) |
 |  2026-12-04 | SpaceX | Design Verification Engineer (Irvine) | Irvine, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971677002?gh_jid=8971677002) |
 |  2026-12-04 | SpaceX | Mechanical Engineer, Soft Goods Manufacturing | Bloomfield, CT | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8973441002?gh_jid=8973441002) |
 |  2026-12-04 | SpaceX | Mechanical Engineer (Starlink Components) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8973054002?gh_jid=8973054002) |
 |  2026-12-04 | SpaceX | Site Reliability Engineer (Silicon Engineering)    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8973113002?gh_jid=8973113002) |
-|  2026-12-03 | SpaceX | Design Verification Engineer (Silicon Engineering) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971654002?gh_jid=8971654002) |
 |  2026-12-03 | SpaceX | Design Verification Engineer (Silicon Engineering) | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971638002?gh_jid=8971638002) |
+|  2026-12-03 | SpaceX | Design Verification Engineer (Silicon Engineering) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971654002?gh_jid=8971654002) |
 |  2026-12-03 | SpaceX | RFIC Test Engineer (Starshield Silicon) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971801002?gh_jid=8971801002) |
 |  2026-12-01 | SpaceX | Antenna Engineer (Starship) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966489002?gh_jid=8966489002) |
 |  2026-12-01 | SpaceX | Mechanical Engineer, Dynamics & Satellite Structures (Starmind) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966394002?gh_jid=8966394002) |
@@ -4026,9 +3972,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-25 | SpaceX | FPGA Engineer (Raptor) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8963020002?gh_jid=8963020002) |
 |  2026-11-25 | SpaceX | Propulsion Engineer, Thermal & Fluid Analysis (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8947790002?gh_jid=8947790002) |
 |  2026-11-25 | SpaceX | Thermal Engineer, Thermal & Fluid Analysis (Starship)  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8950033002?gh_jid=8950033002) |
-|  2026-12-16 | SpaceX | Thermal Hardware Specialist (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989989002?gh_jid=8989989002) |
-|  2026-11-23 | Anduril | Mechanical Engineer, Mechanisms & Vehicle Structures | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5225973007?gh_jid=5225973007) |
 |  2026-11-23 | Cerebras | Manufacturing Engineer - Mechanical | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/13d0e34f-51e6-4267-a9c4-98e5ef0d74bc) |
+|  2026-11-23 | Anduril | Mechanical Engineer, Mechanisms & Vehicle Structures | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5225973007?gh_jid=5225973007) |
+|  2026-12-16 | SpaceX | Thermal Hardware Specialist (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989989002?gh_jid=8989989002) |
 |  2026-12-14 | SpaceX | Antenna Test Lab Specialist, Satellites (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8977610002?gh_jid=8977610002) |
 |  2026-12-10 | SpaceX | Integration Technician (Starship) - Mechanical   | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981365002?gh_jid=8981365002) |
 |  2026-12-08 | SpaceX | Sourcing Specialist, Mechanical (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952926002?gh_jid=8952926002) |
@@ -4037,12 +3983,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | SpaceX | HVAC Technician | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962605002?gh_jid=8962605002) |
 |  2026-11-30 | SpaceX | HVAC Technician | Vandenberg, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961609002?gh_jid=8961609002) |
 
-## Other (1073 recent)
+## Other (1090 recent)
 
 | Posted | Company | Role | Location | Level · Term | Apply |
 |---|---|---|---|---|---|
 | ◐ 2026-12-16 | Amazon | 2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD) | Seattle, WA | intern | [link](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) |
-| ◐ 2026-12-03 | Amazon | Robotics - System Admin Engineer Intern 2027 | Austin, TX | intern | [link](https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027) |
+| ◐ 🆕 2026-12-21 | Airbnb | Legal Intern, Policy | United States | intern | [link](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
+| ◐ 🆕 2026-12-21 | Apple | ESCI Safer Design & Manufacturing Intern | United States of America | intern | [link](https://jobs.apple.com/en-us/details/200683925) |
+|  2026-12-03 | Amazon | Robotics - System Admin Engineer Intern 2027 | Austin, TX | intern | [link](https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027) |
 |  2026-12-17 | Stripe | Finance & Strategy Intern | San Francisco, New York | intern | [link](https://stripe.com/jobs/search?gh_jid=8496305) |
 |  2026-12-14 | NBCUniversal (DreamWorks) | NBC Connecticut Investigative & Consumer Intern - Summer 2027 | Hartford, Connecticut | intern | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167014879) |
 |  2026-12-14 | Amazon | Marketing Intern - Fauna Robotics, Summer 2027 | New York, NY | intern | [link](https://www.amazon.jobs/en/jobs/10628252/marketing-intern-fauna-robotics-summer-2027) |
@@ -4053,6 +4001,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | NBCUniversal (DreamWorks) | NBC Bay Area - News Internship  – Spring 2027 | San Jose, CALIFORNIA | intern | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000166029138) |
 |  2026-12-08 | NBCUniversal (DreamWorks) | Telemundo Area de la Bahia 48 - News Internship  – Spring 2027 | San Jose, CALIFORNIA | intern | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000166026480) |
 |  2026-12-07 | NBCUniversal (DreamWorks) | NBC Connecticut Reporter Intern - Summer 2027 | Hartford, Connecticut | intern | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165801504) |
+|  2026-12-01 | Airbnb | Legal Intern, Privacy | United States | intern | [link](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
+|  2026-12-01 | Airbnb | Legal Intern, Tax | United States | intern | [link](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 |  2026-12-01 | Robinhood | Capital Markets Intern (Summer 2027) | New York, NY | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
 |  2026-12-01 | Robinhood | Corporate and Commercial Legal Intern (Summer 2027) | Washington, DC | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) |
 |  2026-12-01 | Robinhood | Corporate Systems Intern (Summer 2027) | Menlo Park, CA | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
@@ -4067,11 +4017,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-01 | Robinhood | Internal Communications Intern (Summer 2027) | New York, NY | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
 |  2026-12-01 | Robinhood | Investor Relations Intern (Summer 2027) | New York, NY | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891) |
 |  2026-12-01 | Robinhood | Product Regulatory and Privacy Intern (Summer 2027) | New York, NY; Washington, DC | intern | [link](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
-|  2026-12-01 | Airbnb | Legal Intern, Privacy | United States | intern | [link](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
-|  2026-12-01 | Airbnb | Legal Intern, Tax | United States | intern | [link](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 |  2026-12-01 | Anduril | 2027 Optical Engineer Intern | Boulder, Colorado, United States; Waltham, Massachusetts, United States | intern | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
 |  2026-12-18 | Crusoe | Procurement / Strategic Sourcing Intern, Summer 2027 | Denver, CO - US | intern | [link](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) |
-|  🆕 2026-11-21 | Activision Blizzard King | Activision 2027 Summer Internships - MBA | Santa Monica | intern | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Santa-Monica/Activision-2027-Summer-Internships---MBA_R027990) |
 |  2026-12-10 | Waymo | 2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation | Mountain View, CA, USA  | intern | [link](https://careers.withwaymo.com/jobs?gh_jid=8471060) |
 |  2026-12-10 | SpaceX | Summer 2027 Internship/Co-op | Flexible - Any SpaceX Site | intern | [link](https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002) |
 |  2026-12-07 | Crusoe | Legal Intern | Denver, CO - US | intern | [link](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6) |
@@ -4079,10 +4026,11 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | Amazon | Business Developer (Sales) - Early Career - 2027, Amazon Shipping | Bellevue, WA | new-grad | [link](https://www.amazon.jobs/en/jobs/10616956/business-developer-sales-early-career-2027-amazon-shipping) |
 |  2026-12-07 | SpaceX | New Graduate Engineer, Chemical & Materials - '26/'27 (Starlink/Starmind) | Bastrop, TX | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8931175002?gh_jid=8931175002) |
 |  2026-12-07 | SpaceX | New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind) | Bastrop, TX | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8930370002?gh_jid=8930370002) |
+|  🆕 2026-12-21 | SpaceX |  Starlink Production Technician   - Entry Level | Redmond, WA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8995844002?gh_jid=8995844002) |
 |  2026-11-30 | Anduril | 2027 New Grad Optical Engineer | Waltham, Massachusetts, United States | new-grad | [link](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007) |
-|  2026-11-21 | SpaceX | New Graduate Engineer, Electrical (Starfall) | Hawthorne, CA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8957873002?gh_jid=8957873002) |
-|  2026-11-30 | SpaceX | Production Technician - Entry Level | Redmond, WA | new-grad | [link](https://boards.greenhouse.io/spacex/jobs/8966278002?gh_jid=8966278002) |
 | ◐ 2026-12-07 | Anduril | Propulsion Engineer, Subsonic Missiles (Air Breathing Engine Integration) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311809007?gh_jid=5311809007) |
+| ◐ 🆕 2026-12-21 | Robinhood | Analytics Engineer, Finance & Strategy | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636) |
+| ◐ 2026-12-21 | Apple | Power System Design and Integration Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702264) |
 | ◐ 2026-12-19 | Anthropic | Finance Systems Integration Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5515771008) |
 | ◐ 2026-12-18 | Robinhood | Support Engineer | Denver, CO | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950) |
 | ◐ 2026-12-18 | Snowflake | Associate Account Engineer | US-CA-Menlo Park | full-time | [link](https://jobs.ashbyhq.com/snowflake/2b0155a2-5491-4451-b2fa-5a4354d87e68) |
@@ -4093,14 +4041,12 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-17 | Apple | Wireless RF Compliance Validation Engineer (SAR/MPE) | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699928) |
 |  2026-12-17 | Apple | Advanced Manufacturing Engineer - SoftGoods  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698381) |
 |  2026-12-17 | Apple | Advanced Manufacturing Engineer – Vision Products Group | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200666806) |
-|  2026-12-16 | Apple | Power System Design and Integration Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200683974) |
 |  2026-12-16 | Apple | Hardware Systems Integration Engineer - Apple Watch | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699978) |
 |  2026-12-16 | Apple | Manufacturing Quality Engineer (MQE) - Watch | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699624) |
-|  2026-12-15 | Anthropic | Legal Operations Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510279008) |
 |  2026-12-15 | Twilio | AV & Event Engineer | San Francisco, California | full-time | [link](https://job-boards.greenhouse.io/twilio/jobs/8478015) |
-|  2026-12-15 | Robinhood | Applications Engineer, Corporate Systems | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8348044?t=gh_src=&gh_jid=8348044) |
 |  2026-12-15 | Asana | Designated Support Engineer NAMER | San Francisco | full-time | [link](https://www.asana.com/jobs/apply/8304617?gh_jid=8304617) |
-|  2026-12-15 | Apple | Plastic Tooling Engineer  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699766) |
+|  2026-12-15 | Robinhood | Applications Engineer, Corporate Systems | Menlo Park, CA | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8348044?t=gh_src=&gh_jid=8348044) |
+|  2026-12-15 | Anthropic | Legal Operations Engineer | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510279008) |
 |  2026-12-15 | Apple | Performance Qualification Engineer, PCC Release Engineering | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699881) |
 |  2026-12-15 | Apple | RF Requirements and Standards Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699839) |
 |  2026-12-15 | Apple | Display Electrical Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699599) |
@@ -4116,17 +4062,34 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | Apple | Display Core Technology Electrical Engineer | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698563) |
 |  2026-12-09 | Apple | Power Integrity Engineer - iPhone  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698629) |
 |  2026-12-08 | Figma | Marketing Engineer, GTM | San Francisco, CA • New York, NY • United States | full-time | [link](https://boards.greenhouse.io/figma/jobs/6280180004?gh_jid=6280180004) |
-|  2026-12-08 | Apple | Hardware  System Design Electrical Engineer - iPhone Devboard | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698528) |
+|  2026-12-22 | Apple | US - Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/114438158) |
 |  2026-12-07 | Anthropic | Supplier Industrialization Engineer | Austin, TX; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5504201008) |
 |  2026-12-07 | OpenAI | Manufacturing Optical Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/495e46c2-a621-46a8-b343-392c8e64bbf4) |
 |  2026-12-21 | Mercury | Marketing Compliance Specialist | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | full-time | [link](https://job-boards.greenhouse.io/mercury/jobs/6292903004) |
+|  🆕 2026-12-21 | Robinhood | Crypto Compliance Lead, Marketing Communications | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8508235?t=gh_src=&gh_jid=8508235) |
+|  🆕 2026-12-21 | Anthropic | Biosecurity Policy Lead | Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5517744008) |
+|  🆕 2026-12-21 | Anthropic | Corporate Compliance Officer | New York City, NY; San Francisco, CA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5515236008) |
+|  🆕 2026-12-21 | Anthropic | Privacy Governance Lead | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5515831008) |
+|  🆕 2026-12-21 | Anthropic | Sanctions Operations Analyst | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5515221008) |
+|  🆕 2026-12-21 | DoorDash | Premium Onboarding Partner (POP) | Tempe, AZ | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8507473) |
+|  2026-12-21 | OpenAI | GTM Strategy & Operations, Commercial | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12) |
 |  2026-12-21 | OpenAI | Technical Threat Investigator (Violent Activities) | New York City | full-time | [link](https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0) |
-|  2026-12-21 | Apple | US - Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/114438158) |
-|  🆕 2026-12-21 | Apple | Global Insights & Support Analyst Lead | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697607) |
-|  🆕 2026-12-20 | Warner Bros Games | Inventory Operations Associate (REG FT) | IL Chicago 676 N. Michigan Ave | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/IL-Chicago-676-N-Michigan-Ave/Inventory-Operations-Associate--REG-FT-_R000109987) |
+|  2026-12-21 | NBCUniversal (DreamWorks) | Inventory Control Analyst | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000168316700) |
+|  2026-12-21 | NBCUniversal (DreamWorks) | Content Producer, NBC Sports Boston | Needham, Massachusetts | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000168316949) |
+|  🆕 2026-12-21 | NBCUniversal (DreamWorks) | Sales Planner, Sports | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000168305459) |
+|  🆕 2026-12-21 | NBCUniversal (DreamWorks) | Sign Shop Associate | Brooklyn, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000168281795) |
+|  🆕 2026-12-21 | Apple | Artist Bookings and Promotions Coordinator | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700506) |
+|  2026-12-21 | Apple | US-Operations Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200702253) |
+|  2026-12-21 | Apple | Global Insights & Support Analyst Lead | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697607) |
 |  2026-12-02 | NBCUniversal (DreamWorks) | Field Broadcast Engineer | Miami, Florida | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164898934) |
 |  2026-12-07 | Cloudflare | Cloudforce One REACT Analyst | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8448304?gh_jid=8448304) |
-|  🆕 2026-12-21 | Anduril | Sustaining Hardware Engineer, Imaging  | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333045007?gh_jid=5333045007) |
+|  🆕 2026-12-21 | Box | Enterprise Solutions Engineer | New York, NY, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8506365) |
+|  🆕 2026-12-21 | Verkada | Hardware Engineer (Summer Co-Op 2027) | San Mateo, CA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5331186007) |
+|  🆕 2026-12-21 | Anduril | Manufacturing Engineer, Avionics Production | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333432007?gh_jid=5333432007) |
+|  2026-12-21 | Anduril | Sustaining Hardware Engineer, Imaging  | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333045007?gh_jid=5333045007) |
+|  🆕 2026-12-21 | SpaceX | Lead Electrical Engineer (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8985773002?gh_jid=8985773002) |
+|  🆕 2026-12-21 | SpaceX | Process Engineer, Industrial Water Treatment (Starship) | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969486002?gh_jid=8969486002) |
+|  🆕 2026-12-21 | SpaceX | Process Engineer, MCM Manufacturing - Satellites (Starlink)  | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994891002?gh_jid=8994891002) |
 |  2026-12-19 | Scopely | D2C Payments Lead | US - Culver City, California, United States; US - San Francisco, California, United States | full-time | [link](https://job-boards.greenhouse.io/scopely/jobs/5508820008?gh_jid=5508820008) |
 |  2026-12-19 | Supabase | Support Associate | Remote, AMER | full-time | [link](https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902) |
 |  2026-12-19 | Snowflake | Workplace Coordinator | US-NY-New York | full-time | [link](https://jobs.ashbyhq.com/snowflake/dfb5f245-c9a2-431a-bdaf-8d2a329b4d7d) |
@@ -4134,18 +4097,18 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-19 | Apple | Engineering Program Specialist - R&D Source | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200695231) |
 |  2026-12-19 | Apple | Commercial Management Analyst, Apple Retail | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701902) |
 |  2026-12-01 | Plaid | Integrations Operations Engineer | San Francisco HQ | full-time | [link](https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07) |
-|  2026-12-18 | Stripe | Product Lead, Terminal Hardware | San Francisco, California | full-time | [link](https://stripe.com/jobs/search?gh_jid=8477061) |
-|  2026-12-18 | Anthropic | Financial Controls & Governance, Corporate Controllership | San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5514347008) |
 |  2026-12-18 | Pinterest | IT Helpdesk Specialist II | San Francisco, CA, US; Remote, US | full-time | [link](https://www.pinterestcareers.com/jobs/?gh_jid=8495523) |
-|  2026-12-18 | GitLab | Community & Belonging Partner | Remote | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8974387002) |
+|  2026-12-18 | GitLab | Community & Belonging Partner | Remote | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8974434002) |
 |  2026-12-18 | Robinhood | Workplace Operations Specialist | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277) |
 |  2026-12-18 | Affirm | Loan Funding & Servicing Operations Lead    | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8237191003) |
 |  2026-12-18 | Affirm | Security Risk Management Lead (Security Risk & Compliance) | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8227076003) |
+|  2026-12-18 | CD Projekt Red | Expert Writer | Boston, MA | full-time | [link](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167909649) |
+|  2026-12-18 | Stripe | Product Lead, Terminal Hardware | San Francisco, California | full-time | [link](https://stripe.com/jobs/search?gh_jid=8477061) |
+|  2026-12-18 | Anthropic | Financial Controls & Governance, Corporate Controllership | San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5514347008) |
 |  2026-12-18 | DoorDash | Associate, Strategy and Operations Fraud | United States - Remote | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8502135) |
 |  2026-12-18 | DoorDash | Fraud Insights Operations Analyst | Tempe, AZ | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8500901) |
 |  2026-12-18 | DoorDash | Shift Lead - Delano | Wichita, KS | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8502176) |
 |  2026-12-18 | DoorDash | Supervisor, MXO Catering Support (AM Shift) | Tempe, AZ | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8500304) |
-|  2026-12-18 | CD Projekt Red | Expert Writer | Boston, MA | full-time | [link](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167909649) |
 |  2026-12-18 | OpenAI | Strategy & Operations Programs, Support | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5) |
 |  2026-12-18 | NBCUniversal (DreamWorks) | Politics Reporter, Breaking & Live, NBC News Digital | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167970678) |
 |  2026-12-18 | NBCUniversal (DreamWorks) | Copy of Politics Reporter, Breaking & Live, NBC News Digital | Washington, DC | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167970619) |
@@ -4160,17 +4123,17 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | Apple | Communication Creative Strategist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200700452) |
 |  2026-12-18 | Apple | Americas Retail Fulfillment Operations-Supply Demand Planner | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701305) |
 |  2026-12-18 | Apple | US-Business Pro | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701471) |
-|  2026-12-17 | Stripe | Finance & Strategy Analyst Rotational Program | San Francisco | full-time | [link](https://stripe.com/jobs/search?gh_jid=8325189) |
-|  2026-12-17 | Datadog | Legal Operations Analyst | New York, New York, USA | full-time | [link](https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463) |
+|  2026-12-17 | Chime | IT Support Technician | New York, NY, USA | full-time | [link](https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002) |
 |  2026-12-17 | Reddit | Revenue Strategy & Operations Lead | New York City, NY | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8498140) |
+|  2026-12-17 | Airbnb | Programs and Business Operations Lead, Partnerships | San Francisco, United States | full-time | [link](https://careers.airbnb.com/positions/8485956?gh_jid=8485956) |
 |  2026-12-17 | Robinhood | PeopleX Operations Specialist | Chicago, IL; Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344) |
 |  2026-12-17 | Coinbase | Inbound Specialist II, Premium & Wealth | Charlotte, NC | full-time | [link](https://www.coinbase.com/careers/positions/8499597?gh_jid=8499597) |
-|  2026-12-17 | Airbnb | Programs and Business Operations Lead, Partnerships | San Francisco, United States | full-time | [link](https://careers.airbnb.com/positions/8485956?gh_jid=8485956) |
-|  2026-12-17 | Chime | IT Support Technician | New York, NY, USA | full-time | [link](https://boards.greenhouse.io/chime/jobs/8986901002?gh_jid=8986901002) |
+|  2026-12-17 | CD Projekt Red | Tax Expert | Boston, MA | full-time | [link](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167771559) |
+|  2026-12-17 | Stripe | Finance & Strategy Analyst Rotational Program | San Francisco | full-time | [link](https://stripe.com/jobs/search?gh_jid=8325189) |
+|  2026-12-17 | Datadog | Legal Operations Analyst | New York, New York, USA | full-time | [link](https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463) |
 |  2026-12-17 | DoorDash | Representative, Marketplace Quality | Tempe, AZ | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8497491) |
 |  2026-12-17 | Ramp | Bank Controller | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/611472be-800f-4c85-907d-d864d515fbe2) |
 |  2026-12-17 | Notion | Video Lead | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/7fd77861-6fe7-45ba-958a-97ebe33f642d) |
-|  2026-12-17 | CD Projekt Red | Tax Expert | Boston, MA | full-time | [link](https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167771559) |
 |  2026-12-17 | OpenAI | Partner Programs Lead | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/e4ae48d1-e212-4ab2-a008-27b907e53271) |
 |  2026-12-17 | OpenAI | Deployment Lead, Physical Engineering | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a) |
 |  2026-12-17 | OpenAI | Forward Deployment Strategy & Operations | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/e86c5c00-30b7-4f96-a757-bf85629902b9) |
@@ -4178,12 +4141,17 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-17 | NBCUniversal (DreamWorks) | Sales Planner | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167756520) |
 |  2026-12-17 | NBCUniversal (DreamWorks) | Associate, Account Management | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167751499) |
 |  2026-12-17 | NBCUniversal (DreamWorks) | Photographer | San Diego, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167744119) |
-|  2026-12-17 | NBCUniversal (DreamWorks) | Inventory Control Analyst | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167742022) |
 |  2026-12-17 | NBCUniversal (DreamWorks) | Account Services Representative | Chicago, ILLINOIS | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167715455) |
 |  2026-12-17 | Apple | EHS Content & Events Production Lead | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698833) |
 |  2026-12-17 | Apple | US-Expert | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200701026) |
 |  2026-12-19 | Anduril | Manufacturing Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329973007?gh_jid=5329973007) |
 |  2026-11-25 | Take-Two | Executive IT Support Engineer | Austin, Texas, United States | full-time | [link](https://job-boards.greenhouse.io/taketwo/jobs/8355949) |
+|  2026-12-16 | Take-Two | Employee Relations Specialist | Austin, Texas, United States | full-time | [link](https://job-boards.greenhouse.io/taketwo/jobs/8474040) |
+|  2026-12-16 | Take-Two | Partner Insights Strategist | New York, NY, USA | full-time | [link](https://job-boards.greenhouse.io/taketwo/jobs/8486169) |
+|  2026-12-16 | Together AI | CX Operations Technical Specialist | San Francisco | full-time | [link](https://job-boards.greenhouse.io/togetherai/jobs/5326799007) |
+|  2026-12-16 | Airbnb | Business Operations and Growth Lead | United States  | full-time | [link](https://careers.airbnb.com/positions/8474208?gh_jid=8474208) |
+|  2026-12-16 | Airbnb | Market Associate | California, United States, Oregon, United States, Washington, United States, Hawaii, United States | full-time | [link](https://careers.airbnb.com/positions/8496231?gh_jid=8496231) |
+|  2026-12-16 | PlayStation (SIE) | Paid Media Programs | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6240812004) |
 |  2026-12-16 | Anthropic | Business Value Advisor | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503592008) |
 |  2026-12-16 | Anthropic | Finance & Strategy Compute, Non-Accelerator | New York City, NY; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5509049008) |
 |  2026-12-16 | Anthropic | Geopolitics Analyst, Policy | Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5477723008) |
@@ -4191,15 +4159,11 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-16 | Anthropic | SOX and Internal Audit, Corporate Accounting | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5513054008) |
 |  2026-12-16 | Anthropic | SOX, Order-to-Cash | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5512234008) |
 |  2026-12-16 | Databricks | Technical Insider Risk Investigator | San Francisco, California | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8987604002) |
-|  2026-12-16 | Take-Two | Employee Relations Specialist | Austin, Texas, United States | full-time | [link](https://job-boards.greenhouse.io/taketwo/jobs/8474040) |
-|  2026-12-16 | Take-Two | Partner Insights Strategist | New York, NY, USA | full-time | [link](https://job-boards.greenhouse.io/taketwo/jobs/8486169) |
 |  2026-12-16 | MongoDB | Business Operations Analyst | New York City | full-time | [link](https://www.mongodb.com/careers/job/?gh_jid=8488379) |
-|  2026-12-16 | Airbnb | Business Operations and Growth Lead | United States  | full-time | [link](https://careers.airbnb.com/positions/8474208?gh_jid=8474208) |
-|  2026-12-16 | Airbnb | Market Associate | California, United States, Oregon, United States, Washington, United States, Hawaii, United States | full-time | [link](https://careers.airbnb.com/positions/8496231?gh_jid=8496231) |
-|  2026-12-16 | Together AI | CX Operations Technical Specialist | San Francisco | full-time | [link](https://job-boards.greenhouse.io/togetherai/jobs/5326799007) |
-|  2026-12-16 | PlayStation (SIE) | Paid Media Programs | United States, San Mateo, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6240812004) |
 |  2026-12-16 | DoorDash | Associate, Retail Partnerships | New York, NY; San Francisco, CA; Los Angeles, CA; Chicago, IL  | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8494600) |
 |  2026-12-16 | DoorDash | SMB Business Development Executive I | Seattle, WA; Los Angeles, CA; Chicago, IL; Atlanta, GA; Miami, FL; Washington D.C.; Denver, CO; Salt Lake City, UT; Portland, OR   | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8491506) |
+|  🆕 2026-12-16 | DoorDash | Team Lead, Vendor – Business Growth | Atlanta, GA; Charlotte, NC; Dallas, TX; Detroit, MI; Minneapolis, MN; Phoenix, AZ; Portland, OR; Raleigh, NC; Salt Lake City, UT; Tampa, FL | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8495775) |
+|  🆕 2026-12-16 | DoorDash | Team Lead, Vendor – Emerging Bets | Atlanta, GA; Charlotte, NC; Dallas, TX; Detroit, MI; Minneapolis, MN; Phoenix, AZ; Portland, OR; Raleigh, NC; Salt Lake City, UT; Tampa, FL | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8495562) |
 |  2026-12-16 | Perplexity | Strategic Finance Lead - Sales | San Francisco | full-time | [link](https://jobs.ashbyhq.com/Perplexity/107abf86-a005-4dc5-adb0-6ee421098944) |
 |  2026-12-16 | Plaid | Strategic Finance, GTM & Revenue | New York City Office | full-time | [link](https://jobs.ashbyhq.com/plaid/a342fecf-4607-42bb-9dce-2952cfa6ad33) |
 |  2026-12-16 | Notion | Internal Communications Lead, EPD | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/fa8774a1-cf25-4837-913f-a295d1aa93da) |
@@ -4218,20 +4182,18 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-16 | Apple | L&D Program Lead - AMR | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699825) |
 |  2026-12-16 | Apple | Americas Logistics-System Configuration Analyst | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699367) |
 |  2026-12-16 | Apple | SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699862) |
+|  2026-11-22 | Snapchat | Electrical Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Electrical-Engineer_H226EE1) |
 |  2026-12-18 | Anduril | Electrical Engineer, Warfighter Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331291007?gh_jid=5331291007) |
 |  2026-12-18 | Anduril | Weapons Integration Engineer  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331142007?gh_jid=5331142007) |
 |  2026-12-18 | SpaceX | Automation & Controls Engineer, Insource Manufacturing (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8991917002?gh_jid=8991917002) |
 |  2026-12-18 | SpaceX | Lead Electrical Engineer (Power Plant)    | Southaven, MS | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8990066002?gh_jid=8990066002) |
 |  2026-12-18 | SpaceX | Supplier Development Engineer, Materials and Special Processes (Satellites) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986169002?gh_jid=8986169002) |
-|  2026-11-21 | Snapchat | Electrical Engineer | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Electrical-Engineer_H226EE1) |
-|  🆕 2026-11-21 | Warner Bros Games | Associate BIT Field Engineer | DC Washington 820 1st Street NE | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/Associate-BIT-Field-Engineer_R000098795) |
-|  🆕 2026-11-21 | Warner Bros Games | Broadcast IT Field Engineer | DC Washington 820 1st Street NE | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/BIT-Field-Engineer_R000093788) |
+|  2026-12-15 | Remedy | Care Coordinator | Remote, US | full-time | [link](https://job-boards.greenhouse.io/remedy/jobs/8986648002) |
+|  2026-12-15 | Roblox | Lead, Payment Risk Operations | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8474122?gh_jid=8474122) |
 |  2026-12-15 | Anthropic | Finance Systems Analyst, Tax | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510796008) |
 |  2026-12-15 | Anthropic | Policy Development, Safety Practices & Standards | New York City, NY; San Francisco, CA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5511630008) |
 |  2026-12-15 | Anthropic | SOX and Internal Audit Lead, IT | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5512137008) |
 |  2026-12-15 | Anthropic | Transaction Specialist | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510789008) |
-|  2026-12-15 | Roblox | Lead, Payment Risk Operations | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8474122?gh_jid=8474122) |
-|  2026-12-15 | Remedy | Care Coordinator | Remote, US | full-time | [link](https://job-boards.greenhouse.io/remedy/jobs/8986648002) |
 |  2026-12-15 | Supabase | Product Lead - Analytics & OLAP | Remote, Global | full-time | [link](https://jobs.ashbyhq.com/supabase/0cb7cb9d-adf2-4820-975e-f4ddd2028b01) |
 |  2026-12-15 | ElevenLabs | Global Banking & Financial Services Industry Lead | United States | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/8087977b-f97b-489e-b144-c9444e3d04ad) |
 |  2026-12-15 | ElevenLabs | Global Healthcare Industry Lead | United States | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf) |
@@ -4240,29 +4202,27 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-15 | OpenAI | GTM Strategy & Operations, Technical Success (AAA) | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338) |
 |  2026-12-15 | OpenAI | Compensation Design & Analytics Lead | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/52b36b1f-1fa9-413c-a4e2-186a71a9116b) |
 |  2026-12-15 | NBCUniversal (DreamWorks) | Crash Producer, TODAY (Contract) | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167318629) |
-|  2026-12-15 | NBCUniversal (DreamWorks) | Content Producer, NBC Sports Boston | Needham, Massachusetts | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167314559) |
 |  2026-12-15 | NBCUniversal (DreamWorks) | Producer/ Editor, NBC Sports Boston | Needham, Massachusetts | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167314179) |
 |  2026-12-15 | NBCUniversal (DreamWorks) | Scheduling Coordinator - NBC Sports | Stamford, Connecticut | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000167303905) |
 |  2026-12-15 | Apple | US-Store Leader | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699563) |
 |  2026-12-15 | Apple | Shipping Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697536) |
 |  2026-12-15 | Apple | US-Lead | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699107) |
 |  2026-12-15 | Apple | Community Specialist, Channel Retail | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699642) |
+|  2026-12-17 | Lambda Labs | Facility Operations Engineer (Plano, TX) | Dallas, TX - Data Center | full-time | [link](https://jobs.ashbyhq.com/Lambda/88681a36-3318-480c-b309-38ec821c1e03) |
 |  2026-12-17 | Anduril | Component Manufacturing Process Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316251007?gh_jid=5316251007) |
 |  2026-12-17 | Anduril | Quality Engineer, Radar Systems | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5330591007?gh_jid=5330591007) |
-|  2026-12-17 | Lambda Labs | Facility Operations Engineer (Plano, TX) | Dallas, TX - Data Center | full-time | [link](https://jobs.ashbyhq.com/Lambda/88681a36-3318-480c-b309-38ec821c1e03) |
 |  2026-12-17 | SpaceX | Supplier Development Engineer, Harnessing (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987895002?gh_jid=8987895002) |
 |  2026-12-17 | SpaceX | Supplier Development Engineer, PCBA (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8982389002?gh_jid=8982389002) |
-|  2026-12-14 | Stripe | Finance & Strategy Analyst, Crypto | SF, SEA, NYC, CHI  | full-time | [link](https://stripe.com/jobs/search?gh_jid=8477964) |
-|  2026-12-14 | Stripe | OpenRouter Startup Partnerships Lead | South San Francisco, New York City | full-time | [link](https://stripe.com/jobs/search?gh_jid=8445138) |
-|  2026-12-14 | Anthropic | GTM Strategy & Ops, Frontier - Market Intelligence | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506708008) |
-|  2026-12-14 | Anthropic | Lead, Talent Development & Enablement | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5462987008) |
-|  2026-12-14 | Anthropic | Strategic Business Development Lead, Cyber | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510787008) |
-|  2026-12-14 | Anthropic | Workday Business Systems Analyst, PATT | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) |
+|  2026-12-14 | Remedy | Pharmacy Technician/Technician Trainee | Houston, TX | full-time | [link](https://job-boards.greenhouse.io/remedy/jobs/8985344002) |
 |  2026-12-14 | Pinterest | Sales Strategy & Operations Lead (tvScientific) | New York, NY, US; San Francisco, CA, US; Remote, US | full-time | [link](https://www.pinterestcareers.com/jobs/?gh_jid=8130619) |
 |  2026-12-14 | Robinhood | Fraud Investigator | Chicago, IL; Denver, CO; Lake Mary, FL; Westlake, TX | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8477226?t=gh_src=&gh_jid=8477226) |
 |  2026-12-14 | Affirm | Resolutions Associate II | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8233107003) |
+|  2026-12-14 | Stripe | Finance & Strategy Analyst, Crypto | SF, SEA, NYC, CHI  | full-time | [link](https://stripe.com/jobs/search?gh_jid=8477964) |
+|  2026-12-14 | Stripe | OpenRouter Startup Partnerships Lead | South San Francisco, New York City | full-time | [link](https://stripe.com/jobs/search?gh_jid=8445138) |
+|  2026-12-14 | Anthropic | GTM Strategy & Ops, Frontier - Market Intelligence | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506708008) |
+|  2026-12-14 | Anthropic | Strategic Business Development Lead, Cyber | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5510787008) |
+|  2026-12-14 | Anthropic | Workday Business Systems Analyst, PATT | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) |
 |  2026-12-14 | DoorDash | Representative, Voice Ordering Accessibility - Tempe, AZ | Tempe, AZ | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8484388) |
-|  2026-12-14 | Remedy | Pharmacy Technician/Technician Trainee | Houston, TX | full-time | [link](https://job-boards.greenhouse.io/remedy/jobs/8985344002) |
 |  2026-12-14 | ElevenLabs | Global Events Lead | Remote | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/e815e2a8-e3bd-4e41-bbc3-ebe57277927b) |
 |  2026-12-14 | ElevenLabs | Public Sector Partnerships - US | United States | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/71b1f886-593a-43a3-86db-1ab8e2a83496) |
 |  2026-12-14 | Palantir | Sales Finance Strategist | Palo Alto, CA | full-time | [link](https://jobs.lever.co/palantir/f5fd9dca-06c0-4268-ad40-82a02947e78c) |
@@ -4275,20 +4235,19 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-14 | NBCUniversal (DreamWorks) | Multiplatform Content Producer, NBC & Telemundo Miami | Miramar, Florida | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000166993382) |
 |  2026-12-14 | NBCUniversal (DreamWorks) | Revenue Integrations & Strategy Coordinator | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000166960434) |
 |  2026-12-14 | Apple | Unscripted Development Executive, Apple TV  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699653) |
-|  2026-12-14 | Apple | US-Operations Specialist | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699551) |
 |  2026-12-16 | Box | Value Engineer | San Francisco, CA, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8486395) |
+|  2026-12-16 | Cerebras | Packaging Assembly Engineer | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/4e13886a-c41c-4713-9268-198b336ba093) |
 |  2026-12-16 | Anduril | Digital Tools Engineer, Manufacturing (WMS) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328842007?gh_jid=5328842007) |
 |  2026-12-16 | Anduril | Manufacturing Engineer | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328886007?gh_jid=5328886007) |
 |  2026-12-16 | Anduril | Manufacturing Engineer, Electromagnetic Warfare | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328915007?gh_jid=5328915007) |
-|  2026-12-16 | Cerebras | Packaging Assembly Engineer | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/4e13886a-c41c-4713-9268-198b336ba093) |
 |  2026-12-16 | SpaceX | Acoustics Engineer (Supercomputer) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8985711002?gh_jid=8985711002) |
 |  2026-12-16 | SpaceX | Dynamics Engineer (Supercompute Power Generation) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8985699002?gh_jid=8985699002) |
 |  2026-12-16 | SpaceX | Environmental Engineer, NVH (Power Generation)  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8985715002?gh_jid=8985715002) |
 |  2026-12-16 | SpaceX | Fiber Engineer | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8988988002?gh_jid=8988988002) |
-|  2026-12-16 | SpaceX | Operations Engineer, EHS Communications & Engagement | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986987002?gh_jid=8986987002) |
 |  2026-12-16 | SpaceX | Operations Engineer, EHS Communications & Engagement | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987178002?gh_jid=8987178002) |
-|  2026-12-16 | SpaceX | Operations Engineer, EHS Communications & Engagement | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987180002?gh_jid=8987180002) |
 |  2026-12-16 | SpaceX | Operations Engineer, EHS Communications & Engagement | McGregor, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987174002?gh_jid=8987174002) |
+|  2026-12-16 | SpaceX | Operations Engineer, EHS Communications & Engagement | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987180002?gh_jid=8987180002) |
+|  2026-12-16 | SpaceX | Operations Engineer, EHS Communications & Engagement | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986987002?gh_jid=8986987002) |
 |  2026-12-16 | SpaceX | Outside Plant Engineer | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8988985002?gh_jid=8988985002) |
 |  2026-12-15 | Anduril | Chief Engineer, Radar Systems | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327440007?gh_jid=5327440007) |
 |  2026-12-15 | Anduril | Lead Industrial Engineer, Supply Chain NPI & Program Launch | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327741007?gh_jid=5327741007) |
@@ -4312,16 +4271,16 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-14 | SpaceX | Lead Manufacturing Engineer (Starlink PCBA) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986217002?gh_jid=8986217002) |
 |  2026-12-14 | SpaceX | Operations Engineer, Solar Ingot/Wafer & Cells (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981448002?gh_jid=8981448002) |
 |  2026-12-14 | SpaceX | Propulsion Engineer (Raptor Flight) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986245002?gh_jid=8986245002) |
+|  2026-12-11 | Reddit | Lead, Agency Development (Indies) | New York City, NY | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8404527) |
+|  2026-12-11 | Brex | Commissions Analyst | Seattle, Washington, United States | full-time | [link](https://www.brex.com/careers/8983338002?gh_jid=8983338002) |
+|  2026-12-11 | Brex | Commissions Analyst | New York, New York, United States | full-time | [link](https://www.brex.com/careers/8983321002?gh_jid=8983321002) |
+|  2026-12-11 | Brex | Commissions Analyst | San Francisco, California, United States | full-time | [link](https://www.brex.com/careers/8983326002?gh_jid=8983326002) |
+|  2026-12-11 | Coinbase | Technology Controls Analyst | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288) |
 |  2026-12-11 | Anthropic | Discovery Operations Analyst | New York City, NY; San Francisco, CA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5507727008) |
 |  2026-12-11 | Anthropic | EHS Lead: LifeScience R&D Labs | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5508906008) |
 |  2026-12-11 | Anthropic | International Policy Lead, Technical Government Partnerships | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5507996008) |
 |  2026-12-11 | Anthropic | Safeguards Enforcement Analyst, Geo Operations | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5506867008) |
 |  2026-12-11 | Databricks | Lakebase Sales Specialist - Digital Natives | California; San Francisco, California | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8569416002) |
-|  2026-12-11 | Reddit | Lead, Agency Development (Indies) | New York City, NY | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8404527) |
-|  2026-12-11 | Coinbase | Technology Controls Analyst | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288) |
-|  2026-12-11 | Brex | Commissions Analyst | San Francisco, California, United States | full-time | [link](https://www.brex.com/careers/8983326002?gh_jid=8983326002) |
-|  2026-12-11 | Brex | Commissions Analyst | New York, New York, United States | full-time | [link](https://www.brex.com/careers/8983321002?gh_jid=8983321002) |
-|  2026-12-11 | Brex | Commissions Analyst | Seattle, Washington, United States | full-time | [link](https://www.brex.com/careers/8983338002?gh_jid=8983338002) |
 |  2026-12-11 | DoorDash | Strategic Account Development Executive, SMB Ads Sales | Boston, MA; New York, NY; Atlanta, GA; Miami, FL; Tampa, FL; Chicago, IL; Austin, TX; Dallas, TX; San Francisco, CA;  Los Angeles, CA; Denver, CO; Portland, OR; San Jose, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8475888) |
 |  2026-12-11 | DoorDash | Supervisor, MXO  Drive Support (Mid Shift) | Tempe, AZ | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8476585) |
 |  2026-12-11 | OpenAI | Compensation Strategy Lead, Total Rewards | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a) |
@@ -4333,15 +4292,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-11 | NBCUniversal (DreamWorks) | Creative Servicing Coordinator | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000166747779) |
 |  2026-12-11 | NBCUniversal (DreamWorks) | Coordinator, Partner Marketing | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000166712239) |
 |  2026-12-11 | Apple | MEMS Sensor Architect | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699337) |
-|  2026-12-11 | Apple | US-Operations Lead | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200699088) |
 |  2026-12-11 | Apple | Shipping and Freight Coordinator | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697750) |
 |  2026-12-13 | SpaceX | Wet Etch Process Engineer, Solar Cells (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981618002?gh_jid=8981618002) |
 |  2026-12-10 | Figma | L&D & Onboarding Partner | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004) |
+|  2026-12-10 | Brex | Candidate Experience Coordinator | San Francisco, California, United States | full-time | [link](https://www.brex.com/careers/8982401002?gh_jid=8982401002) |
 |  2026-12-10 | Anthropic | Credit & AR Operations Lead | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5508071008) |
 |  2026-12-10 | Anthropic | Enterprise Communications Specialist  | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5482209008) |
 |  2026-12-10 | Anthropic | Policy Development, Competition | New York City, NY; San Francisco, CA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5508116008) |
 |  2026-12-10 | Datadog | Front Desk Associate | Denver, Colorado, USA | full-time | [link](https://careers.datadoghq.com/detail/8471144/?gh_jid=8471144) |
-|  2026-12-10 | Brex | Candidate Experience Coordinator | San Francisco, California, United States | full-time | [link](https://www.brex.com/careers/8982401002?gh_jid=8982401002) |
 |  2026-12-10 | DoorDash | Shift Lead, DashMart | Pompano Beach, FL | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8471575) |
 |  2026-12-10 | OpenAI | Investor Relations | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/090d599d-20cc-4bf8-a3a7-aa3841f6d2e4) |
 |  2026-12-10 | OpenAI | B2B Partnerships, Partner Growth | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/7200090e-a3fe-49f4-8e02-f2df58d46d1a) |
@@ -4354,17 +4312,16 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-10 | NBCUniversal (DreamWorks) | Fire Safety Technician | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000166369509) |
 |  2026-12-10 | Google | Regional Product Lead, Media Effectiveness, Google Customer Solutions | Ann Arbor, MI, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/106408237061808838) |
 |  2026-12-10 | Apple | Janitorial Supervisor | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200695745) |
-|  2026-12-09 | Anthropic | Corporate Philanthropy Lead, Public Benefit | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5480623008) |
-|  2026-12-09 | Anthropic | Safeguards Enforcement Analyst, Conventional Weapons | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503554008) |
-|  2026-12-09 | Cloudflare | Trust & Safety Legal Response Specialist  | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8470305?gh_jid=8470305) |
+|  2026-12-09 | Lyft | Field Trainer, AV Field Operations  | Nashville, TN | full-time | [link](https://app.careerpuck.com/job-board/lyft/job/8977479002?gh_jid=8977479002) |
 |  2026-12-09 | Robinhood | Finance & Strategy Analyst | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) |
 |  2026-12-09 | Robinhood | Trading Specialist | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8469737?t=gh_src=&gh_jid=8469737) |
 |  2026-12-09 | Coinbase | Lead Analyst, Insider Threat | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8439393?gh_jid=8439393) |
-|  2026-12-09 | Lyft | Field Trainer, AV Field Operations  | Nashville, TN | full-time | [link](https://app.careerpuck.com/job-board/lyft/job/8977479002?gh_jid=8977479002) |
+|  2026-12-09 | Cloudflare | Trust & Safety Legal Response Specialist  | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8470305?gh_jid=8470305) |
+|  2026-12-09 | Anthropic | Corporate Philanthropy Lead, Public Benefit | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5480623008) |
+|  2026-12-09 | Anthropic | Safeguards Enforcement Analyst, Conventional Weapons | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503554008) |
 |  2026-12-09 | Supabase | Talent Operations Coordinator | Remote, EMEA | full-time | [link](https://jobs.ashbyhq.com/supabase/56454582-c177-4e7b-97b7-afa10b1d113a) |
-|  2026-12-09 | OpenAI | GTM Strategy & Operations, Commercial | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/c8b47444-79af-4d42-bcda-8fc8b3d4bec9) |
-|  2026-12-09 | OpenAI | Threat Investigator (Violent Activities) | New York City | full-time | [link](https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638) |
 |  2026-12-09 | Palantir | Workplace Operations Lead | New York, NY | full-time | [link](https://jobs.lever.co/palantir/808cd495-76c2-4c64-b4e1-53d3681a6dfd) |
+|  2026-12-09 | OpenAI | Threat Investigator (Violent Activities) | New York City | full-time | [link](https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638) |
 |  2026-12-09 | NBCUniversal (DreamWorks) | Planning Coordinator | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000166311379) |
 |  2026-12-09 | Apple | Field Marketer,  Apple Ads | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698903) |
 |  2026-12-09 | Apple | EHS Global Waste Compliance Lead | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200690843) |
@@ -4376,14 +4333,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | Apple | US-Genius Admin | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200686749) |
 |  2026-12-09 | Apple | US-Business Expert | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200686750) |
 |  2026-12-09 | Apple | Global Market Analyst, Market Intelligence  | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200665950) |
+|  2026-12-08 | Reddit | Lead GTM Strategy & Analytics Partner | New York City, NY | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8414916) |
+|  2026-12-08 | Affirm | Security Risk Management Operations Lead, Third Party Program | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8209365003) |
 |  2026-12-08 | Stripe | Market Researcher, Pricing Strategy | United States | full-time | [link](https://stripe.com/jobs/search?gh_jid=8461052) |
 |  2026-12-08 | Anthropic | GTM Support & Automation Analyst | San Francisco, CA / New York City, NY; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) |
 |  2026-12-08 | Anthropic | Insider Risk Investigator | Boston, MA; New York City, NY; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503126008) |
 |  2026-12-08 | Anthropic | Public Sector Partner Program Lead | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5487213008) |
 |  2026-12-08 | Anthropic | Security Technology Consultant | Remote-Friendly (Travel Required), United States | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5501601008) |
 |  2026-12-08 | Databricks | AVP, Field Engineering | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002) |
-|  2026-12-08 | Reddit | Lead GTM Strategy & Analytics Partner | New York City, NY | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8414916) |
-|  2026-12-08 | Affirm | Security Risk Management Operations Lead, Third Party Program | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8209365003) |
 |  2026-12-08 | ElevenLabs | B2B Marketing - India | Remote | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/258de005-ab84-4cc7-9a59-1df0c74a12b8) |
 |  2026-12-08 | ElevenLabs | Content Operations - Audiobooks | United States | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48) |
 |  2026-12-08 | Notion | Central Sales Strategy & Operations Lead | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/dece89c1-a9b0-4dff-81ba-14f1b248a4de) |
@@ -4394,23 +4351,21 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | Apple | US-Lead Genius | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200697997) |
 |  2026-12-08 | Apple | US-Pro | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698587) |
 |  2026-12-08 | Apple | Mac Systems Power Delivery Architect | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200676520) |
-|  2026-12-08 | Apple | Lab Technician | United States of America | full-time | [link](https://jobs.apple.com/en-us/details/200698542) |
 |  2026-12-11 | Cerebras | Metrology & Measurement Engineer | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/8a1c924a-b838-45ee-8626-d594156e6852) |
-|  🆕 2026-12-11 | SpaceX | Automation & Controls Engineer (Power Generation & Utilities) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8979075002?gh_jid=8979075002) |
+|  2026-12-11 | SpaceX | Automation & Controls Engineer (Power Generation & Utilities) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8979075002?gh_jid=8979075002) |
 |  2026-12-11 | SpaceX | DSP Engineer (Starshield)  | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8972562002?gh_jid=8972562002) |
 |  2026-12-11 | SpaceX | GNC Engineer, Fleet Management (Starshield) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8984095002?gh_jid=8984095002) |
 |  2026-12-11 | SpaceX | Lead, Electronics Engineer (Starship Avionics) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8983078002?gh_jid=8983078002) |
 |  2026-12-11 | SpaceX | Manufacturing Engineer - Supplier Development (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8979484002?gh_jid=8979484002) |
-|  2026-12-07 | Stripe | Deal Pricing Lead | SF, NYC, Seattle, Chicago, Remote | full-time | [link](https://stripe.com/jobs/search?gh_jid=8397983) |
-|  2026-12-07 | Anthropic | Legal Operations Specialist | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5501622008) |
 |  2026-12-07 | Nintendo | CONTRACT - Copyeditor | Redmond, WA | full-time | [link](https://careers.nintendo.com/?gh_jid=4253274009) |
+|  🆕 2026-12-07 | Stripe | Deal Pricing Lead | Chicago, Remote | full-time | [link](https://stripe.com/jobs/search?gh_jid=8397983) |
+|  2026-12-07 | Anthropic | Legal Operations Specialist | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5501622008) |
 |  2026-12-07 | OpenAI | Support Delivery Lead | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/34fdab9b-0b07-44ae-a924-b700afdcde1d) |
 |  2026-12-07 | OpenAI | Strategic Finance Lead, GTM | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a) |
 |  2026-12-07 | NBCUniversal (DreamWorks) | Content Supply Chain Specialist, Media Workflow & Enhancement | Universal City, CA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165851764) |
 |  2026-12-07 | NBCUniversal (DreamWorks) | Content Supply Chain Specialist, Media Workflow & Enhancement | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165852439) |
 |  2026-12-07 | NBCUniversal (DreamWorks) | Reporter/Multimedia Journalist, NBC & Telemundo Miami | Miramar, Florida | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165845099) |
 |  2026-12-07 | NBCUniversal (DreamWorks) | Freelance Feature Producer - NBC Sports | Stamford, Connecticut | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165789789) |
-|  2026-12-07 | Google | Solutions Consultant, Google One | Sunnyvale, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/108059394289083078) |
 |  2026-12-10 | Anduril | Electrical Engineer - Validation | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313686007?gh_jid=5313686007) |
 |  2026-12-10 | SpaceX | Build Engineer (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8970088002?gh_jid=8970088002) |
 |  2026-12-10 | SpaceX | Build Engineer (Starship) - Nights | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8970094002?gh_jid=8970094002) |
@@ -4423,9 +4378,9 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-10 | SpaceX | Test Operations Engineer (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980096002?gh_jid=8980096002) |
 |  2026-12-10 | SpaceX | Welding Engineer, Solar (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8978471002?gh_jid=8978471002) |
 |  2026-12-09 | Hasbro (WotC) | Electrical Engineer | Boston, Massachusetts, United States | full-time | [link](https://job-boards.greenhouse.io/hasbro/jobs/4532977009) |
+|  2026-12-09 | Cognition | Solutions Engineer Lead - US | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/30a67c92-b908-4e07-b0aa-4b046d66113c) |
 |  2026-12-09 | Anduril | Electrical Validation Engineer, Intel Systems | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322057007?gh_jid=5322057007) |
 |  2026-12-09 | Anduril | Product Sourcing Engineer, Energetics & Propellant Chemicals | Huntsville, Alabama, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321762007?gh_jid=5321762007) |
-|  2026-12-09 | Cognition | Solutions Engineer Lead - US | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/30a67c92-b908-4e07-b0aa-4b046d66113c) |
 |  2026-12-09 | SpaceX | Electrical Engineer, Hardware Reliability (Starship Avionics)  | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980051002?gh_jid=8980051002) |
 |  2026-12-09 | SpaceX | Electronics Engineer (Starship Avionics)  | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980216002?gh_jid=8980216002) |
 |  2026-12-09 | SpaceX | Factory Build Engineer (Starlink Production) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8978844002?gh_jid=8978844002) |
@@ -4433,7 +4388,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | SpaceX | Field Engineer, Enterprise | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8965503002?gh_jid=8965503002) |
 |  2026-12-09 | SpaceX | Operations Engineer (Starlink Production) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975052002?gh_jid=8975052002) |
 |  2026-12-05 | NBCUniversal (DreamWorks) | Analyst, Benefits Systems | Orlando, Florida | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165408129) |
-|  2026-12-05 | NBCUniversal (DreamWorks) | News Reporter, NBC San Diego | San Diego, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165344529) |
 |  2026-12-08 | Verkada | Hardware Engineer | San Mateo, CA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5321096007) |
 |  2026-12-08 | Anduril | Electrical Engineer, Manufacturing Test | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5320681007?gh_jid=5320681007) |
 |  2026-12-08 | Anduril | Quality Engineer, Analytics | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317629007?gh_jid=5317629007) |
@@ -4443,19 +4397,19 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | SpaceX | Manufacturing Engineer - V5 Assembly (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971834002?gh_jid=8971834002) |
 |  2026-12-08 | SpaceX | Operations Engineer (Starshield) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8976699002?gh_jid=8976699002) |
 |  2026-12-08 | SpaceX | Operations Engineer (Starship) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8949367002?gh_jid=8949367002) |
+|  2026-12-04 | Instacart | Retail Partner Lead | United States - Remote | full-time | [link](https://instacart.careers/job/?gh_jid=8448088) |
+|  2026-12-04 | Asana | Contract Negotiator | San Francisco | full-time | [link](https://www.asana.com/jobs/apply/8356289?gh_jid=8356289) |
+|  2026-12-04 | Affirm | GTM Enablement Lead | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8222341003) |
+|  2026-12-04 | Brex | GTM Systems Lead | New York, New York, United States | full-time | [link](https://www.brex.com/careers/8972920002?gh_jid=8972920002) |
+|  2026-12-04 | Brex | GTM Systems Lead | Seattle, Washington, United States | full-time | [link](https://www.brex.com/careers/8972921002?gh_jid=8972921002) |
+|  2026-12-04 | Brex | GTM Systems Lead | San Francisco, California, United States | full-time | [link](https://www.brex.com/careers/8971763002?gh_jid=8971763002) |
+|  2026-12-04 | Roblox | Client Partner, Sales – Media & Video Solutions | United States | full-time | [link](https://careers.roblox.com/jobs/8383956?gh_jid=8383956) |
 |  2026-12-04 | Stripe | People Process Optimization Specialist | US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto | full-time | [link](https://stripe.com/jobs/search?gh_jid=8386608) |
 |  2026-12-04 | Anthropic | Global Partner Community & Engagement Lead | New York City, NY; San Francisco, CA; Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5500928008) |
 |  2026-12-04 | Anthropic | Safeguards Enforcement Analyst, Child Safety Evaluations | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498587008) |
 |  2026-12-04 | Anthropic | Safeguards Enforcement Analyst, Elections | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503213008) |
 |  2026-12-04 | Anthropic | Safeguards Enforcement Lead, Integrity & Authenticity | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5503211008) |
 |  2026-12-04 | Anthropic | Strategy & Operations, Public Benefit | San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5501692008) |
-|  2026-12-04 | Roblox | Client Partner, Sales – Media & Video Solutions | United States | full-time | [link](https://careers.roblox.com/jobs/8383956?gh_jid=8383956) |
-|  2026-12-04 | Affirm | GTM Enablement Lead | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8222341003) |
-|  2026-12-04 | Instacart | Retail Partner Lead | United States - Remote | full-time | [link](https://instacart.careers/job/?gh_jid=8448088) |
-|  2026-12-04 | Asana | Contract Negotiator | San Francisco | full-time | [link](https://www.asana.com/jobs/apply/8356289?gh_jid=8356289) |
-|  2026-12-04 | Brex | GTM Systems Lead | San Francisco, California, United States | full-time | [link](https://www.brex.com/careers/8971763002?gh_jid=8971763002) |
-|  2026-12-04 | Brex | GTM Systems Lead | New York, New York, United States | full-time | [link](https://www.brex.com/careers/8972920002?gh_jid=8972920002) |
-|  2026-12-04 | Brex | GTM Systems Lead | Seattle, Washington, United States | full-time | [link](https://www.brex.com/careers/8972921002?gh_jid=8972921002) |
 |  2026-12-04 | DoorDash | Operations Specialist, Labs  | Orlando, FL | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8443206) |
 |  2026-12-04 | DoorDash | SMB Business Development Executive II - New Bets | San Francisco, CA; New York, NY; Seattle, WA; Los Angeles, CA; Chicago, IL; Atlanta, GA; Miami, FL; Washington D.C.; Denver, CO; Salt Lake City, UT; Portland, OR | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8447177) |
 |  2026-12-04 | DoorDash | SMB Business Development Executive II, Retention | San Francisco, CA; New York, NY; Seattle, WA; Los Angeles, CA; Chicago, IL; Atlanta, GA; Miami, FL; Washington D.C.; Denver, CO; Salt Lake City, UT; Portland, OR | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8447195) |
@@ -4464,34 +4418,20 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-04 | OpenAI | Strategic Intelligence Analyst, Weapons and Violent Activities | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b) |
 |  2026-12-04 | NBCUniversal (DreamWorks) | Coordinator, Business Affairs | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165283147) |
 |  2026-12-04 | NBCUniversal (DreamWorks) | Producer/Editor - Digital Video, NBC Boston | Needham, Massachusetts | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165142759) |
-|  2026-12-07 | Anduril | Propulsion Engineer, High Speed Missiles (Ramjet Integration) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318476007?gh_jid=5318476007) |
-|  2026-12-07 | Anduril | Propulsion Engineer, High Speed Missiles (Solid Rocket Motor Integration) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316172007?gh_jid=5316172007) |
-|  2026-12-07 | Anduril | Propulsion Integration Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311819007?gh_jid=5311819007) |
-|  2026-12-07 | Anduril | Technical Field Operations Engineer, Hazard Zone Deployment | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318802007?gh_jid=5318802007) |
-|  2026-12-07 | Lovable | Analytics Engineer | Boston | full-time | [link](https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970) |
-|  2026-12-07 | SpaceX | GNC Engineer, Device Navigation and Beam Pointing (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8972714002?gh_jid=8972714002) |
-|  2026-12-07 | SpaceX | Loads Engineer (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975341002?gh_jid=8975341002) |
-|  2026-12-07 | SpaceX | Machining Engineer, Supply Chain (Starship) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974936002?gh_jid=8974936002) |
-|  2026-12-07 | SpaceX | Manufacturing Engineer, Supply Chain (Falcon & Dragon) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974933002?gh_jid=8974933002) |
-|  2026-12-07 | SpaceX | Manufacturing Engineer, Supply Chain (Starship) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974934002?gh_jid=8974934002) |
-|  2026-12-07 | SpaceX | Manufacturing Engineer, Tool & Die Machining - 2nd Shift | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8970961002?gh_jid=8970961002) |
-|  2026-12-07 | SpaceX | Port Engineer, Marine & Transport Engineering | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962221002?gh_jid=8962221002) |
-|  2026-12-07 | SpaceX | Supplier Development Engineer, Fabrications | Houston, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975098002?gh_jid=8975098002) |
-|  2026-12-07 | SpaceX | Supplier Development Engineer, Fabrications (Launch Site) | Pecan Island, LA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974989002?gh_jid=8974989002) |
-|  2026-12-07 | SpaceX | Supplier Development Engineer, Fluids Systems | Houston, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975108002?gh_jid=8975108002) |
+|  2026-12-04 | Snapchat | Associate Agency Partner | New York, New York | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/New-York-New-York/Associate-Agency-Partner_R0047074-1) |
+|  2026-12-03 | Instacart | Sales Executive II, Strategic | United States - Remote | full-time | [link](https://instacart.careers/job/?gh_jid=8443244) |
+|  2026-12-03 | Lyft | Autonomous Vehicle Service Associate | Nashville, TN | full-time | [link](https://app.careerpuck.com/job-board/lyft/job/8971632002?gh_jid=8971632002) |
+|  🆕 2026-12-03 | Lyft | Field Trainer, AV Repair Operations | Nashville, TN | full-time | [link](https://app.careerpuck.com/job-board/lyft/job/8967056002?gh_jid=8967056002) |
 |  2026-12-03 | Scale AI | NeurIPS 2026 - Job Application | San Francisco, CA; Seattle, WA; New York, NY | full-time | [link](https://job-boards.greenhouse.io/scaleai/jobs/4760481005) |
+|  2026-12-03 | Cloudflare | Procurement Sourcing Specialist | In-Office | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8436642?gh_jid=8436642) |
 |  2026-12-03 | Anthropic | Internal Mobility Partner | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498426008) |
 |  2026-12-03 | Anthropic | Safeguards Enforcement Analyst, CBRNE Evaluations | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498583008) |
 |  2026-12-03 | Anthropic | Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498585008) |
-|  2026-12-03 | Cloudflare | Procurement Sourcing Specialist | In-Office | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8436642?gh_jid=8436642) |
-|  2026-12-03 | Instacart | Sales Executive II, Strategic | United States - Remote | full-time | [link](https://instacart.careers/job/?gh_jid=8443244) |
-|  2026-12-03 | Lyft | Autonomous Vehicle Service Associate | Nashville, TN | full-time | [link](https://app.careerpuck.com/job-board/lyft/job/8971632002?gh_jid=8971632002) |
 |  2026-12-03 | DoorDash | DashMart Shift Lead | Tempe, AZ | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8441817) |
 |  2026-12-03 | DoorDash | Shift Lead - Las Vegas | Las Vegas, NV | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8441766) |
 |  2026-12-03 | DoorDash | Shift Lead - North Valley | Albuquerque, NM | full-time | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8441869) |
 |  2026-12-03 | Supabase | Legal Operations Specialist | Remote, Global | full-time | [link](https://jobs.ashbyhq.com/supabase/161645ae-4043-4af1-92c5-2bd0183dd4d6) |
 |  2026-12-03 | ElevenLabs | Legal Operations Lead  | Remote | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/191bba6f-c66d-4ac0-8ddd-300b272046e0) |
-|  2026-12-03 | ElevenLabs | Direct Tax Lead | Remote | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/3acbcb5a-605b-4192-baeb-3999004233a6) |
 |  2026-12-03 | Ramp | Technical Consultant, NetSuite / Commercial | Remote (US) | full-time | [link](https://jobs.ashbyhq.com/ramp/178290e1-ee61-43e1-8781-b82d00f77218) |
 |  2026-12-03 | Ramp | Technical Consultant, Sage Intacct / Mid-Market | Remote (US) | full-time | [link](https://jobs.ashbyhq.com/ramp/8e8ec12a-33b4-4d31-875f-cfee3c5a55d8) |
 |  2026-12-03 | Ramp | Technical Consultant, Business Central / Mid-Market | Remote (US) | full-time | [link](https://jobs.ashbyhq.com/ramp/e7db32ca-8c42-4919-9217-8795e13d7ffc) |
@@ -4505,40 +4445,80 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | NBCUniversal (DreamWorks) | Video Desk Associate Producer, NBC News | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165122699) |
 |  2026-12-03 | NBCUniversal (DreamWorks) | Secretary | Universal City, CA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165100664) |
 |  2026-12-03 | NBCUniversal (DreamWorks) | On-Air Scheduling Coordinator (5pm-2am ET) | Stamford, Connecticut | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000165069089) |
-|  2026-12-03 | Snapchat | Associate Agency Partner | New York, New York | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/New-York-New-York/Associate-Agency-Partner_R0047074-1) |
-|  🆕 2026-12-03 | Activision Blizzard King | Lead Producer - Methodical Games | Raleigh | full-time | [link](https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Raleigh/Lead-Producer---Methodical-Games_R028456) |
 |  2026-12-03 | Google | Creative Strategist, Google Search and Maps Marketing | San Francisco, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/124668591168463558) |
-|  2026-12-02 | Stripe | Channel Sales Executive, AWS | San Francisco, Seattle, New York City, Chicago | full-time | [link](https://stripe.com/jobs/search?gh_jid=8387826) |
-|  2026-12-02 | Anthropic | External Affairs, US Federal  | Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498556008) |
-|  2026-12-02 | Anthropic | Global Entity Expansion Lead | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498373008) |
-|  2026-12-02 | Databricks | Deployment Strategist - AMER Enterprise | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8968061002) |
-|  2026-12-02 | Cloudflare | Founder in Residence | In-Office | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8415944?gh_jid=8415944) |
-|  🆕 2026-12-02 | Airbnb | Lead, AML Risk Assessment & Product Governance | San Francisco | full-time | [link](https://careers.airbnb.com/positions/8434756?gh_jid=8434756) |
+|  2026-12-07 | Lovable | Analytics Engineer | Boston | full-time | [link](https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970) |
+|  2026-12-07 | Anduril | Propulsion Engineer, High Speed Missiles (Ramjet Integration) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318476007?gh_jid=5318476007) |
+|  2026-12-07 | Anduril | Propulsion Engineer, High Speed Missiles (Solid Rocket Motor Integration) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316172007?gh_jid=5316172007) |
+|  2026-12-07 | Anduril | Propulsion Integration Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311819007?gh_jid=5311819007) |
+|  2026-12-07 | Anduril | Technical Field Operations Engineer, Hazard Zone Deployment | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318802007?gh_jid=5318802007) |
+|  2026-12-07 | SpaceX | GNC Engineer, Device Navigation and Beam Pointing (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8972714002?gh_jid=8972714002) |
+|  2026-12-07 | SpaceX | Loads Engineer (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975341002?gh_jid=8975341002) |
+|  2026-12-07 | SpaceX | Machining Engineer, Supply Chain (Starship) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974936002?gh_jid=8974936002) |
+|  2026-12-07 | SpaceX | Manufacturing Engineer, Supply Chain (Falcon & Dragon) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974933002?gh_jid=8974933002) |
+|  2026-12-07 | SpaceX | Manufacturing Engineer, Supply Chain (Starship) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974934002?gh_jid=8974934002) |
+|  2026-12-07 | SpaceX | Manufacturing Engineer, Tool & Die Machining - 2nd Shift | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8970961002?gh_jid=8970961002) |
+|  2026-12-07 | SpaceX | Port Engineer, Marine & Transport Engineering | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962221002?gh_jid=8962221002) |
+|  2026-12-07 | SpaceX | Supplier Development Engineer, Fabrications | Houston, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975098002?gh_jid=8975098002) |
+|  2026-12-07 | SpaceX | Supplier Development Engineer, Fabrications (Launch Site) | Pecan Island, LA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974989002?gh_jid=8974989002) |
+|  2026-12-07 | SpaceX | Supplier Development Engineer, Fluids Systems | Houston, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975108002?gh_jid=8975108002) |
+|  2026-12-02 | Airbnb | Lead, AML Risk Assessment & Product Governance | San Francisco | full-time | [link](https://careers.airbnb.com/positions/8434756?gh_jid=8434756) |
 |  2026-12-02 | Affirm | Compliance Analyst II, Fair Lending | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8207850003) |
 |  2026-12-02 | Affirm | Licensing Specialist I | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8215380003) |
 |  2026-12-02 | Brex | Banking Specialist | San Francisco, California, United States | full-time | [link](https://www.brex.com/careers/8968986002?gh_jid=8968986002) |
 |  2026-12-02 | Brex | Banking Specialist | New York, New York, United States | full-time | [link](https://www.brex.com/careers/8968987002?gh_jid=8968987002) |
 |  2026-12-02 | Brex | Solutions Consultant, Banking | San Francisco, California, United States | full-time | [link](https://www.brex.com/careers/8968796002?gh_jid=8968796002) |
-|  2026-12-02 | Brex | Solutions Consultant, Banking | Seattle, Washington, United States | full-time | [link](https://www.brex.com/careers/8968805002?gh_jid=8968805002) |
 |  2026-12-02 | Brex | Solutions Consultant, Banking | New York, New York, United States | full-time | [link](https://www.brex.com/careers/8968791002?gh_jid=8968791002) |
+|  2026-12-02 | Brex | Solutions Consultant, Banking | Seattle, Washington, United States | full-time | [link](https://www.brex.com/careers/8968805002?gh_jid=8968805002) |
 |  2026-12-02 | PlayStation (SIE) | Community Experience (CXT) Tech Support (CONTRACT) | United States, San Diego, CA | full-time | [link](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6270453004) |
+|  2026-12-02 | Stripe | Channel Sales Executive, AWS | San Francisco, Seattle, New York City, Chicago | full-time | [link](https://stripe.com/jobs/search?gh_jid=8387826) |
+|  2026-12-02 | Cloudflare | Founder in Residence | In-Office | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8415944?gh_jid=8415944) |
+|  2026-12-02 | Anthropic | External Affairs, US Federal  | Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498556008) |
+|  2026-12-02 | Anthropic | Global Entity Expansion Lead | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5498373008) |
+|  2026-12-02 | Databricks | Deployment Strategist - AMER Enterprise | United States | full-time | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=8968061002) |
 |  2026-12-02 | NBCUniversal (DreamWorks) | Legal Analyst, Business & Legal Affairs | Miami, Florida | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164898169) |
 |  2026-12-02 | NBCUniversal (DreamWorks) | Commercial Production & Ops Specialist, Telemundo Nuevo Mexico  | Albuquerque, New Mexico | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164871569) |
 |  2026-12-02 | NBCUniversal (DreamWorks) | Multiplatform Assignment Editor, Telemundo Chicago | Chicago, ILLINOIS | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164867320) |
 |  2026-12-02 | NBCUniversal (DreamWorks) | Freelance Researcher-NBC Sports | Stamford, CT | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164814999) |
-|  🆕 2026-12-21 | Gusto | Workplace Coordinator - Scottsdale | Scottsdale, AZ - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8496092) |
-|  🆕 2026-12-21 | Gusto | Workplace Lead - Atlanta | Atlanta, GA - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8496081) |
+|  🆕 2026-12-21 | PlanetScale | Growth Marketer | Remote US  | full-time | [link](https://job-boards.greenhouse.io/planetscale/jobs/4563115009) |
+|  🆕 2026-12-21 | Peloton | Field Quality Engineering, Field Lead | Linden, New Jersey | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8474309) |
+|  2026-12-21 | Gusto | Workplace Coordinator - Scottsdale | Scottsdale, AZ - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8496092) |
+|  2026-12-21 | Gusto | Workplace Lead - Atlanta | Atlanta, GA - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8496081) |
+|  🆕 2026-12-21 | Samsara | Specialist Seller, Smart Trailers (Enterprise Core) | Remote - US | full-time | [link](https://www.samsara.com/company/careers/roles/8507530?gh_jid=8507530) |
+|  🆕 2026-12-21 | Samsara | Specialist Seller, Smart Trailers (Enterprise Select+) | Remote - US | full-time | [link](https://www.samsara.com/company/careers/roles/8507532?gh_jid=8507532) |
+|  🆕 2026-12-21 | Baseten | Fleet Management, Capacity Supply Operations | San Francisco | full-time | [link](https://jobs.ashbyhq.com/baseten/b5dd1c50-c91e-4917-bc8d-232c83eb2248) |
+|  🆕 2026-12-21 | Anduril | BOM Analyst  | Quonset, Rhode Island, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5330443007?gh_jid=5330443007) |
 |  2026-12-21 | Anduril | Chief of Fires, Factory Operations Center | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5299082007?gh_jid=5299082007) |
-|  🆕 2026-12-21 | Anduril | Program Assistant | Costa Mesa, California, United States; Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333080007?gh_jid=5333080007) |
+|  🆕 2026-12-21 | Anduril | Deployment and Training Lead, Commercial | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5334086007?gh_jid=5334086007) |
+|  🆕 2026-12-21 | Anduril | Deployment and Training Lead, Federal Civilian | Irvine, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5319289007?gh_jid=5319289007) |
+|  🆕 2026-12-21 | Anduril | Growth Operations Analyst | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333947007?gh_jid=5333947007) |
+|  🆕 2026-12-21 | Anduril | Lab Technician | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5323611007?gh_jid=5323611007) |
+|  🆕 2026-12-21 | Anduril | Mission Integration Lead | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5131007007?gh_jid=5131007007) |
+|  🆕 2026-12-21 | Anduril | Mission Operations, EW | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5131009007?gh_jid=5131009007) |
+|  🆕 2026-12-21 | Anduril | Product Lifecycle Operations, CEO Office | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333971007?gh_jid=5333971007) |
+|  2026-12-21 | Anduril | Program Assistant | Costa Mesa, California, United States; Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5333080007?gh_jid=5333080007) |
+|  🆕 2026-12-21 | SpaceX | Environmental Health & Safety Technician | Vandenberg, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8991938002?gh_jid=8991938002) |
+|  🆕 2026-12-21 | SpaceX | Integration Technician (Starlink)    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8993216002?gh_jid=8993216002) |
+|  🆕 2026-12-21 | SpaceX | Integration & Test Specialist (Bus & Payload Sub-Assemblies) - 1st Shift | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8993568002?gh_jid=8993568002) |
+|  🆕 2026-12-21 | SpaceX | IT Systems Administrator, Mission Systems  | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8995496002?gh_jid=8995496002) |
+|  🆕 2026-12-21 | SpaceX | Jr. Sous Chef - Temporary (Bastrop) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994507002?gh_jid=8994507002) |
+|  🆕 2026-12-21 | SpaceX | Jr. Sous Chef - Temporary (Cape Canaveral) | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994505002?gh_jid=8994505002) |
+|  🆕 2026-12-21 | SpaceX | Jr. Sous Chef - Temporary (Starbase) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994503002?gh_jid=8994503002) |
+|  🆕 2026-12-21 | SpaceX | Launch Pad Technician - Multiple Shifts    | Vandenberg, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986965002?gh_jid=8986965002) |
+|  🆕 2026-12-21 | SpaceX | Master Electrician (Spaceport) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994509002?gh_jid=8994509002) |
+|  🆕 2026-12-21 | SpaceX | Power Systems Specialist – Modeling & Studies | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002) |
+|  🆕 2026-12-21 | SpaceX | Power Systems Specialist – Modeling & Studies | Southaven, MS | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002) |
+|  🆕 2026-12-21 | SpaceX | Satellite Integration Technician (Starlink)    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8995835002?gh_jid=8995835002) |
+|  🆕 2026-12-21 | SpaceX | Starlink Assembly Technician    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8995842002?gh_jid=8995842002) |
+|  🆕 2026-12-21 | SpaceX | Starlink Production Technician    | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8993133002?gh_jid=8993133002) |
 |  2026-12-21 | Harvey | CX Specialist | San Francisco | full-time | [link](https://jobs.ashbyhq.com/harvey/0218421f-4d30-452b-becc-3323663bebd1) |
 |  2026-12-21 | Harvey | CX Specialist | New York | full-time | [link](https://jobs.ashbyhq.com/harvey/63e795a4-a2c5-44a9-b903-13938d23b048) |
 |  2026-12-21 | Harvey | CX Specialist | Remote | full-time | [link](https://jobs.ashbyhq.com/harvey/baca08b9-a1e0-4123-b4c8-0009120b7bb4) |
+|  2026-12-01 | Take-Two | Workplace Coordinator | Novato, California, United States | full-time | [link](https://job-boards.greenhouse.io/taketwo/jobs/8413982) |
+|  2026-12-01 | Airbnb | Programs and Business Operations Lead | San Francisco, United States | full-time | [link](https://careers.airbnb.com/positions/8431393?gh_jid=8431393) |
+|  2026-12-01 | Cloudflare | Industries & Solutions | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8407679?gh_jid=8407679) |
 |  2026-12-01 | Anthropic | Analyst Relations Lead, Enterprise Marketing  | San Francisco, CA / New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5497045008) |
 |  2026-12-01 | Anthropic | Partnership Strategy & Operations, Reseller Partnerships | New York City, NY | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5497274008) |
 |  2026-12-01 | Anthropic | Strategy & Operations Lead, Marketplace and Tech Partnerships | San Francisco, CA / New York City, NY / Seattle, WA | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5497273008) |
-|  2026-12-01 | Take-Two | Workplace Coordinator | Novato, California, United States | full-time | [link](https://job-boards.greenhouse.io/taketwo/jobs/8413982) |
-|  2026-12-01 | Cloudflare | Industries & Solutions | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8407679?gh_jid=8407679) |
-|  2026-12-01 | Airbnb | Programs and Business Operations Lead | San Francisco, United States | full-time | [link](https://careers.airbnb.com/positions/8431335?gh_jid=8431335) |
 |  2026-12-01 | Cohere | Talent Partner, G&A | United States | full-time | [link](https://jobs.ashbyhq.com/cohere/93897f8b-af7f-4814-ad72-1e3fb6751e14) |
 |  2026-12-01 | Notion | Business Operations & Strategy | San Francisco, California | full-time | [link](https://jobs.ashbyhq.com/notion/0d000633-4a69-4dae-ab5f-da19b5ab8cc0) |
 |  2026-12-01 | OpenAI | Threat Operations Specialist | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/bb1f0e3f-71fa-4697-ae52-93dfc4713de6) |
@@ -4546,30 +4526,30 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-01 | NBCUniversal (DreamWorks) | Scrum Master | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164664127) |
 |  2026-12-01 | NBCUniversal (DreamWorks) | Supervisor Food | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164663649) |
 |  2026-12-01 | NBCUniversal (DreamWorks) | Story Producer/Producer, (part-time) NBC and Telemundo San Diego | San Diego, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164662139) |
-|  2026-12-01 | NBCUniversal (DreamWorks) | Coordinator, Client Team - Detroit  | Birmingham, Michigan | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164641670) |
 |  2026-12-01 | NBCUniversal (DreamWorks) | Coordinator, Experiential Marketing | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164633889) |
 |  2026-12-01 | NBCUniversal (DreamWorks) | Contracts Specialist, Business & Legal Affairs Admin | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164627608) |
 |  2026-12-01 | NBCUniversal (DreamWorks) | Consumer Hotline Producer, NBC & Telemundo Dallas/Fort Worth | Fort Worth, TX | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164624079) |
 |  2026-12-01 | NBCUniversal (DreamWorks) | Cyber Incident Responder | Orlando, Florida | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164610457) |
 |  2026-12-05 | SpaceX | Automation & Controls Engineer, Starship Launch Pad | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8958788002?gh_jid=8958788002) |
-|  2026-11-30 | Stripe | Payment Advisory Partnerships Lead, Americas | San Francisco; New York City; Chicago; Seattle | full-time | [link](https://stripe.com/jobs/search?gh_jid=8386606) |
-|  2026-11-30 | Roblox | Safety Threat Investigator | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8411939?gh_jid=8411939) |
 |  2026-11-30 | Take-Two | Red Team Specialist | Austin, Texas, United States | full-time | [link](https://job-boards.greenhouse.io/taketwo/jobs/8413971) |
 |  2026-11-30 | Robinhood | Crypto Operations Specialist | New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407) |
+|  2026-11-30 | Roblox | Safety Threat Investigator | San Mateo, CA, United States | full-time | [link](https://careers.roblox.com/jobs/8411939?gh_jid=8411939) |
+|  2026-11-30 | Stripe | Payment Advisory Partnerships Lead, Americas | San Francisco; New York City; Chicago; Seattle | full-time | [link](https://stripe.com/jobs/search?gh_jid=8386606) |
 |  2026-11-30 | ElevenLabs | GTM Lead - Outbound & Prospecting | San Francisco | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/f82da674-f6c8-4035-86ef-ff61a7f9cf9c) |
 |  2026-11-30 | OpenAI | Deal Strategist, AMER | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/1be72f46-cbf0-4039-9b62-615b6238cdac) |
 |  2026-11-30 | NBCUniversal (DreamWorks) | Associate Producer, Licensing and Syndication (contract) | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000164401778) |
 |  2026-12-04 | Peloton | Field Quality Engineer III | New York, New York | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399975) |
+|  2026-12-04 | Cognition | Developer Field Marketer | North America / San Francisco, New York City | full-time | [link](https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd) |
 |  2026-12-04 | Anduril | Electrical Sustainment Engineer | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317810007?gh_jid=5317810007) |
 |  2026-12-04 | Anduril | Lead Project Engineer, Secure Communications | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5314260007?gh_jid=5314260007) |
 |  2026-12-04 | Anduril | Manufacturing Tooling Engineer, Fury | Ashville, Ohio, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5159960007?gh_jid=5159960007) |
-|  2026-12-04 | Anduril | Product Sourcing Engineer, Optics and Infrared Materials | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317462007?gh_jid=5317462007) |
 |  2026-12-04 | Anduril | Product Sourcing Engineer, Optics and Infrared Materials | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303650007?gh_jid=5303650007) |
+|  2026-12-04 | Anduril | Product Sourcing Engineer, Optics and Infrared Materials | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317462007?gh_jid=5317462007) |
 |  2026-12-04 | Anduril | Radar Algorithms Engineer | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317808007?gh_jid=5317808007) |
-|  2026-12-04 | Anduril | Sourcing Engineer, Electrical & Semiconductors | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303598007?gh_jid=5303598007) |
 |  2026-12-04 | Anduril | Sourcing Engineer, Electrical & Semiconductors | Boulder, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317438007?gh_jid=5317438007) |
-|  2026-12-04 | Cognition | Developer Field Marketer | North America / San Francisco, New York City | full-time | [link](https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd) |
+|  2026-12-04 | Anduril | Sourcing Engineer, Electrical & Semiconductors | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5303598007?gh_jid=5303598007) |
 |  2026-11-29 | Cloudflare | Revenue Account | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8414617?gh_jid=8414617) |
+|  2026-12-03 | Cognition | Talent Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/0d4833fe-43b9-41db-9e4b-1e4b14c65d29) |
 |  2026-12-03 | Anduril | Aviation Maintenance Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316440007?gh_jid=5316440007) |
 |  2026-12-03 | Anduril | Battery Modeling and Simulation Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5293550007?gh_jid=5293550007) |
 |  2026-12-03 | Anduril | Battery Welding Engineer | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5293552007?gh_jid=5293552007) |
@@ -4578,7 +4558,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | Anduril | Payload Electrical Engineer | Costa Mesa, California, United States; Santa Ana, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313372007?gh_jid=5313372007) |
 |  2026-12-03 | Anduril | Product Sourcing Engineer | Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5236061007?gh_jid=5236061007) |
 |  2026-12-03 | Anduril | System Diagnostic Engineer | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5300947007?gh_jid=5300947007) |
-|  2026-12-03 | Cognition | Talent Engineer | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/0d4833fe-43b9-41db-9e4b-1e4b14c65d29) |
 |  2026-12-03 | SpaceX | Electrical Engineer (Raptor Avionics) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971867002?gh_jid=8971867002) |
 |  2026-12-03 | SpaceX | Manufacturing Engineer (Raptor Valves Machining) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8970666002?gh_jid=8970666002) |
 |  2026-12-03 | SpaceX | Product Engineer (Starlink Enterprise) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971151002?gh_jid=8971151002) |
@@ -4599,24 +4578,34 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-01 | Anduril | Mechanisms Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308840007?gh_jid=5308840007) |
 |  2026-12-01 | Anduril | Mechanisms Engineer, Missiles  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308811007?gh_jid=5308811007) |
 |  2026-12-01 | Anduril | Mission Systems Electrical Engineer, Clearance Eligible | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313366007?gh_jid=5313366007) |
+|  2026-12-01 | Anduril | Product Quality Engineer - Barracuda | Santa Ana, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5271320007?gh_jid=5271320007) |
 |  2026-12-01 | Anduril | RF Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312988007?gh_jid=5312988007) |
 |  2026-12-01 | Anduril | Systems Integration Engineer, Aircraft | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308871007?gh_jid=5308871007) |
 |  2026-12-01 | Anduril | Systems Integration Engineer, Missiles | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308863007?gh_jid=5308863007) |
 |  2026-12-01 | SpaceX | Fire Protection Engineer | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967819002?gh_jid=8967819002) |
+|  2026-12-01 | SpaceX | Lead Hardware Development Engineer (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961328002?gh_jid=8961328002) |
 |  2026-12-01 | SpaceX | Manufacturing Engineer (Starmind) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967048002?gh_jid=8967048002) |
 |  2026-12-01 | SpaceX | Vehicle Engineer, Aviation (Starlink) | Woodinville, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967528002?gh_jid=8967528002) |
-|  2026-11-25 | Stripe | Finance & Strategy Analyst | SEA, SF, NYC, CHI | full-time | [link](https://stripe.com/jobs/search?gh_jid=8397987) |
-|  2026-11-25 | Robinhood | Crypto Compliance Lead, DeFi | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424) |
-|  2026-11-25 | Coinbase | Risk & Monitoring Analyst III | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037) |
 |  2026-11-25 | Lyft | Training Lead, AV Field Operations | Nashville, TN | full-time | [link](https://app.careerpuck.com/job-board/lyft/job/8952130002?gh_jid=8952130002) |
+|  2026-11-25 | Robinhood | Crypto Compliance Lead, DeFi | Menlo Park, CA; New York, NY | full-time | [link](https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424) |
+|  2026-11-25 | Coinbase | Risk & Monitoring Analyst III | Remote - USA | full-time | [link](https://www.coinbase.com/careers/positions/8415594?gh_jid=8415594) |
+|  2026-11-25 | Stripe | Finance & Strategy Analyst | SEA, SF, NYC, CHI | full-time | [link](https://stripe.com/jobs/search?gh_jid=8397987) |
 |  2026-11-25 | Ramp | People Strategy, M&A Lead | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/ed41c87a-f944-447c-b1aa-7d8a2c005560) |
 |  2026-11-25 | Snowflake | Associate, External Resource Management | US-CA-Menlo Park | full-time | [link](https://jobs.ashbyhq.com/snowflake/b2e2f596-9075-409d-b7fe-27c5f3013720) |
 |  2026-11-25 | NBCUniversal (DreamWorks) | Coordinator, Docketing | Universal City, CALIFORNIA | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000163768389) |
+|  2026-11-24 | Reddit | Lower Funnel Product Adoption Strategist | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8414836) |
+|  2026-11-24 | Affirm | Affirm Bank Accounting Lead | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8202736003) |
+|  2026-11-24 | Cloudflare | Oracle EPM Specialist | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8403410?gh_jid=8403410) |
+|  2026-11-24 | Anthropic | Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5494145008) |
+|  2026-11-24 | Ramp | Growth Lead, New Product | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/b15a2f20-a84c-4935-ada7-68e615319e33) |
+|  2026-11-24 | OpenAI | Channel Lead, Hardware | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/544f33f5-c3f1-47db-b4c0-ef5f82ac618e) |
+|  2026-11-24 | OpenAI | Visual Merchant, Hardware | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d7a54e99-137c-4608-af98-5ff88df54685) |
+|  2026-11-24 | OpenAI | Business Development Lead, Compute Strategy & Partnerships | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/607078a7-0b16-4615-8d5b-55c89853d3ff) |
 |  2026-11-30 | SpaceX | Analytics Engineer (X) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946059002?gh_jid=8946059002) |
 |  2026-11-30 | SpaceX | Controls Engineer, Power Generation | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962567002?gh_jid=8962567002) |
 |  2026-11-30 | SpaceX | Electrical Engineer, Power Generation | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962586002?gh_jid=8962586002) |
-|  2026-11-30 | SpaceX | Field Engineer, Commercial | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8964764002?gh_jid=8964764002) |
 |  2026-11-30 | SpaceX | Field Engineer, Commercial | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961498002?gh_jid=8961498002) |
+|  2026-11-30 | SpaceX | Field Engineer, Commercial | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8964764002?gh_jid=8964764002) |
 |  2026-11-30 | SpaceX | Fluids Engineer, Power Generation | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962618002?gh_jid=8962618002) |
 |  2026-11-30 | SpaceX | Lead Engineer, Power Generation | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962629002?gh_jid=8962629002) |
 |  2026-11-30 | SpaceX | Manufacturing Engineer, PCBA (Starlink) - 2nd Shift | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8963192002?gh_jid=8963192002) |
@@ -4631,29 +4620,24 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | SpaceX | Operations Engineer, Supercompute | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962653002?gh_jid=8962653002) |
 |  2026-11-30 | SpaceX | Power Generation Engineer | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962660002?gh_jid=8962660002) |
 |  2026-11-30 | SpaceX | Power System Engineer, Transmission & Distribution | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962662002?gh_jid=8962662002) |
-|  2026-11-24 | Anthropic | Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC | full-time | [link](https://job-boards.greenhouse.io/anthropic/jobs/5494145008) |
-|  2026-11-24 | Reddit | Lower Funnel Product Adoption Strategist | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | full-time | [link](https://job-boards.greenhouse.io/reddit/jobs/8414836) |
-|  2026-11-24 | Cloudflare | Oracle EPM Specialist | Hybrid | full-time | [link](https://boards.greenhouse.io/cloudflare/jobs/8403410?gh_jid=8403410) |
-|  2026-11-24 | Affirm | Affirm Bank Accounting Lead | Remote US | full-time | [link](https://job-boards.greenhouse.io/affirm/jobs/8202736003) |
-|  2026-11-24 | Ramp | Growth Lead, New Product | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/b15a2f20-a84c-4935-ada7-68e615319e33) |
-|  2026-11-24 | OpenAI | Channel Lead, Hardware | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/544f33f5-c3f1-47db-b4c0-ef5f82ac618e) |
-|  2026-11-24 | OpenAI | Visual Merchant, Hardware | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/d7a54e99-137c-4608-af98-5ff88df54685) |
-|  2026-11-24 | OpenAI | Business Development Lead, Compute Strategy & Partnerships | San Francisco | full-time | [link](https://jobs.ashbyhq.com/openai/607078a7-0b16-4615-8d5b-55c89853d3ff) |
-|  2026-11-24 | Google | Partner Engagement Lead, Global Media and Sports, YouTube | San Bruno, CA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/108856305069761222) |
-|  2026-11-24 | Google | Engineering Analyst, Trust and Safety, Payments | Seattle, WA, USA | full-time | [link](https://www.google.com/about/careers/applications/jobs/results/95814173018989254) |
-|  2026-11-23 | Stripe | Indirect Tax Systems Specialist | Seattle, San Francisco, Chicago, New York, Remote | full-time | [link](https://stripe.com/jobs/search?gh_jid=7997359) |
+|  2026-11-23 | Together AI | Assistant Controller | San Francisco | full-time | [link](https://job-boards.greenhouse.io/togetherai/jobs/5300900007) |
 |  2026-11-23 | GitLab | Junior Talent Operations Specialist | Remote, United States | full-time | [link](https://job-boards.greenhouse.io/gitlab/jobs/8950794002) |
 |  2026-11-23 | Airbnb | Policy Lead, California | California, United States  | full-time | [link](https://careers.airbnb.com/positions/8412322?gh_jid=8412322) |
-|  2026-11-23 | Brex | Credit Policy & Governance Associate  | Seattle, Washington, United States | full-time | [link](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
 |  2026-11-23 | Brex | Credit Policy & Governance Associate  | San Francisco, California, United States | full-time | [link](https://www.brex.com/careers/8957625002?gh_jid=8957625002) |
 |  2026-11-23 | Brex | Credit Policy & Governance Associate  | New York, New York, United States | full-time | [link](https://www.brex.com/careers/8957623002?gh_jid=8957623002) |
-|  2026-11-23 | Together AI | Assistant Controller | San Francisco | full-time | [link](https://job-boards.greenhouse.io/togetherai/jobs/5300900007) |
+|  2026-11-23 | Brex | Credit Policy & Governance Associate  | Seattle, Washington, United States | full-time | [link](https://www.brex.com/careers/8957626002?gh_jid=8957626002) |
+|  2026-11-23 | Stripe | Indirect Tax Systems Specialist | Seattle, San Francisco, Chicago, New York, Remote | full-time | [link](https://stripe.com/jobs/search?gh_jid=7997359) |
 |  2026-11-23 | Ramp | Associate, GTM Finance | New York, NY (HQ) | full-time | [link](https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317) |
 |  2026-11-23 | NBCUniversal (DreamWorks) | Billing Analyst, Digital Ad Sales and FP&P | New York, NEW YORK | full-time | [link](https://jobs.smartrecruiters.com/NBCUniversal3/744000163300040) |
-|  2026-12-18 | Gusto | Credit Operations Analyst | Denver, CO - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8477513) |
+|  2026-11-29 | SpaceX | Field Engineer, Enterprise | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961512002?gh_jid=8961512002) |
+|  2026-11-29 | SpaceX | GTM Applications Engineer | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8954905002?gh_jid=8954905002) |
+|  2026-11-29 | SpaceX | GTM Applications Engineer | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946160002?gh_jid=8946160002) |
+|  2026-11-22 | ElevenLabs | Deployment Strategist, Public Sector (Federal & SLED) - North America | United States | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/7758cdc5-b5c9-4a5c-8c80-11678f7cba9d) |
+|  2026-11-22 | Snapchat | Executive Protection Specialist | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Executive-Protection-Specialist_R0047307-2) |
 |  2026-12-18 | Gusto | Executive Communications Lead | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8499059) |
 |  2026-12-18 | Gusto | Re-enablement & Recovery Specialist | Denver, CO - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8473736) |
 |  2026-12-18 | Gusto | Risk Operations Specialist, SMB Banking | Denver, CO - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8477517) |
+|  2026-12-18 | Suno | Internal Communications Lead | NYC | full-time | [link](https://jobs.ashbyhq.com/suno/398246e6-256e-4f27-a773-025e807001e1) |
 |  2026-12-18 | Anduril | Certified TEMPEST, Secure Communications | Ashville, Ohio, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331273007?gh_jid=5331273007) |
 |  2026-12-18 | Anduril | Export Compliance Specialist | Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331249007?gh_jid=5331249007) |
 |  2026-12-18 | Anduril | Export Compliance Specialist | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331645007?gh_jid=5331645007) |
@@ -4662,7 +4646,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | Anduril | OT Field Operator, Second Shift | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5330494007?gh_jid=5330494007) |
 |  2026-12-18 | Anduril | Production Application Engineering | Quonset, Rhode Island, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331573007?gh_jid=5331573007) |
 |  2026-12-18 | Anduril | Supplier Industrialization Engineering, Electronics, Sentry  | Costa Mesa, California, United States; El Segundo, California, United States; Remote | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5331130007?gh_jid=5331130007) |
-|  2026-12-18 | Suno | Internal Communications Lead | NYC | full-time | [link](https://jobs.ashbyhq.com/suno/398246e6-256e-4f27-a773-025e807001e1) |
 |  2026-12-18 | SpaceX | Environmental Health & Safety Specialist (Falcon/Dragon) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8982319002?gh_jid=8982319002) |
 |  2026-12-18 | SpaceX | Environmental Specialist | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8940398002?gh_jid=8940398002) |
 |  2026-12-18 | SpaceX | Integration Technician (Dragon) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994295002?gh_jid=8994295002) |
@@ -4675,29 +4658,19 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-18 | SpaceX |  Security Operator 3  | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8993254002?gh_jid=8993254002) |
 |  2026-12-18 | SpaceX | Supervisor, Environmental Health & Safety | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8992019002?gh_jid=8992019002) |
 |  2026-12-18 | SpaceX | Supplier Quality Specialist (Starlink) - 2nd Shift | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8982107002?gh_jid=8982107002) |
-|  2026-12-18 | SpaceX | Supply Chain Planner (SpaceXSI) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994254002?gh_jid=8994254002) |
 |  2026-12-18 | SpaceX | Supply Chain Planner (SpaceXSI) | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994232002?gh_jid=8994232002) |
+|  2026-12-18 | SpaceX | Supply Chain Planner (SpaceXSI) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994254002?gh_jid=8994254002) |
 |  2026-12-18 | SpaceX | Supply Chain Planner (SpaceXSI) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8994225002?gh_jid=8994225002) |
 |  2026-12-18 | Crusoe | Shop Foreman | Brighton, CO - US | full-time | [link](https://jobs.ashbyhq.com/Crusoe/f05ca800-e9ca-46ac-b09b-8c9058331ac9) |
-|  2026-11-29 | SpaceX | Field Engineer, Enterprise | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961512002?gh_jid=8961512002) |
-|  2026-11-29 | SpaceX | GTM Applications Engineer | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946160002?gh_jid=8946160002) |
-|  2026-11-29 | SpaceX | GTM Applications Engineer | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8954905002?gh_jid=8954905002) |
-|  2026-11-22 | ElevenLabs | Deployment Strategist, Public Sector (Federal & SLED) - North America | United States | full-time | [link](https://jobs.ashbyhq.com/ElevenLabs/7758cdc5-b5c9-4a5c-8c80-11678f7cba9d) |
-|  2026-11-21 | Snapchat | Executive Protection Specialist | Los Angeles, California | full-time | [link](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Executive-Protection-Specialist_R0047307-2) |
-|  🆕 2026-11-21 | Warner Bros Games | Producer, CNN Video Editorial | DC Washington 820 1st Street NE | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/Producer--CNN-Video-Editorial_R000107510) |
-|  🆕 2026-11-21 | Warner Bros Games | Associate Producer, CNN VOD Streaming | DC Washington 820 1st Street NE | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/DC-Washington-820-1st-Street-NE/Associate-Producer--CNN-VOD-Streaming_R000105826) |
-|  🆕 2026-11-21 | Warner Bros Games | Commercial Electrician | GA Atlanta 1050 Techwood Drive NW | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/GA-Atlanta-1050-Techwood-Drive-NW/Commercial-Electrician_R000097134) |
-|  🆕 2026-11-21 | Warner Bros Games | Producer, CNN en Español | FL Miami 6505 Blue Lagoon Dri | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/FL-Miami-6505-Blue-Lagoon-Dri/Producer--CNN-en-Espaol_R000104977) |
-|  🆕 2026-11-21 | Warner Bros Games | Publicist-CNN Morning Programming | NY New York 30 Hudson Yards | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/NY-New-York-30-Hudson-Yards/Publicist-CNN-Morning-Programming_R000108961) |
-|  🆕 2026-11-21 | Warner Bros Games | Supervisor, Global Field Engineering (News & Sports Live Production & Broadcast) | GA Atlanta 1050 Techwood Drive NW | full-time | [link](https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/GA-Atlanta-1050-Techwood-Drive-NW/Supervisor--Global-Field-Engineering_R000108938) |
-|  2026-12-17 | Fivetran | Lead, Competitive Intelligence Specialist | USA - Austin (dbt) | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8238197003) |
-|  2026-12-17 | Fivetran | Lead, Competitive Intelligence Specialist | Remote, New York, United States, AMER | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8238195003) |
 |  2026-12-17 | Peloton | Lead Expert - Phoenix Chandler Fashion Center | Phoenix, Arizona | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8438955) |
+|  2026-12-17 | Fivetran | Lead, Competitive Intelligence Specialist | Remote, New York, United States, AMER | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8238195003) |
+|  2026-12-17 | Fivetran | Lead, Competitive Intelligence Specialist | USA - Austin (dbt) | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8238197003) |
 |  2026-12-17 | Pika | YouTube Producer & Editor | Palo Alto HQ | full-time | [link](https://jobs.ashbyhq.com/pika/b9fdb9fb-dfe0-4774-9396-27de3d2d54b4) |
+|  2026-12-17 | Modal | GTM Associate | New York | full-time | [link](https://jobs.ashbyhq.com/modal/26039f3d-4b95-4534-9e62-0c4d2c6d462d) |
+|  2026-12-17 | Lovable | Partner Systems & Operations | Stockholm | full-time | [link](https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66) |
+|  2026-12-17 | Anduril | Diagnostic and Repair Technician | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5306883007?gh_jid=5306883007) |
 |  2026-12-17 | Anduril | Operations Analyst, Quality Control | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5243376007?gh_jid=5243376007) |
 |  2026-12-17 | Anduril | Operations Lead, ArsenalOS | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329160007?gh_jid=5329160007) |
-|  2026-12-17 | Modal | GTM Associate | New York | full-time | [link](https://jobs.ashbyhq.com/modal/26039f3d-4b95-4534-9e62-0c4d2c6d462d) |
-|  🆕 2026-12-17 | Lovable | Partner Systems & Operations | Stockholm | full-time | [link](https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66) |
 |  2026-12-17 | SpaceX | Analyst II, Legal Operations (Law Enforcement Response Team) | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987147002?gh_jid=8987147002) |
 |  2026-12-17 | SpaceX | CNC Machinist (Starlink) - 2nd Shift, Level 4/5 | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989367002?gh_jid=8989367002) |
 |  2026-12-17 | SpaceX | Combo Welder, Travel | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8992031002?gh_jid=8992031002) |
@@ -4720,14 +4693,21 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-25 | SpaceX | Environmental Health & Safety Engineer | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8940382002?gh_jid=8940382002) |
 |  2026-11-25 | SpaceX | Propulsion Engineer (Raptor Components) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961642002?gh_jid=8961642002) |
 |  2026-11-25 | SpaceX | Regulatory Affairs Engineer (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957654002?gh_jid=8957654002) |
-|  🆕 2026-11-24 | Anduril | NPI Product Quality Engineer, Secure Communications  | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308547007?gh_jid=5308547007) |
+|  2026-11-24 | Anduril | NPI Product Quality Engineer, Secure Communications  | Reston, Virginia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308547007?gh_jid=5308547007) |
 |  2026-11-24 | Anduril | Radar Algorithms Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308639007?gh_jid=5308639007) |
 |  2026-11-24 | Harvey | Legal Engineer (Asset Management)  | New York | full-time | [link](https://jobs.ashbyhq.com/harvey/35bd9daf-d303-4312-8145-e9be409485f5) |
 |  2026-11-24 | Harvey | Legal Engineer (Asset Management)  | Boston | full-time | [link](https://jobs.ashbyhq.com/harvey/cd88164d-613a-4e99-9f73-edeedcf2cc3a) |
 |  2026-11-24 | Harvey | Legal Engineer (Asset Management)  | Chicago | full-time | [link](https://jobs.ashbyhq.com/harvey/871d564f-9577-4859-91a2-1aceef50ddf6) |
-|  2026-12-16 | Fivetran | Deal Strategist | Oakland, California, United States, AMER | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8233130003) |
-|  2026-12-16 | Fivetran | Deal Strategist | Denver, Colorado, United States, AMER | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8237430003) |
+|  2026-11-23 | Anduril | Chief Engineer, Launcher Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5307006007?gh_jid=5307006007) |
+|  2026-11-23 | SpaceX | Electrical Engineer, Power Systems (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952151002?gh_jid=8952151002) |
+|  2026-11-23 | SpaceX | Fire Protection Engineer  | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8958369002?gh_jid=8958369002) |
+|  2026-11-23 | SpaceX | Propulsion Engineer, Components Manufacturing Fabrication (Raptor) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959423002?gh_jid=8959423002) |
+|  2026-11-23 | SpaceX | Telecommunications Engineer, Fiber | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8950910002?gh_jid=8950910002) |
 |  2026-12-16 | Peloton | Coordinator, Content Operations - Creative | New York, New York | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8413965) |
+|  2026-12-16 | Fivetran | Deal Strategist | Denver, Colorado, United States, AMER | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8237430003) |
+|  2026-12-16 | Fivetran | Deal Strategist | Oakland, California, United States, AMER | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8233130003) |
+|  2026-12-16 | Cerebras | Failure Analysis & Characterization Technician  | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/20b66465-eeb6-402c-9ea1-8b5dadf6587f) |
+|  2026-12-16 | Cognition | Outcomes Strategist | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/78204508-6888-4a3f-b293-cfed7a079e1f) |
 |  2026-12-16 | Anduril | Cooler Integration Technician | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328871007?gh_jid=5328871007) |
 |  2026-12-16 | Anduril | Electrical Test Specialist, Secure Communications | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329019007?gh_jid=5329019007) |
 |  2026-12-16 | Anduril | Government Property Inventory Control Analyst | Tustin, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329022007?gh_jid=5329022007) |
@@ -4738,9 +4718,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-16 | Anduril | Micro-electronics Technician - Weekend Shift  | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328902007?gh_jid=5328902007) |
 |  2026-12-16 | Anduril | Occupancy Space Planner | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5295064007?gh_jid=5295064007) |
 |  2026-12-16 | Anduril | Production Operations Analyst | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328934007?gh_jid=5328934007) |
+|  2026-12-16 | Anduril | Strategic Supply Chain, Business Operations | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329475007?gh_jid=5329475007) |
 |  2026-12-16 | Anduril | Wire Bonding Technician | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5328909007?gh_jid=5328909007) |
-|  2026-12-16 | Cerebras | Failure Analysis & Characterization Technician  | Sunnyvale, CA | full-time | [link](https://jobs.ashbyhq.com/cerebras/20b66465-eeb6-402c-9ea1-8b5dadf6587f) |
-|  2026-12-16 | Cognition | Outcomes Strategist | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/78204508-6888-4a3f-b293-cfed7a079e1f) |
 |  2026-12-16 | SpaceX | Automation & Controls Specialist, Tool & Die - 2nd Shift | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986210002?gh_jid=8986210002) |
 |  2026-12-16 | SpaceX | Fiber Supervisor - 2nd Shift | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989029002?gh_jid=8989029002) |
 |  2026-12-16 | SpaceX | Food Services Specialist  | Vandenberg, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967366002?gh_jid=8967366002) |
@@ -4756,14 +4735,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-16 | SpaceX | Security Operator | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8989782002?gh_jid=8989782002) |
 |  2026-12-16 | SpaceX | Sous Chef (Cape Canaveral) | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8987342002?gh_jid=8987342002) |
 |  2026-12-16 | SpaceX | Starlink Specialist, Insource Manufacturing - 2nd Shift | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8986215002?gh_jid=8986215002) |
-|  2026-11-23 | Anduril | Chief Engineer, Launcher Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5307006007?gh_jid=5307006007) |
-|  2026-11-23 | SpaceX | Electrical Engineer, Power Systems (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952151002?gh_jid=8952151002) |
-|  2026-11-23 | SpaceX | Fire Protection Engineer  | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8958369002?gh_jid=8958369002) |
-|  2026-11-23 | SpaceX | Propulsion Engineer, Components Manufacturing Fabrication (Raptor) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959423002?gh_jid=8959423002) |
-|  2026-11-23 | SpaceX | Telecommunications Engineer, Fiber | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8950910002?gh_jid=8950910002) |
-|  2026-11-21 | SpaceX | Critical Lift & Transport Engineer (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952902002?gh_jid=8952902002) |
-|  2026-11-21 | SpaceX | GNC Engineer (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8947625002?gh_jid=8947625002) |
-|  2026-11-21 | SpaceX | Supplier Development Engineer, Electrical (SpaceXSI) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957661002?gh_jid=8957661002) |
 |  2026-12-15 | Normal Computing | Memory Architect | Mountain View, CA | full-time | [link](https://jobs.ashbyhq.com/NormalComputing/9a8d2cf9-8b1a-468e-89d1-8aaa0319f5ae) |
 |  2026-12-15 | Anduril | Actuation Test Technician  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5299141007?gh_jid=5299141007) |
 |  2026-12-15 | Anduril | Capability Analyst | Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5327330007?gh_jid=5327330007) |
@@ -4779,12 +4750,12 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-15 | Harvey | Deal Operations Analyst | New York | full-time | [link](https://jobs.ashbyhq.com/harvey/543f6981-bd10-4a81-9b5b-7be2582dbf59) |
 |  2026-12-15 | Harvey | Pricing Operations Lead | San Francisco | full-time | [link](https://jobs.ashbyhq.com/harvey/c1921f5d-a25c-4524-8eac-aa4283a85948) |
 |  2026-12-15 | Harvey | Deal Operations Analyst | San Francisco | full-time | [link](https://jobs.ashbyhq.com/harvey/2ccccf84-18e7-427b-a9d2-78752ffd0afd) |
-|  2026-12-14 | Verkada | Office Coordinator, Atlanta (Fixed-Term/ Part-Time) | Atlanta, GA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5326318007) |
-|  2026-12-14 | Verkada | Office Coordinator, Chicago (Fixed-Term/ Part-Time) | Chicago, IL United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5326322007) |
-|  2026-12-14 | Gusto | I&O Partner, GTM Central | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8477588) |
 |  2026-12-14 | Carta | Account Lead (Compliance KYCaaS) | New York | full-time | [link](https://job-boards.greenhouse.io/carta/jobs/8234952003) |
 |  2026-12-14 | Carta | Compliance Associate (KYC as a Service) | New York | full-time | [link](https://job-boards.greenhouse.io/carta/jobs/8230252003) |
 |  2026-12-14 | Carta | Fund Controller - SBIC | Remote, USA | full-time | [link](https://job-boards.greenhouse.io/carta/jobs/8227870003) |
+|  2026-12-14 | Gusto | I&O Partner, GTM Central | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8477588) |
+|  2026-12-14 | Verkada | Office Coordinator, Atlanta (Fixed-Term/ Part-Time) | Atlanta, GA United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5326318007) |
+|  2026-12-14 | Verkada | Office Coordinator, Chicago (Fixed-Term/ Part-Time) | Chicago, IL United States | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5326322007) |
 |  2026-12-14 | That Game Company | Player Trust & Safety Specialist | Remote - US | full-time | [link](https://jobs.ashbyhq.com/thatgamecompany/fe341616-bcd7-41da-a481-bf51474abe44) |
 |  2026-12-14 | Anduril | Division Operations | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5325072007?gh_jid=5325072007) |
 |  2026-12-14 | Anduril | Production Technician | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5093800007?gh_jid=5093800007) |
@@ -4808,8 +4779,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-12 | SpaceX | Supervisor, Environmental Health & Safety | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8982383002?gh_jid=8982383002) |
 |  2026-12-11 | Samsara | Specialist Seller, Enterprise Select (Route Planning) | Remote - CA; Remote - DC; Remote - FL; Remote - NYC; Remote - TX; Remote - US | full-time | [link](https://www.samsara.com/company/careers/roles/8474444?gh_jid=8474444) |
 |  2026-12-11 | Anduril | Business Operations,  Anduril | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5324605007?gh_jid=5324605007) |
-|  2026-12-11 | Anduril | Diagnostic and Repair Technician | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5324454007?gh_jid=5324454007) |
-|  2026-12-11 | Anduril | Quality Engineering Specialist | Santa Ana, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316645007?gh_jid=5316645007) |
 |  2026-12-11 | Anduril | Test Pilot | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313740007?gh_jid=5313740007) |
 |  2026-12-11 | Anduril | Test Technician | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322365007?gh_jid=5322365007) |
 |  2026-12-11 | Anduril | Trainer, Undersea Dominance | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5324013007?gh_jid=5324013007) |
@@ -4834,6 +4803,7 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-10 | SpaceX | Global GTM Strategy Lead (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981951002?gh_jid=8981951002) |
 |  2026-12-10 | SpaceX | Integration Technician (Starship) - Assembly | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981354002?gh_jid=8981354002) |
 |  2026-12-10 | SpaceX | IT Support Technician | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981821002?gh_jid=8981821002) |
+|  2026-12-10 | SpaceX | IT Systems Administrator, Launch | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980104002?gh_jid=8980104002) |
 |  2026-12-10 | SpaceX | PCBA Production Technician | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8982104002?gh_jid=8982104002) |
 |  2026-12-10 | SpaceX | Supervisor, Materials Management (Starship) - Night Shift | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981464002?gh_jid=8981464002) |
 |  2026-12-10 | SpaceX | Support Technician (Starship) - Associate Temporary  | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8981377002?gh_jid=8981377002) |
@@ -4842,14 +4812,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-10 | SpaceX | Talent Operations Specialist | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980260002?gh_jid=8980260002) |
 |  2026-12-10 | SpaceX | Test Specialist, Production Checkouts (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8728432002?gh_jid=8728432002) |
 |  2026-12-09 | Elastic | Global Partner Services - Lead | United States | full-time | [link](https://jobs.elastic.co/jobs?gh_jid=8459146&gh_jid=8459146) |
-|  2026-12-09 | Anduril | Employee Relations Partner | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321545007?gh_jid=5321545007) |
+|  2026-12-09 | Lambda Labs | Technical Revenue Accounting Lead | San Jose Office (First St) | full-time | [link](https://jobs.ashbyhq.com/Lambda/b6f0ccae-3627-480d-a5ab-34737f687132) |
 |  2026-12-09 | Anduril | Employee Relations Partner | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321546007?gh_jid=5321546007) |
+|  2026-12-09 | Anduril | Employee Relations Partner | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321545007?gh_jid=5321545007) |
 |  2026-12-09 | Anduril | Mission Assurance Lead | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5300593007?gh_jid=5300593007) |
 |  2026-12-09 | Anduril | Mission Assurance Lead | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5320930007?gh_jid=5320930007) |
 |  2026-12-09 | Anduril | Planning Lead | McHenry, Mississippi, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321502007?gh_jid=5321502007) |
 |  2026-12-09 | Anduril | Security Specialist | Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5321097007?gh_jid=5321097007) |
 |  2026-12-09 | Anduril | Support System Lead - Altius 700 | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5322409007?gh_jid=5322409007) |
-|  2026-12-09 | Lambda Labs | Technical Revenue Accounting Lead | San Jose Office (First St) | full-time | [link](https://jobs.ashbyhq.com/Lambda/b6f0ccae-3627-480d-a5ab-34737f687132) |
 |  2026-12-09 | SpaceX | Automation & Controls Specialist (Starship)    | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8980073002?gh_jid=8980073002) |
 |  2026-12-09 | SpaceX | Avionics Technician (Starship Launch Hardware)  | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8979623002?gh_jid=8979623002) |
 |  2026-12-09 | SpaceX | Business Operations Analyst II (Starlink/Solar/Terafab) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8965291002?gh_jid=8965291002) |
@@ -4866,13 +4836,13 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-09 | SpaceX | Supply Chain Planner, Information Technology | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8978838002?gh_jid=8978838002) |
 |  2026-12-09 | SpaceX | Sustainability Tooling Specialist - Level 4/5 | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975385002?gh_jid=8975385002) |
 |  2026-12-09 | SpaceX | Welding Foreman, Travel Construction | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8979627002?gh_jid=8979627002) |
+|  2026-12-08 | Lambda Labs | Enterprise Acount Executive - BFSI, Public Cloud | San Francisco Office (Second St) | full-time | [link](https://jobs.ashbyhq.com/Lambda/5bcbba41-257c-4dc8-b972-adfaa3c93125) |
 |  2026-12-08 | Anduril | Core Technology Operations Lead | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5320914007?gh_jid=5320914007) |
 |  2026-12-08 | Anduril | Lead Quality Inspector, ANC | Raleigh, North Carolina, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5319886007?gh_jid=5319886007) |
 |  2026-12-08 | Anduril | Lead Quality Inspector, IQC | Tustin, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5319368007?gh_jid=5319368007) |
 |  2026-12-08 | Anduril | Operations Associate, Corporate Technology (Rotational Program) | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308393007?gh_jid=5308393007) |
 |  2026-12-08 | Anduril | Quality Inspector IPQC | Santa Ana, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5319370007?gh_jid=5319370007) |
 |  2026-12-08 | Anduril | Trainer, Altius-600 | Atlanta, Georgia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5315167007?gh_jid=5315167007) |
-|  2026-12-08 | Lambda Labs | Enterprise Acount Executive - BFSI, Public Cloud | San Francisco Office (Second St) | full-time | [link](https://jobs.ashbyhq.com/Lambda/5bcbba41-257c-4dc8-b972-adfaa3c93125) |
 |  2026-12-08 | SpaceX | Business Operations Analyst (SpaceXSI) | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974927002?gh_jid=8974927002) |
 |  2026-12-08 | SpaceX | Communications Lead | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8975443002?gh_jid=8975443002) |
 |  2026-12-08 | SpaceX | Environmental Health & Safety Specialist, Technical Training  | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971898002?gh_jid=8971898002) |
@@ -4891,10 +4861,10 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-08 | SpaceX | Warehouse Associate (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8922773002?gh_jid=8922773002) |
 |  2026-12-08 | Crusoe | Quality Supervisor | Arvada, CO - US | full-time | [link](https://jobs.ashbyhq.com/Crusoe/562ee44a-169d-4959-bc6c-16eda76bf547) |
 |  2026-12-07 | Faire | Brand Operations, Process Area Supervisor | Chicago, IL | full-time | [link](https://boards.greenhouse.io/faire/jobs/8974618002?gh_jid=8974618002) |
+|  2026-12-07 | Modal | GTM Associate | San Francisco | full-time | [link](https://jobs.ashbyhq.com/modal/b803aa07-a634-4424-b131-0fc27ff29db5) |
 |  2026-12-07 | Anduril | Lead, Production Application Engineering | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5319156007?gh_jid=5319156007) |
 |  2026-12-07 | Anduril | Program Coordinator, MRO | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5306958007?gh_jid=5306958007) |
 |  2026-12-07 | Anduril | Surge Team Lead, Air Defense Systems Engineering | Irvine, California, United States; Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5318712007?gh_jid=5318712007) |
-|  2026-12-07 | Modal | GTM Associate | San Francisco | full-time | [link](https://jobs.ashbyhq.com/modal/b803aa07-a634-4424-b131-0fc27ff29db5) |
 |  2026-12-07 | SpaceX | Automation & Controls Technician (Starship Production) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8970885002?gh_jid=8970885002) |
 |  2026-12-07 | SpaceX | Avionics Test Specialist (Avionics Test Lab) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8974906002?gh_jid=8974906002) |
 |  2026-12-07 | SpaceX | Construction Superintendent, Launch Hardware (Starship) | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969791002?gh_jid=8969791002) |
@@ -4915,11 +4885,11 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-04 | Samsara | Implementation Consultant | Remote - CA; Remote - IL; Remote - Seattle; Remote - TX | full-time | [link](https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457) |
 |  2026-12-04 | Block (Square) | Settlements Execution Lead | New York, NY, United States of America | full-time | [link](http://block.xyz/careers/jobs/5498495008?gh_jid=5498495008) |
 |  2026-12-04 | Sardine | Device Fingerprint - Researcher | North America | full-time | [link](https://jobs.ashbyhq.com/sardine/2c8f0342-b8af-4cc2-85cd-67bc48275568) |
+|  2026-12-04 | Cognition | Central Policy Leader | North America / San Francisco, Washington DC, New York City | full-time | [link](https://jobs.ashbyhq.com/cognition/6977bc4e-c193-41f4-85c4-a209b6e04163) |
 |  2026-12-04 | Anduril | BOM Analyst  | Quincy, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5311919007?gh_jid=5311919007) |
 |  2026-12-04 | Anduril | Finance Associate, Production | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316993007?gh_jid=5316993007) |
 |  2026-12-04 | Anduril | MSOC Supervisor | Ashville, Ohio, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5317059007?gh_jid=5317059007) |
 |  2026-12-04 | Anduril | Physical Security Site Lead | Costa Mesa, California, United States; Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316470007?gh_jid=5316470007) |
-|  2026-12-04 | Cognition | Central Policy Leader | North America / San Francisco, Washington DC, New York City | full-time | [link](https://jobs.ashbyhq.com/cognition/6977bc4e-c193-41f4-85c4-a209b6e04163) |
 |  2026-12-04 | SpaceX | COMSEC Analyst | Washington, DC | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8973122002?gh_jid=8973122002) |
 |  2026-12-04 | SpaceX | Cook - Temporary (Bastrop) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8965540002?gh_jid=8965540002) |
 |  2026-12-04 | SpaceX | IT Support Technician | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969965002?gh_jid=8969965002) |
@@ -4933,14 +4903,14 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | Gamma | Events Lead | New York | full-time | [link](https://jobs.ashbyhq.com/gamma/99c88705-0c99-4355-8b2e-11734a4f381c) |
 |  2026-12-03 | Block (Square) | Corporate Accounting  | Bay Area, CA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5493173008?gh_jid=5493173008) |
 |  2026-12-03 | Block (Square) | Global B2B Website Strategist | Bay Area, CA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5386633008?gh_jid=5386633008) |
+|  2026-12-03 | Cognition | Federal Public Policy (Congressional) | Washington DC | full-time | [link](https://jobs.ashbyhq.com/cognition/0d066b04-88d9-4564-92ed-4d93401cd983) |
+|  2026-12-03 | Cognition | Federal Public Policy (Administration) | Washington DC | full-time | [link](https://jobs.ashbyhq.com/cognition/33cf55f4-4b70-4766-8b3c-ea15ac43fdd5) |
+|  2026-12-03 | Cognition | State Public Policy | North America / Washington DC, San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/7d59bd3b-9cbe-4e2b-b8dc-14dbee7c884c) |
 |  2026-12-03 | Anduril | Deployment Operations & Logistics Associate | Waltham, Massachusetts, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316170007?gh_jid=5316170007) |
 |  2026-12-03 | Anduril | EMI Technician | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313445007?gh_jid=5313445007) |
 |  2026-12-03 | Anduril | Harnessing Technician, Omen | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5316286007?gh_jid=5316286007) |
 |  2026-12-03 | Anduril | Material Coordinator, Test Site | San Clemente, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5159578007?gh_jid=5159578007) |
 |  2026-12-03 | Anduril | Subcontracts Administrator  | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312100007?gh_jid=5312100007) |
-|  2026-12-03 | Cognition | Federal Public Policy (Congressional) | Washington DC | full-time | [link](https://jobs.ashbyhq.com/cognition/0d066b04-88d9-4564-92ed-4d93401cd983) |
-|  2026-12-03 | Cognition | Federal Public Policy (Administration) | Washington DC | full-time | [link](https://jobs.ashbyhq.com/cognition/33cf55f4-4b70-4766-8b3c-ea15ac43fdd5) |
-|  2026-12-03 | Cognition | State Public Policy | North America / Washington DC, San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/7d59bd3b-9cbe-4e2b-b8dc-14dbee7c884c) |
 |  2026-12-03 | SpaceX | Construction Technician | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969984002?gh_jid=8969984002) |
 |  2026-12-03 | SpaceX | Diamond Turning Technician (Starlink) | Woodinville, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969873002?gh_jid=8969873002) |
 |  2026-12-03 | SpaceX | Enterprise Network Architect (Starlink Product)  | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8971167002?gh_jid=8971167002) |
@@ -4959,20 +4929,20 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-03 | Crusoe | Material Handler | Tulsa, OK - US (1) | full-time | [link](https://jobs.ashbyhq.com/Crusoe/33870ebd-423c-4e9b-8830-2ed16bf7f062) |
 |  2026-12-03 | Harvey | Compliance Analyst | San Francisco | full-time | [link](https://jobs.ashbyhq.com/harvey/2f35e50f-2978-44c3-a495-7cbfc1f512d4) |
 |  2026-12-03 | Harvey | Field Marketing Coordinator | San Francisco | full-time | [link](https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf) |
-|  2026-12-02 | Hasbro (WotC) | Leave Specialist | Boston, Massachusetts, United States | full-time | [link](https://job-boards.greenhouse.io/hasbro/jobs/4530822009) |
-|  2026-12-02 | Verkada | Technical Trainer, VCE | Remote | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5313949007) |
 |  2026-12-02 | Carta | Commercial Contracts Lawyer | Denver, Hamilton, Sandy, Dallas | full-time | [link](https://job-boards.greenhouse.io/carta/jobs/8221700003) |
 |  2026-12-02 | Peloton | Lead Expert - San Francisco Valley Fair | Santa Clara, California | full-time | [link](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8435274) |
+|  2026-12-02 | Hasbro (WotC) | Leave Specialist | Boston, Massachusetts, United States | full-time | [link](https://job-boards.greenhouse.io/hasbro/jobs/4530822009) |
 |  2026-12-02 | Box | Associate Implementation Consultant | New York, NY, United States | full-time | [link](https://job-boards.greenhouse.io/boxinc/jobs/8435821) |
+|  2026-12-02 | Verkada | Technical Trainer, VCE | Remote | full-time | [link](https://job-boards.greenhouse.io/verkada/jobs/5313949007) |
+|  2026-12-02 | Lambda Labs | Procurement & Operations Lead | San Jose Office (Zanker) | full-time | [link](https://jobs.ashbyhq.com/Lambda/1f4c819d-47b4-45a7-bb8b-ebee93b284f9) |
 |  2026-12-02 | Anduril | Finance Business Systems Analyst, Oracle Fusion ERP, Finance PMO | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313466007?gh_jid=5313466007) |
 |  2026-12-02 | Anduril | Growth Operations, Mission Autonomy  | Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313459007?gh_jid=5313459007) |
-|  2026-12-02 | Lambda Labs | Procurement & Operations Lead | San Jose Office (Zanker) | full-time | [link](https://jobs.ashbyhq.com/Lambda/1f4c819d-47b4-45a7-bb8b-ebee93b284f9) |
 |  2026-12-02 | SpaceX | Fabrication Technician | McGregor, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969799002?gh_jid=8969799002) |
 |  2026-12-02 | SpaceX | Instrumentation & Controls Technician, Solar Cells (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8965976002?gh_jid=8965976002) |
 |  2026-12-02 | SpaceX | Instrumentation Fitter | McGregor, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969810002?gh_jid=8969810002) |
 |  2026-12-02 | SpaceX | IT Services Technician  | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959483002?gh_jid=8959483002) |
-|  2026-12-02 | SpaceX | Lead Security Architect | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969790002?gh_jid=8969790002) |
 |  2026-12-02 | SpaceX | Lead Security Architect | San Francisco, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966146002?gh_jid=8966146002) |
+|  2026-12-02 | SpaceX | Lead Security Architect | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969790002?gh_jid=8969790002) |
 |  2026-12-02 | SpaceX | Machine Maintenance Specialist, Solar Cells (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959469002?gh_jid=8959469002) |
 |  2026-12-02 | SpaceX | Manufacturing Specialist (Starshield) - 2nd Shift | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952393002?gh_jid=8952393002) |
 |  2026-12-02 | SpaceX | PCBA Technician (Starshield) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966420002?gh_jid=8966420002) |
@@ -4982,12 +4952,12 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-02 | SpaceX | Test Specialist, Components (Starshield) - 2nd Shift | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952369002?gh_jid=8952369002) |
 |  2026-12-02 | SpaceX | Test Specialist, Compute Payload (Starmind) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8943546002?gh_jid=8943546002) |
 |  2026-12-02 | SpaceX | Welder | McGregor, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8969804002?gh_jid=8969804002) |
-|  2026-12-01 | Samsara | Inbound ADR I | Atlanta, Georgia, United States; Phoenix, Arizona, United States | full-time | [link](https://www.samsara.com/company/careers/roles/8431404?gh_jid=8431404) |
 |  2026-12-01 | Gusto | Future Opportunities: Health Insurance Sales | Atlanta, GA - Remote; Denver, CO - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8435379) |
 |  2026-12-01 | Fivetran | Lead, Competitive Intelligence Specialist | Remote, California, United States, AMER | full-time | [link](https://www.fivetran.com/careers/job?gh_jid=8220869003) |
+|  2026-12-01 | Samsara | Inbound ADR I | Atlanta, Georgia, United States; Phoenix, Arizona, United States | full-time | [link](https://www.samsara.com/company/careers/roles/8431404?gh_jid=8431404) |
+|  2026-12-01 | Modal | Talent Coordinator | San Francisco | full-time | [link](https://jobs.ashbyhq.com/modal/ff172c99-c76a-4e32-8f96-22045392f3a7) |
 |  2026-12-01 | Anduril | Supervisor, Manufacturing Optimization | Ashville, Ohio, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5313401007?gh_jid=5313401007) |
 |  2026-12-01 | Anduril | Technical Publications and Training Lead, Support Systems | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5309856007?gh_jid=5309856007) |
-|  2026-12-01 | Modal | Talent Coordinator | San Francisco | full-time | [link](https://jobs.ashbyhq.com/modal/ff172c99-c76a-4e32-8f96-22045392f3a7) |
 |  2026-12-01 | SpaceX | Business Operations Lead, Retail Operations (Starlink Consumer)  | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967760002?gh_jid=8967760002) |
 |  2026-12-01 | SpaceX | Critical Lift Technician - Crane & Rigging (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952886002?gh_jid=8952886002) |
 |  2026-12-01 | SpaceX | Fiber Furnace Technician (Starship) - Multiple Shifts  | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952159002?gh_jid=8952159002) |
@@ -4999,7 +4969,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-12-01 | SpaceX | Pipe Welder (Starship Launch Hardware) - Night Shift | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966894002?gh_jid=8966894002) |
 |  2026-12-01 | SpaceX | Production Coordinator - 2nd Shift | Vandenberg, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966247002?gh_jid=8966247002) |
 |  2026-12-01 | SpaceX | Supervisor, Fire Protection | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967866002?gh_jid=8967866002) |
-|  2026-12-01 | SpaceX | Supervisor, Hardware Reliability (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8967074002?gh_jid=8967074002) |
 |  2026-12-01 | Crusoe | Workplace Coordinator (Contract) | Sunnyvale, CA - US | full-time | [link](https://jobs.ashbyhq.com/Crusoe/a5843e76-d2fe-4361-85d7-d797a0dab1a8) |
 |  2026-12-01 | Crusoe | Facility Operations Training Coordinator | Dallas, TX - US | full-time | [link](https://jobs.ashbyhq.com/Crusoe/31f1f691-abf0-4767-9c52-b1de84aea3f0) |
 |  2026-11-30 | Anduril | Demand and Supply Planner III | Ashville, Ohio, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5301066007?gh_jid=5301066007) |
@@ -5010,8 +4979,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | Anduril | Production Technician | McHenry, Mississippi, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5267437007?gh_jid=5267437007) |
 |  2026-11-30 | Anduril | Sales & Operations Planning Analyst | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5312121007?gh_jid=5312121007) |
 |  2026-11-30 | SpaceX | Certified Weld Inspector | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962538002?gh_jid=8962538002) |
-|  2026-11-30 | SpaceX | Client Partner | Los Angeles, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946421002?gh_jid=8946421002) |
 |  2026-11-30 | SpaceX | Client Partner | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955977002?gh_jid=8955977002) |
+|  2026-11-30 | SpaceX | Client Partner | Los Angeles, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946421002?gh_jid=8946421002) |
 |  2026-11-30 | SpaceX | Construction Superintendent, Power Generation | Southaven, MS | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962563002?gh_jid=8962563002) |
 |  2026-11-30 | SpaceX | Content Compliance Analyst | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966448002?gh_jid=8966448002) |
 |  2026-11-30 | SpaceX | Cook | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966416002?gh_jid=8966416002) |
@@ -5020,8 +4989,8 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | SpaceX | Driver | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962578002?gh_jid=8962578002) |
 |  2026-11-30 | SpaceX | Driver - Night Shift | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962580002?gh_jid=8962580002) |
 |  2026-11-30 | SpaceX | Electrical Technician, Power Generation | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962588002?gh_jid=8962588002) |
-|  2026-11-30 | SpaceX | Events Lead | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946313002?gh_jid=8946313002) |
 |  2026-11-30 | SpaceX | Events Lead | Los Angeles, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946311002?gh_jid=8946311002) |
+|  2026-11-30 | SpaceX | Events Lead | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946313002?gh_jid=8946313002) |
 |  2026-11-30 | SpaceX | Fiber Operations Technician | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962616002?gh_jid=8962616002) |
 |  2026-11-30 | SpaceX | Food Services Specialist | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962621002?gh_jid=8962621002) |
 |  2026-11-30 | SpaceX | Fraud Analyst | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946371002?gh_jid=8946371002) |
@@ -5031,7 +5000,6 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | SpaceX | Janitorial Technician | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8965640002?gh_jid=8965640002) |
 |  2026-11-30 | SpaceX | KYC Analyst | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955960002?gh_jid=8955960002) |
 |  2026-11-30 | SpaceX | KYC Analyst | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946373002?gh_jid=8946373002) |
-|  2026-11-30 | SpaceX | Laser Production Technician | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959040002?gh_jid=8959040002) |
 |  2026-11-30 | SpaceX | Launch Operations Technician (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966429002?gh_jid=8966429002) |
 |  2026-11-30 | SpaceX | Launch Operations Technician (Starship) - Night Shift | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8966432002?gh_jid=8966432002) |
 |  2026-11-30 | SpaceX | Machine Maintenance Specialist (Starship) - Multiple Shifts | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8956676002?gh_jid=8956676002) |
@@ -5048,10 +5016,10 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-30 | SpaceX | Supervisor, Safety Operations (Child Safety) | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946381002?gh_jid=8946381002) |
 |  2026-11-30 | SpaceX | Support Agent, X Money | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946385002?gh_jid=8946385002) |
 |  2026-11-30 | SpaceX | Turbine Technician | Memphis, TN | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962708002?gh_jid=8962708002) |
-|  2026-11-30 | SpaceX | Vulnerabilty Analyst  | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946216002?gh_jid=8946216002) |
-|  2026-11-30 | SpaceX | Vulnerabilty Analyst  | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957046002?gh_jid=8957046002) |
-|  2026-11-30 | SpaceX | Vulnerabilty Analyst  | Washington, DC | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957048002?gh_jid=8957048002) |
 |  2026-11-30 | SpaceX | Vulnerabilty Analyst  | New York City, NY | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957042002?gh_jid=8957042002) |
+|  2026-11-30 | SpaceX | Vulnerabilty Analyst  | Washington, DC | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957048002?gh_jid=8957048002) |
+|  2026-11-30 | SpaceX | Vulnerabilty Analyst  | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957046002?gh_jid=8957046002) |
+|  2026-11-30 | SpaceX | Vulnerabilty Analyst  | Austin, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8946216002?gh_jid=8946216002) |
 |  2026-11-30 | Sierra | Digital Marketer | San Francisco, CA | full-time | [link](https://jobs.ashbyhq.com/Sierra/62d0a42a-0f33-4b15-8d86-d4c5a3eb9143) |
 |  2026-11-30 | Crusoe | Journeyman Quality Inspector | Arvada, CO - US | full-time | [link](https://jobs.ashbyhq.com/Crusoe/0dbd80dc-4334-43f3-8488-3cebc1b095f1) |
 |  2026-11-29 | Block (Square) | Compensation Strategy & Program Lead | Bay Area, CA, United States of America | full-time | [link](http://block.xyz/careers/jobs/5495678008?gh_jid=5495678008) |
@@ -5070,15 +5038,15 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-25 | SpaceX | Systems Analyst, Supply Chain (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8940439002?gh_jid=8940439002) |
 |  2026-11-25 | SpaceX | Test Specialist - Development Ops (Starlink)  | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8962327002?gh_jid=8962327002) |
 |  2026-11-24 | Gusto | People, Insights and Operations | San Francisco, CA - Hybrid | full-time | [link](https://job-boards.greenhouse.io/gusto/jobs/8351963) |
-|  2026-11-24 | Anduril | Benefits Specialist | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5307188007?gh_jid=5307188007) |
-|  2026-11-24 | Anduril | R&D Engineering Technician | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308796007?gh_jid=5308796007) |
-|  2026-11-24 | Anduril | RF Product Technician Lead, EW | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5231128007?gh_jid=5231128007) |
 |  2026-11-24 | Abridge | Revenue Enablement Lead | United States - Remote | full-time | [link](https://jobs.ashbyhq.com/Abridge/2e2478eb-7648-4af8-b2a6-1b2b81d4946a) |
 |  2026-11-24 | Abridge | Enterprise Development Associate | Remote - Tier 1 | full-time | [link](https://jobs.ashbyhq.com/Abridge/b449a104-b094-4e82-a414-2176414d6529) |
 |  2026-11-24 | Lambda Labs | Estimating Lead | Remote, USA | full-time | [link](https://jobs.ashbyhq.com/Lambda/c3a27ecc-924b-4960-8547-eb920542cb2d) |
 |  2026-11-24 | Cognition | Strategy & Operations, Customer Marketing | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/a4797878-8027-4334-8cc3-dd553cf722c6) |
 |  2026-11-24 | Cognition | Editorial | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/45c7d9d7-73f7-4ed4-befa-d818df9d7ff7) |
 |  2026-11-24 | Cognition | Customer Community Lead | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/b8f45f85-9b82-48bf-ba1b-cd5b291add69) |
+|  2026-11-24 | Anduril | Benefits Specialist | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5307188007?gh_jid=5307188007) |
+|  2026-11-24 | Anduril | R&D Engineering Technician | Hudson, New Hampshire, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5308796007?gh_jid=5308796007) |
+|  2026-11-24 | Anduril | RF Product Technician Lead, EW | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5231128007?gh_jid=5231128007) |
 |  2026-11-24 | SpaceX | CMM Programmer (Starship) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961339002?gh_jid=8961339002) |
 |  2026-11-24 | SpaceX | Gateway Operations Specialist (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959486002?gh_jid=8959486002) |
 |  2026-11-24 | SpaceX | GSOC Operator (Night Shift)  | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8960579002?gh_jid=8960579002) |
@@ -5089,30 +5057,25 @@ _Last updated: 2026-12-21 17:00 UTC · 13631 active US roles (🆕 182 since las
 |  2026-11-24 | SpaceX | Production Coordinator (Components) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961601002?gh_jid=8961601002) |
 |  2026-11-24 | SpaceX | Propulsion Analyst, Structures (Raptor) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8961622002?gh_jid=8961622002) |
 |  2026-11-24 | SpaceX | Security Analyst (Threat Detection) | Palo Alto, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8959550002?gh_jid=8959550002) |
-|  2026-11-24 | SpaceX | Transport Technician | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8945317002?gh_jid=8945317002) |
 |  2026-11-24 | Sierra | RFP Strategy & Operations Analyst | San Francisco, CA | full-time | [link](https://jobs.ashbyhq.com/Sierra/03424869-528d-4db1-b099-5d7f736d1a39) |
 |  2026-11-24 | Sierra | RFP Strategy & Operations, Public Sector | San Francisco, CA | full-time | [link](https://jobs.ashbyhq.com/Sierra/ff028e8c-4406-4888-bfef-69646be37cb8) |
 |  2026-11-24 | Crusoe | Machine Fabrication Operator (Sheet Metal) - Night Shift | Tulsa, OK - US (1) | full-time | [link](https://jobs.ashbyhq.com/Crusoe/6ebb941d-2b9d-4955-a5af-04c8d6637db0) |
 |  2026-11-24 | Crusoe | Machine Fabrication Operator (CNC - Copper) - Night Shift | Tulsa, OK - US (1) | full-time | [link](https://jobs.ashbyhq.com/Crusoe/2d64a903-00f3-4d08-a098-5528ea36722a) |
 |  2026-11-24 | Crusoe | Fabrication Technician | Tulsa, OK - US (1) | full-time | [link](https://jobs.ashbyhq.com/Crusoe/32eb486f-8784-4f78-8bdf-36e5564fe3fd) |
+|  2026-11-23 | Cognition | Strategic Finance Lead, GTM | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/d21aa48c-4e82-48da-8a5d-a8d1dffbc87b) |
 |  2026-11-23 | Anduril | Aircraft Technician, Omen | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5302803007?gh_jid=5302803007) |
 |  2026-11-23 | Anduril | Experimental Test pilot, Omen | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5302800007?gh_jid=5302800007) |
 |  2026-11-23 | Anduril | Manufacturing Optimization Specialist | Ashville, Ohio, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5302864007?gh_jid=5302864007) |
-|  2026-11-23 | Cognition | Strategic Finance Lead, GTM | San Francisco | full-time | [link](https://jobs.ashbyhq.com/cognition/d21aa48c-4e82-48da-8a5d-a8d1dffbc87b) |
 |  2026-11-23 | SpaceX | Automation & Controls Specialist (Starship) | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8949853002?gh_jid=8949853002) |
 |  2026-11-23 | SpaceX | Automation & Controls Specialist (Starship) - Night Shift | Cape Canaveral, FL | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8949884002?gh_jid=8949884002) |
 |  2026-11-23 | SpaceX | CMM Programmer (Tool & Die) - 2nd Shift | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8953987002?gh_jid=8953987002) |
 |  2026-11-23 | SpaceX | Environmental Health & Safety Technician | McGregor, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952349002?gh_jid=8952349002) |
 |  2026-11-23 | SpaceX | Machinist (Starlink Development) 2nd Shift | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957584002?gh_jid=8957584002) |
+|  2026-11-23 | SpaceX | Product Growth Lead (Starlink) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8958660002?gh_jid=8958660002) |
 |  2026-11-23 | SpaceX | Product Growth Lead (Starlink) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8958664002?gh_jid=8958664002) |
 |  2026-11-23 | SpaceX | Product Growth Lead (Starlink) | Redmond, WA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8958643002?gh_jid=8958643002) |
-|  2026-11-23 | SpaceX | Product Growth Lead (Starlink) | Hawthorne, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8958660002?gh_jid=8958660002) |
 |  2026-11-23 | SpaceX | Structures Technician (Falcon Integration West) - 1st Shift | Vandenberg, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8955926002?gh_jid=8955926002) |
 |  2026-11-23 | SpaceX | Supervisor, Falcon Payloads (Falcon Operations West) - 3rd Shift | Vandenberg, CA | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8950845002?gh_jid=8950845002) |
 |  2026-11-22 | Anduril | Technical Lead, Fire Control Module | Costa Mesa, California, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5306420007?gh_jid=5306420007) |
-|  2026-11-21 | Anduril | Division Operations, AFS  | Costa Mesa, California, United States; Washington, District of Columbia, United States | full-time | [link](https://boards.greenhouse.io/andurilindustries/jobs/5305163007?gh_jid=5305163007) |
-|  2026-11-21 | SpaceX | Critical Lift Technician - Transport (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952834002?gh_jid=8952834002) |
-|  2026-11-21 | SpaceX | SPMT Operator - Transport (Starship) | Starbase, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8952875002?gh_jid=8952875002) |
-|  2026-11-21 | SpaceX | Supplier Quality Specialist (SpaceXSI) | Bastrop, TX | full-time | [link](https://boards.greenhouse.io/spacex/jobs/8957169002?gh_jid=8957169002) |
 
-> ⚠️ Source issues this run: gh:Tripwire: 404 https://boards-api.greenhouse.io/v1/boards/tripwireinteractive/jobs; gh:Marqeta: 404 https://boards-api.greenhouse.io/v1/boards/marqeta/jobs; gh:Temporal: 404 https://boards-api.greenhouse.io/v1/boards/temporaltechnologies/jobs; gh:Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs; gh:Hex: 404 https://boards-api.greenhouse.io/v1/boards/hextechnologies/jobs; gh:Magic Leap: 404 https://boards-api.greenhouse.io/v1/boards/magicleap/jobs; gh:xAI: 404 https://boards-api.greenhouse.io/v1/boards/xai/jobs; gh:Google DeepMind: 404 https://boards-api.greenhouse.io/v1/boards/deepmind/jobs; ashby:Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor; ashby:Browserbase: 404 https://api.ashbyhq.com/posting-api/job-board/browserbase; wd:Salesforce: 403 workday Salesforce; wd:Sega: 429 workday Sega; wd:PayPal: 429 workday PayPal; wd:Tencent: 429 workday Tencent; wd:Sony: 429 workday Sony; wd:Micron: 429 workday Micron; wd:Intel: 429 workday Intel; wd:NVIDIA: 429 workday NVIDIA; wd:Adobe: 429 workday Adobe; jibe:DocuSign: fetch failed; ats:Bungie: 0 rows (stale board or bad slug?); ats:Insomniac Games: 0 rows (stale board or bad slug?); ats:Bandai Namco: 0 rows (stale board or bad slug?); ats:Gearbox: 0 rows (stale board or bad slug?); ats:Laika: 0 rows (stale board or bad slug?); ats:Digital Extremes: 0 rows (stale board or bad slug?); ats:Remote: 0 rows (stale board or bad slug?); ats:Webflow: 0 rows (stale board or bad slug?); ats:Calm: 0 rows (stale board or bad slug?); ats:Coursera: 0 rows (stale board or bad slug?); ats:Second Dinner: 0 rows (stale board or bad slug?); ats:Character.AI: 0 rows (stale board or bad slug?); ats:Khan Academy: 0 rows (stale board or bad slug?); ats:Runway: 0 rows (stale board or bad slug?); ats:Illumination: 0 rows (stale board or bad slug?); ats:Gameloft: 0 rows (stale board or bad slug?); ats:Weta Workshop: 0 rows (stale board or bad slug?); ats:Mistplay: 0 rows (stale board or bad slug?); ats:Atlassian(icims): 0 rows (stale board or bad slug?); ats:Spotify: 0 rows (stale board or bad slug?); ats:Square Enix: 0 rows (stale board or bad slug?); ats:GitHub(jibe): 0 rows (stale board or bad slug?)
+> ⚠️ Source issues this run: gh:Tripwire: 404 https://boards-api.greenhouse.io/v1/boards/tripwireinteractive/jobs; gh:Temporal: 404 https://boards-api.greenhouse.io/v1/boards/temporaltechnologies/jobs; gh:Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs; gh:Marqeta: 404 https://boards-api.greenhouse.io/v1/boards/marqeta/jobs; gh:Hex: 404 https://boards-api.greenhouse.io/v1/boards/hextechnologies/jobs; gh:xAI: 404 https://boards-api.greenhouse.io/v1/boards/xai/jobs; gh:Magic Leap: 404 https://boards-api.greenhouse.io/v1/boards/magicleap/jobs; ashby:Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor; gh:Google DeepMind: 404 https://boards-api.greenhouse.io/v1/boards/deepmind/jobs; wd:NVIDIA: 429 workday NVIDIA; ashby:Browserbase: 404 https://api.ashbyhq.com/posting-api/job-board/browserbase; wd:Intel: 429 workday Intel; wd:Autodesk: 429 workday Autodesk; wd:Warner Bros Games: 429 workday Warner Bros Games; wd:Disney: 429 workday Disney; wd:Activision Blizzard King: 429 workday Activision Blizzard King; wd:PayPal: 429 workday PayPal; wd:Sony: 429 workday Sony; wd:Adobe: 429 workday Adobe; wd:Micron: 429 workday Micron; wd:Tencent: 429 workday Tencent; wd:Zoom: 429 workday Zoom; wd:Salesforce: 403 workday Salesforce; jibe:DocuSign: Unexpected token '<', "<!DOCTYPE "... is not valid JSON; microsoft: 429 microsoft pcsx (after retries); ats:Second Dinner: 0 rows (stale board or bad slug?); ats:Insomniac Games: 0 rows (stale board or bad slug?); ats:Bungie: 0 rows (stale board or bad slug?); ats:Bandai Namco: 0 rows (stale board or bad slug?); ats:Gearbox: 0 rows (stale board or bad slug?); ats:Laika: 0 rows (stale board or bad slug?); ats:Digital Extremes: 0 rows (stale board or bad slug?); ats:Remote: 0 rows (stale board or bad slug?); ats:Webflow: 0 rows (stale board or bad slug?); ats:Khan Academy: 0 rows (stale board or bad slug?); ats:Coursera: 0 rows (stale board or bad slug?); ats:Calm: 0 rows (stale board or bad slug?); ats:Atlassian(icims): 0 rows (stale board or bad slug?); ats:Character.AI: 0 rows (stale board or bad slug?); ats:Gameloft: 0 rows (stale board or bad slug?); ats:Weta Workshop: 0 rows (stale board or bad slug?); ats:Square Enix: 0 rows (stale board or bad slug?); ats:Runway: 0 rows (stale board or bad slug?); ats:Illumination: 0 rows (stale board or bad slug?); ats:GitHub(jibe): 0 rows (stale board or bad slug?); ats:Spotify: 0 rows (stale board or bad slug?); ats:Mistplay: 0 rows (stale board or bad slug?)
